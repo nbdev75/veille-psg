@@ -1,5 +1,531 @@
 [
  {
+  "id": "s20261204234816-74",
+  "created_at": "2026-12-04T23:48:16.229086+00:00",
+  "article_keys": [
+   "jens berthel askou apres la defaite de toulouse face au psg le gros regret est detre entre",
+   "toulousepsg jens berthel askou reconnait la superiorite parisienne luis enrique salue la m"
+  ],
+  "title": "Askou reconnaît la supériorité parisienne",
+  "category": "Déclarations",
+  "summary": "Selon L'Équipe (très fiable), l'entraîneur toulousain Jens Berthel Askou reconnaît la supériorité parisienne et regrette la mi-temps à 2-0. Il affirme n'avoir jamais vu le PSG de Luis Enrique lever le pied.",
+  "reliability": 4,
+  "reliability_reason": "Source très fiable, plusieurs reprises concordantes.",
+  "mercato_status": "",
+  "tiktok_hook": "L'entraîneur adverse admet la supériorité du PSG : le constat qui fait réagir.",
+  "tiktok_format": "réaction",
+  "priority": true,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T09:30:00+00:00"
+ },
+ {
+  "id": "s20261204234816-75",
+  "created_at": "2026-12-04T23:48:16.229086+00:00",
+  "article_keys": [
+   "luis enrique lequipe a cette capacite a etre connectee",
+   "luis enrique we did our job well",
+   "psg il est tres intelligent les explications de luis enrique sur le repositionnement de de",
+   "luis enrique donne les raisons du repositionnement de dembele",
+   "luis enrique dembele a droite il ny a rien de ferme foot ligue 1",
+   "psg luis enrique dembele a droite il ny a rien de ferme",
+   "luis enrique sobre la posicion de dembele nada es rigido en el psg",
+   "luis enrique repond cash sur dembele cest ca qui nous rend imprevisibles ligue 1 paris psg",
+   "ousmane dembele luis enrique sexplique sur son nouveau role",
+   "psg dembele a droite luis enrique assure une decision de circonstance"
+  ],
+  "title": "Luis Enrique explique le repositionnement de Dembélé",
+  "category": "Déclarations",
+  "summary": "Selon RMC Sport et L'Équipe (très fiables), Luis Enrique explique le repositionnement de Dembélé : « Il n'y a rien de fermé ». Selon Paristeam, il dit que ce rôle rend l'équipe imprévisible. Sport.fr évoque une « décision de circonstance ». Les sources concordent sur le fond ; les formulations varient selon les médias.",
+  "reliability": 4,
+  "reliability_reason": "Sources très fiables concordantes, citations reprises par plusieurs médias.",
+  "mercato_status": "",
+  "tiktok_hook": "« Rien de fermé » pour Dembélé à droite : Luis Enrique explique son choix tactique.",
+  "tiktok_format": "explication",
+  "priority": true,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:15:00+00:00"
+ },
+ {
+  "id": "s20261205170251-80",
+  "created_at": "2026-12-05T17:02:51.721837+00:00",
+  "article_keys": [
+   "psg luis enrique fait une mise au point tactique sur le positionnement dousmane dembele",
+   "psg luis enrique ousmane dembele a droite il ny a rien de ferme"
+  ],
+  "title": "Luis Enrique met au point le positionnement tactique de Dembélé",
+  "category": "Déclarations",
+  "summary": "Selon MadeInParisiens (à recouper), Luis Enrique précise la position d'Ousmane Dembélé en reprenant « Il n'y a rien de fermé », également rapporté par L'Équipe.",
+  "reliability": 4,
+  "reliability_reason": "Recoupe les sources très fiables sur le fond.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique précise le rôle de Dembélé : tactique ou simple formule ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T10:33:00+00:00"
+ },
+ {
+  "id": "s20261205170316-81",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "luis enriquecette mentalite dans ce type de match est necessaire"
+  ],
+  "title": "Luis Enrique : « Cette mentalité dans ce type de match est nécessaire »",
+  "category": "Déclarations",
+  "summary": "Selon Canal Supporters PSG 24-7 (rumeur), Luis Enrique met en avant la mentalité nécessaire dans ce type de match. Citation non vérifiée par une source fiable dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source de niveau Rumeur, citation non recoupée.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique parle de mentalité : c'est ce qu'il aurait dit, selon une source non vérifiée ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T12:19:27+00:00"
+ },
+ {
+  "id": "s20261205170316-82",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg apres doue et kvara une nouvelle grosse blessure"
+  ],
+  "title": "Rumeur d'une nouvelle grosse blessure au PSG",
+  "category": "Infirmerie",
+  "summary": "VIPSG.Fr (rumeur) affirme qu'une nouvelle grosse blessure toucherait le PSG après Doué et Kvaratskhelia. Aucun nom ni confirmation officielle dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Unique source Rumeur, titre racoleur sans détail.",
+  "mercato_status": "",
+  "tiktok_hook": "Encore une blessure au PSG ? Une rumeur annonce un nouveau coup dur, à vérifier.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T12:41:32+00:00"
+ },
+ {
+  "id": "s20261205170316-83",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "on jouait contre la meilleure equipe du monde cristian casseres reconnait la superiorite d"
+  ],
+  "title": "Casseres reconnaît la supériorité du PSG",
+  "category": "Déclarations",
+  "summary": "Selon Footeo News (rumeur), Cristian Casseres reconnaît la supériorité du PSG : « On jouait contre la meilleure équipe du monde ». Source de niveau faible.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, citation non recoupée.",
+  "mercato_status": "",
+  "tiktok_hook": "« La meilleure équipe du monde » : Casseres aurait-il vraiment dit ça ? Rumeur à vérifier.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T12:50:00+00:00"
+ },
+ {
+  "id": "s20261205170316-84",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "tfc jens berthel akou je nai jamais vu le psg de luis enrique lever le pied",
+   "jens berthel askou je nai jamais vu le psg de luis enrique lever le pied foot ligue 1",
+   "toulouse berthel akou je nai jamais vu le psg de luis enrique lever le pied",
+   "psg je nai jamais vu le psg de luis enrique lever le pied jure askou"
+  ],
+  "title": "Askou : « Je n'ai jamais vu le PSG de Luis Enrique lever le pied »",
+  "category": "Déclarations",
+  "summary": "Selon L'Équipe (très fiable), Jens Berthel Askou déclare ne jamais avoir vu le PSG de Luis Enrique lever le pied. MadeInParisiens (à recouper), OneFootball et Sport.fr (rumeur) reprennent la même citation, ce qui concorde sur le fond.",
+  "reliability": 4,
+  "reliability_reason": "Source très fiable (L'Équipe) reprise par des médias concordants sur la citation.",
+  "mercato_status": "",
+  "tiktok_hook": "L'entraîneur de Toulouse l'avoue : « Je n'ai jamais vu le PSG lever le pied ». Le compliment du jour.",
+  "tiktok_format": "réaction",
+  "priority": true,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:15:00+00:00"
+ },
+ {
+  "id": "s20261205170316-85",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "le bayern munich et le paris saintgermain consolident leur position de leaders dans les ch"
+  ],
+  "title": "Bayern et PSG leaders de leurs championnats",
+  "category": "Autre",
+  "summary": "Une source arabophone (rumeur) rapporte que le Bayern Munich et le PSG consolident leur position de leaders en Allemagne et en France. Information sportive générale sans détail nouveau.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, information générique.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG toujours leader ? Un rappel de classement à vérifier.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T12:54:03+00:00"
+ },
+ {
+  "id": "s20261205170316-86",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "rennes un ancien du psg pressenti dans le futur staff"
+  ],
+  "title": "Rennes : un ancien du PSG pressenti dans le futur staff",
+  "category": "Autre",
+  "summary": "Football365 (rumeur) rapporte qu'un ancien du PSG est pressenti dans le futur staff de Rennes. Lien indirect avec le PSG.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, nom non précisé.",
+  "mercato_status": "",
+  "tiktok_hook": "Un ancien du PSG bientôt au staff de Rennes ? Rumeur à suivre.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T12:59:02+00:00"
+ },
+ {
+  "id": "s20261205170316-87",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "mercato psg kangin lee explique son depart simeone a fait la difference",
+   "mercato kangin lee justifie son depart du psg pour latletico"
+  ],
+  "title": "Kang-in Lee explique son départ pour l'Atlético",
+  "category": "Mercato",
+  "summary": "DailyMercato et Foot Sur 7 (rumeurs) rapportent des propos de Kang-in Lee expliquant son départ du PSG pour l'Atlético de Madrid. Les deux sources ne sont pas indépendantes et aucune confirmation officielle n'est donnée.",
+  "reliability": 1,
+  "reliability_reason": "Sources Rumeur, une seule piste reprise.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Kang-in Lee aurait expliqué son départ pour l'Atlético : rumeur ou vraie confession ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:03:54+00:00"
+ },
+ {
+  "id": "s20261205170316-88",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "man city paris saintgermain bayern de sacres candidats pour ce defenseur du losc"
+  ],
+  "title": "Défenseur du LOSC convoité par City, PSG et Bayern",
+  "category": "Mercato",
+  "summary": "Sport.fr (rumeur) affirme que Manchester City, le PSG et le Bayern seraient candidats pour un défenseur du LOSC. Aucun nom ni offre précisé dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, pas de nom ni d'offre.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Trois gros clubs sur un défenseur lillois ? Rumeur sans nom pour l'instant.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T13:02:00+00:00"
+ },
+ {
+  "id": "s20261205170316-89",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg torres retrouve des couleurs apres un presque double",
+   "psg torres revient sur ses debuts"
+  ],
+  "title": "Torres revient sur ses débuts",
+  "category": "Autre",
+  "summary": "VIPSG.Fr et Maxifoot (rumeurs) évoquent Ferran Torres, qui retrouve des couleurs après un presque doublé et revient sur ses débuts au PSG. Aucun détail de déclaration confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Sources Rumeur, pas de citation vérifiée.",
+  "mercato_status": "",
+  "tiktok_hook": "Ferran Torres retrouve des couleurs : son retour sur ses débuts en vidéo.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:40:00+00:00"
+ },
+ {
+  "id": "s20261205170316-90",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "mercato psg luis enrique devoile le profil de la future recrue"
+  ],
+  "title": "Mercato PSG : Luis Enrique dévoile le profil de la future recrue",
+  "category": "Mercato",
+  "summary": "Foot Sur 7 (rumeur) annonce que Luis Enrique dévoilerait le profil de la future recrue. Aucun nom ni offre dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, sans nom.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Luis Enrique aurait dévoilé le profil de la recrue : mais laquelle ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T13:23:00+00:00"
+ },
+ {
+  "id": "s20261205170316-91",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "gessime yassine attire le psg et sept clubs de premier league"
+  ],
+  "title": "Gessime Yassine attiré par le PSG et sept clubs de Premier League",
+  "category": "Mercato",
+  "summary": "Tu Futbolero (rumeur) affirme que Gessime Yassine attire le PSG et sept clubs de Premier League. Aucune offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, pas de confirmation.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Sept clubs de Premier League et le PSG sur Gessime Yassine ? Rumeur à prendre avec des pincettes.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T13:27:04+00:00"
+ },
+ {
+  "id": "s20261205170316-92",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg",
+   "votez pour senny mayulu"
+  ],
+  "title": "Le PSG publie deux communications officielles",
+  "category": "Institutionnel",
+  "summary": "Le club PSG publie deux contenus officiels : un message sans titre détaillé et un appel au vote pour Senny Mayulu. Le contenu précis du premier message n'est pas indiqué dans le titre.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle du club.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG a publié un message officiel : vote pour Senny Mayulu ouvert.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:38:28+00:00"
+ },
+ {
+  "id": "s20261205170316-93",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "face au psg christ tape a vecu un enfer ligue 1 paris psg"
+  ],
+  "title": "Christ Tapé face au PSG : un match infernal",
+  "category": "Matchs",
+  "summary": "Paristeam (rumeur) rapporte que Christ Tapé a vécu un enfer face au PSG. Article d'analyse, sans fait précis dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, titre d'opinion.",
+  "mercato_status": "",
+  "tiktok_hook": "Un défenseur adverse a vécu un enfer contre le PSG ? Avis de Paristeam à vérifier.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T13:55:00+00:00"
+ },
+ {
+  "id": "s20261205170316-94",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "vitinha le joueur dont le psg ne peut plus se passer"
+  ],
+  "title": "Vitinha, le joueur dont le PSG ne peut plus se passer",
+  "category": "Autre",
+  "summary": "AllezParis (rumeur) publie une analyse sur Vitinha, présenté comme indispensable au PSG. Article d'opinion sans fait nouveau.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, opinion.",
+  "mercato_status": "",
+  "tiktok_hook": "Vitinha, indispensable ? L'avis d'AllezParis en vidéo.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T14:00:00+00:00"
+ },
+ {
+  "id": "s20261205170316-95",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg luis enrique tres content et fier"
+  ],
+  "title": "Luis Enrique : « Très content et fier »",
+  "category": "Déclarations",
+  "summary": "OneFootball (rumeur) rapporte que Luis Enrique se dit très content et fier. Citation non recoupée dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, pas de source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique « très content et fier » : sa réaction après le match, à confirmer.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T14:02:39+00:00"
+ },
+ {
+  "id": "s20261205170316-96",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "europe aston villa fait a peine tourner avant le psg"
+  ],
+  "title": "Aston Villa aligne une équipe remaniée avant le PSG",
+  "category": "Matchs",
+  "summary": "CulturePSG (à recouper) indique qu'Aston Villa fait tourner son effectif avant d'affronter le PSG en Ligue des champions. Information sans détail chiffré.",
+  "reliability": 2,
+  "reliability_reason": "Source à recouper isolée.",
+  "mercato_status": "",
+  "tiktok_hook": "Aston Villa fait tourner avant le PSG : un avantage pour Paris ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T14:29:00+00:00"
+ },
+ {
+  "id": "s20261205170316-97",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "premier league chelsea humilie liverpool a 11 contre 10 apres lexpulsion de bradley barcol",
+   "liverpool bradley barcola expulse lors du choc face a chelsea",
+   "dans le choc de la premier league chelsea ecrase un liverpool en grande difficulte bradley",
+   "bradley barcola expulse lors du choc de premier league entre chelsea et liverpool",
+   "premier league carton rouge un seul tir lapresmidi terrible de bradley barcola qui fait co"
+  ],
+  "title": "Bradley Barcola exclu lors de Chelsea-Liverpool",
+  "category": "Autre",
+  "summary": "Selon L'Équipe et RMC Sport (très fiables), Bradley Barcola a été expulsé lors du choc de Premier League entre Chelsea et Liverpool, Chelsea s'imposant. Selon Foot Mercato (à recouper), Chelsea humilie Liverpool à 11 contre 10. Le fait que Barcola joue pour Liverpool est contradictoire avec les autres titres : à vérifier, le titre semble confondre les clubs.",
+  "reliability": 3,
+  "reliability_reason": "Source très fiable sur l'expulsion, mais incohérence sur le club de Barcola dans les titres.",
+  "mercato_status": "",
+  "tiktok_hook": "Barcola expulsé dans le choc Chelsea-Liverpool : un match à 11 contre 10 pour les Reds.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:32:25+00:00"
+ },
+ {
+  "id": "s20261205170316-98",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg deux pepites tres convoitees paris passe a laction"
+  ],
+  "title": "PSG : deux pépites convoitées, Paris passe à l'action",
+  "category": "Mercato",
+  "summary": "Foot01 (rumeur) affirme que le PSG passe à l'action sur deux jeunes joueurs très convoités. Aucun nom ni offre précisé.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, sans nom.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Deux pépites convoitées et le PSG passe à l'action ? Rumeur sans nom.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T14:30:00+00:00"
+ },
+ {
+  "id": "s20261205170316-99",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg javier tebas relance son offensive contre nasser alkhelaifi"
+  ],
+  "title": "Tebas relance son offensive contre Al-Khelaïfi",
+  "category": "Institutionnel",
+  "summary": "PlanetePSG.com (rumeur) rapporte que Javier Tebas relance son offensive contre Nasser Al-Khelaïfi. Le lien avec l'info sur le RC Lens et le syndicat de clubs de Tebas reste indirect.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "",
+  "tiktok_hook": "Tebas contre Al-Khelaïfi : nouvelle offensive, selon PlanetePSG.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T14:37:01+00:00"
+ },
+ {
+  "id": "s20261205170316-100",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg une journee de repos avant aston villa ligue des champions paris psg"
+  ],
+  "title": "Une journée de repos avant Aston Villa - PSG",
+  "category": "Matchs",
+  "summary": "Paristeam (rumeur) indique que le PSG bénéficie d'une journée de repos avant Aston Villa - PSG en Ligue des champions.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, information d'organisation sans confirmation officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Une journée de repos avant Aston Villa : le PSG se prépare-t-il bien ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:05:00+00:00"
+ },
+ {
+  "id": "s20261205170316-101",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg et si le veritable zabarnyi etait enfin arrive",
+   "ilya zabarnyi devrait rester au psg"
+  ],
+  "title": "Zabarnyi devrait rester au PSG",
+  "category": "Mercato",
+  "summary": "AllezParis et Les Transferts (rumeurs) affirment que Ilya Zabarnyi devrait rester au PSG. Aucune offre ni départ confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Sources Rumeur, pas de source primaire.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Zabarnyi restera au PSG ? Deux médias le disent, sans preuve.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:37:05+00:00"
+ },
+ {
+  "id": "s20261205170316-102",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg le jeune ailier joint les actes aux ambitions affichees a paris"
+  ],
+  "title": "Jeune ailier du PSG : les actes suivent les ambitions",
+  "category": "Autre",
+  "summary": "But! Football Club (rumeur) publie un article sur un jeune ailier parisien. Aucun nom ni fait précis dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, titre vague.",
+  "mercato_status": "",
+  "tiktok_hook": "Un jeune ailier joint les actes aux ambitions : qui est-il ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T15:43:25+00:00"
+ },
+ {
+  "id": "s20261205170316-103",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg askou raconte comment paris a fait voler son plan en eclats ligue 1 paris psg"
+  ],
+  "title": "Askou raconte comment Paris a fait voler son plan",
+  "category": "Déclarations",
+  "summary": "Paristeam (rumeur) rapporte que Jens Berthel Askou explique comment le PSG a fait voler son plan en éclats. Contenu détaillé non précisé dans le titre.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur, citation non détaillée, à recouper avec les déclarations de L'Équipe.",
+  "mercato_status": "",
+  "tiktok_hook": "Askou explique comment le PSG a fait voler son plan en éclats : son analyse du match.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:00:00+00:00"
+ },
+ {
+  "id": "s20261205170316-104",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "je nai pas dego contre le psg selestat va encore pouvoir compter sur son soldat igor mandi"
+  ],
+  "title": "Igor Mandic, soldat de Sélestat face au PSG",
+  "category": "Autre",
+  "summary": "Les Dernières Nouvelles d'Alsace (rumeur) rapportent des propos d'Igor Mandic avant Sélestat-PSG. Lien avec le PSG limité à l'adversaire.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, info d'un club amateur hors PSG.",
+  "mercato_status": "",
+  "tiktok_hook": "Sélestat face au PSG : Igor Mandic parle sans ego.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:04:36+00:00"
+ },
+ {
+  "id": "s20261205170316-105",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "mercato psg piste van bommel le psv reclame 60 m"
+  ],
+  "title": "Mercato PSG : piste Van Bommel, le PSV réclame 60 M€",
+  "category": "Mercato",
+  "summary": "DailyMercato (rumeur) affirme que le PSG s'intéresse à Van Bommel et que le PSV réclame 60 M€. Aucune offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Le PSV réclame 60 M€ pour Van Bommel : le PSG intéressé, selon DailyMercato ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-05T17:03:16.935794+00:00",
+  "last_article_at": "2026-12-05T16:12:00+00:00"
+ },
+ {
   "id": "s20261203111915-53",
   "created_at": "2026-12-03T11:19:15.086995+00:00",
   "article_keys": [
@@ -88,19 +614,41 @@
    "le psg bat toulouse 20 grace a deux buts precoces et creuse lecart en tete du championnat ",
    "le psg est sur le point de battre son record de ligue 1 etabli il y a huit ans",
    "tfc 02 psg les notes des toulousains dans la presse",
-   "toulousepsg que retenez de vous de la victoire parisienne"
+   "toulousepsg que retenez de vous de la victoire parisienne",
+   "toulouse 02 psg ferran torres brille 10e victoire de suite",
+   "football le psg simpose 20 a toulouse et signe une dixieme victoire de suite",
+   "ligue 1 toulousepsg coup de gueule et accusation",
+   "personne en ligue 1 na eu autant le ballon que le tfc face au psg et pourtant"
   ],
-  "title": "Toulouse 0-2 PSG : Torres et McKenzie buteurs, Mayulu expulsé",
+  "title": "Toulouse 0-2 PSG : victoire et dixième succès d'affilée",
   "category": "Matchs",
-  "summary": "Le PSG s'impose 2-0 à Toulouse en Ligue 1 (journée 13), sa 10e victoire d'affilée en championnat, malgré l'expulsion de Senny Mayulu qui oblige Paris à finir à dix. Plusieurs titres attribuent les buts à Ferran Torres et à McKenzie (contre son camp) ; le score 2-0 est concordant. Le PSG ne serait plus qu'à un record de Ligue 1 établi il y a huit ans (selon Vietnam.vn, source de niveau faible).",
+  "summary": "Le PSG s'impose 2-0 à Toulouse (journée 13), sa 10e victoire d'affilée, malgré l'expulsion de Mayulu. Les buts sont attribués à Ferran Torres et McKenzie (contre son camp) selon les titres. Selon Sports.fr (rumeur), la rencontre a suscité un coup de gueule et une accusation, sans précision.",
   "reliability": 5,
-  "reliability_reason": "Score de match joué, repris par plusieurs sources ; sources de niveau très fiable (L'Équipe, Le Figaro) et publication officielle du PSG sur l'après-match.",
+  "reliability_reason": "Score officiel d'un match joué, confirmé par L'Équipe (très fiable) et plusieurs titres",
   "mercato_status": "",
-  "tiktok_hook": "Dix contre onze et le PSG gagne quand même 2-0 à Toulouse : 10e victoire d'affilée !",
+  "tiktok_hook": "10 victoires de suite : le PSG s'impose à Toulouse à dix !",
   "tiktok_format": "réaction",
   "priority": true,
-  "updated_at": "2026-12-05T07:26:52.000576+00:00",
-  "last_article_at": "2026-12-05T05:00:00+00:00"
+  "updated_at": "2026-12-05T17:02:51.721837+00:00",
+  "last_article_at": "2026-12-05T11:13:00+00:00"
+ },
+ {
+  "id": "s20261204234816-77",
+  "created_at": "2026-12-04T23:48:16.229086+00:00",
+  "article_keys": [
+   "psg safonov je nai pas entendu le sifflet cest ma faute je suis trop tranquille sports ora"
+  ],
+  "title": "Safonov reconnaît sa faute sur le but de Toulouse",
+  "category": "Déclarations",
+  "summary": "Selon Sports - Orange (rumeur), Safonov dit ne pas avoir entendu le sifflet et reconnaît sa faute. Source de niveau faible, citation à vérifier.",
+  "reliability": 2,
+  "reliability_reason": "Source rumeur isolée",
+  "mercato_status": "",
+  "tiktok_hook": "Safonov aurait-il reconnu sa faute ? À vérifier",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T17:02:51.721837+00:00",
+  "last_article_at": "2026-12-04T22:56:49+00:00"
  },
  {
   "id": "s20261205072652-83",
@@ -146,43 +694,6 @@
   "last_article_at": "2026-12-04T21:00:31+00:00"
  },
  {
-  "id": "s20261204234816-74",
-  "created_at": "2026-12-04T23:48:16.229086+00:00",
-  "article_keys": [
-   "jens berthel askou apres la defaite de toulouse face au psg le gros regret est detre entre"
-  ],
-  "title": "Askou regrette la mi-temps à 2-0 à Toulouse",
-  "category": "Déclarations",
-  "summary": "Selon L'Équipe (très fiable), l'entraîneur toulousain Jens Berthel Askou regrette d'être entré à la mi-temps à 2-0 et non 2-1 après la défaite face au PSG.",
-  "reliability": 4,
-  "reliability_reason": "Déclaration rapportée par L'Équipe (très fiable), à rattacher au score confirmé du match.",
-  "mercato_status": "",
-  "tiktok_hook": "Askou a un gros regret après la défaite : « entrer à la mi-temps à 2-0 »...",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-04T23:48:16.229086+00:00",
-  "last_article_at": "2026-12-04T22:58:32+00:00"
- },
- {
-  "id": "s20261204234816-75",
-  "created_at": "2026-12-04T23:48:16.229086+00:00",
-  "article_keys": [
-   "luis enrique lequipe a cette capacite a etre connectee",
-   "luis enrique we did our job well"
-  ],
-  "title": "Luis Enrique après Toulouse-PSG : « L'équipe est connectée », « We did our job well »",
-  "category": "Déclarations",
-  "summary": "Selon les publications du site officiel du PSG, Luis Enrique met en avant la capacité de l'équipe à être connectée et affirme en anglais avoir bien fait le travail face à Toulouse.",
-  "reliability": 5,
-  "reliability_reason": "Déclarations publiées par le club (source officielle).",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique face caméra : « on a bien fait notre travail »",
-  "tiktok_format": "réaction",
-  "priority": true,
-  "updated_at": "2026-12-04T23:48:16.229086+00:00",
-  "last_article_at": "2026-12-04T22:57:13+00:00"
- },
- {
   "id": "s20261204234816-76",
   "created_at": "2026-12-04T23:48:16.229086+00:00",
   "article_keys": [
@@ -199,24 +710,6 @@
   "priority": false,
   "updated_at": "2026-12-04T23:48:16.229086+00:00",
   "last_article_at": "2026-12-04T23:10:16+00:00"
- },
- {
-  "id": "s20261204234816-77",
-  "created_at": "2026-12-04T23:48:16.229086+00:00",
-  "article_keys": [
-   "psg safonov je nai pas entendu le sifflet cest ma faute je suis trop tranquille sports ora"
-  ],
-  "title": "Safonov reconnaît sa faute sur le but de Toulouse",
-  "category": "Déclarations",
-  "summary": "Sports - Orange (rumeur) rapporte les propos de Safonov : il dit ne pas avoir entendu le sifflet et reconnaît sa faute, expliquant être « trop tranquille ». Source de niveau faible, citation à vérifier.",
-  "reliability": 2,
-  "reliability_reason": "Source classée rumeur, citation non confirmée par une source officielle ou très fiable.",
-  "mercato_status": "",
-  "tiktok_hook": "Safonov : « C'est ma faute, je suis trop tranquille »... vraiment ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-04T23:48:16.229086+00:00",
-  "last_article_at": "2026-12-04T22:56:49+00:00"
  },
  {
   "id": "s20261204234816-78",
