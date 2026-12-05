@@ -1,5 +1,496 @@
 [
  {
+  "id": "s20261205170316-101",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg et si le veritable zabarnyi etait enfin arrive",
+   "ilya zabarnyi devrait rester au psg"
+  ],
+  "title": "",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "Info existante, aucun nouveau titre spécifique.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T15:37:05+00:00"
+ },
+ {
+  "id": "s20261205072652-83",
+  "created_at": "2026-12-05T07:26:52.000576+00:00",
+  "article_keys": [
+   "revelees les trois pistes prioritaires du psg pour cet hiver avec un ancien joueur de lom",
+   "mercato anis hadj moussa dans les petits papiers du psg",
+   "5 pistes pour remplacer kvara en janvier",
+   "mercato psg un buteur relance a istanbul revient dans les radars",
+   "mercato psg prete a lespanyol moscardo redoute une rupture des croises",
+   "mercato deux transferts en 5 mois le psg tente limpossible",
+   "mercato psg paris propose un premier contrat pro a kanabiyik et paisley",
+   "mercato termines les millions du qatar luis enrique a trouve la nouvelle arme fatale du ps"
+  ],
+  "title": "Mercato : Luis Enrique et la « nouvelle arme fatale »",
+  "category": "Mercato",
+  "summary": "LiveFoot (rumeur) annonce que Luis Enrique aurait trouvé la « nouvelle arme fatale » du PSG, sans nom ni offre précisé. Le titre évoque une fin des millions qataris.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur d'un site rumeur, aucune source primaire.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : la nouvelle arme fatale du PSG, c'est qui ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T22:59:59+00:00"
+ },
+ {
+  "id": "s20261204074554-74",
+  "created_at": "2026-12-04T07:45:54.822150+00:00",
+  "article_keys": [
+   "rc lens oughourlian a boucle un accord qui rend deja dingue alkhelaifi au psg",
+   "le rc lens rejoint le syndicat de clubs europeens de javier tebas concurrent de lefc de na"
+  ],
+  "title": "",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 4,
+  "reliability_reason": "Info existante.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-04T13:47:35+00:00"
+ },
+ {
+  "id": "s20261205230316-106",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "bonbons psg"
+  ],
+  "title": "Bonbons PSG (boutique/communication)",
+  "category": "Autre",
+  "summary": "Le compte officiel du PSG publie un contenu intitulé « Bonbons PSG ». Le titre ne précise pas s'il s'agit d'un produit boutique ou d'une opération promotionnelle.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle du club, mais contenu non détaillé.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG lance des bonbons ? Pas sûr que ce soit le plus important de la journée.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:08:13+00:00"
+ },
+ {
+  "id": "s20261205230316-107",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "psg un ancien parisien charge les choix de luis enrique",
+   "psg le message tres clair de luis enrique sur le recrutement"
+  ],
+  "title": "Luis Enrique et le recrutement : critiques d'un ancien Parisien",
+  "category": "Déclarations",
+  "summary": "Selon Paris Supporters (rumeur), un ancien Parisien critique les choix de Luis Enrique. Le même site (rumeur) rapporte un « message très clair » de Luis Enrique sur le recrutement, sans citation vérifiée dans les titres.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des titres d'un site rumeur, pas de source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Rumeur : Luis Enrique aurait lancé un message clair sur le recrutement ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:10:39+00:00"
+ },
+ {
+  "id": "s20261205230316-108",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "toulousepsg les supporters ont elu le meilleur joueur parisien",
+   "exterieur torres les chiffres cles apres toulouse psg",
+   "toulousepsg luis enrique satisfait et tourne vers aston villa",
+   "info a la une le psg poursuit sa serie de victoires en ligue 1"
+  ],
+  "title": "Toulouse/PSG : chiffres, notes et meilleur joueur des supporters",
+  "category": "Matchs",
+  "summary": "Après la victoire 2-0 à Toulouse, des sites rapportent les chiffres clés, le vote des supporters pour le meilleur joueur parisien et une satisfaction de Luis Enrique tournée vers Aston Villa (sources rumeur). Le PSG enchaîne une série de victoires en Ligue 1 selon Canal Supporters PSG 24-7.",
+  "reliability": 4,
+  "reliability_reason": "Le score 2-0 est établi par d'autres infos connues ; les détails proviennent de sites rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Qui a été élu meilleur Parisien à Toulouse par les supporters ?",
+  "tiktok_format": "Top 3",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T20:48:45+00:00"
+ },
+ {
+  "id": "s20261205230316-109",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "pendant que le psg est depeuple sur les ailes ibrahim mbaye sauve aston villa dun lourd re",
+   "premier league ibrahim mbaye et aston villa soffrent un match fou face a crystal palace av",
+   "europe aston villa miracule avant daccueillir le psg",
+   "mercato psg vendu 55 m ibrahim mbaye sauve aston villa avant le psg"
+  ],
+  "title": "Aston Villa : Ibrahim Mbaye sauve son équipe avant le PSG",
+  "category": "Matchs",
+  "summary": "Le Parisien (très fiable) rapporte qu'Ibrahim Mbaye sauve Aston Villa d'un lourd revers en Premier League. MadeInParisiens (à recouper) évoque un match fou face à Crystal Palace avant le PSG, et CulturePSG (à recouper) parle d'un Aston Villa « miraculé » avant d'accueillir le PSG en Ligue des champions. DailyMercato (rumeur) affirme que Mbaye a été vendu 55 M€, information non confirmée par les autres sources.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable pour le résultat, mais le montant de vente vient d'un site rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Aston Villa face au PSG : un Ibrahim Mbaye décisif avant le choc ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:57:14+00:00"
+ },
+ {
+  "id": "s20261205230316-110",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "psg un forfait deja acte pour le derby"
+  ],
+  "title": "Rumeur de forfait pour le derby",
+  "category": "Infirmerie",
+  "summary": "Paris Supporters (rumeur) annonce un forfait déjà acté pour le derby. Le joueur concerné n'est pas nommé dans le titre et aucune confirmation officielle n'existe.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, joueur non identifié.",
+  "mercato_status": "",
+  "tiktok_hook": "Rumeur de forfait pour le derby : qui manquerait à l'appel ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:15:42+00:00"
+ },
+ {
+  "id": "s20261205230316-111",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "milizac psg les dates de louverture de la billetterie pour le 32e de finale de la coupe de",
+   "un moment fort a lapproche des fetes brest se rejouit daccueillir milizacpsg en coupe de f"
+  ],
+  "title": "Milizac-PSG : billetterie et accueil à Brest",
+  "category": "Matchs",
+  "summary": "Selon Foot Amateur Bretagne (rumeur), les dates d'ouverture de la billetterie pour Milizac-PSG (32es de finale de Coupe de France) sont connues. Foot National (rumeur) indique que Brest se réjouit d'accueillir la rencontre. Cela rejoint l'info déjà connue selon laquelle L'Équipe situe le match à Brest.",
+  "reliability": 4,
+  "reliability_reason": "Lieu confirmé par L'Équipe (très fiable) dans une info existante ; détails de billetterie non vérifiés.",
+  "mercato_status": "",
+  "tiktok_hook": "Milizac-PSG à Brest : à quelle date ouvre la billetterie ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:30:00+00:00"
+ },
+ {
+  "id": "s20261205230316-112",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "la remise des diplomes du psg",
+   "video ligue 1 le psg assure lille cale stade 2 la quotidienne"
+  ],
+  "title": "Autres contenus PSG (médias généralistes)",
+  "category": "Autre",
+  "summary": "Orange Actualités (rumeur) publie « La remise des diplômes du PSG », sans précision. France TV (rumeur) relaie une vidéo Ligue 1 où le PSG assure face à Lille, sans détail de score.",
+  "reliability": 1,
+  "reliability_reason": "Titres peu informatifs issus de sources rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Remise des diplômes au PSG : de quoi parle-t-on vraiment ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:16:08+00:00"
+ },
+ {
+  "id": "s20261205230316-113",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "il colle parfaitement au systeme psg mika godts le temps plaide en sa faveur"
+  ],
+  "title": "Mika Godts : il « colle au système PSG »",
+  "category": "Mercato",
+  "summary": "Le Parisien (très fiable) écrit que Mika Godts « colle parfaitement au système PSG » et que le temps plaide en sa faveur. C'est une analyse, sans annonce de transfert ni d'offre.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable, mais contenu d'analyse et pas d'information de transfert.",
+  "mercato_status": "",
+  "tiktok_hook": "Mika Godts peut-il vraiment s'imposer au PSG ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:35:18+00:00"
+ },
+ {
+  "id": "s20261205230316-114",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "football les u19 de lusld ont regarde le psg dans les yeux il sen est fallu dun rien"
+  ],
+  "title": "U19 de l'USLD face au PSG",
+  "category": "Matchs",
+  "summary": "La Voix du Nord (rumeur) rapporte que les U19 de l'USLD ont tenu tête au PSG, qui ne l'a emporté que de peu selon le titre. Information de niveau jeunes.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, détails non confirmés.",
+  "mercato_status": "",
+  "tiktok_hook": "Les U19 de l'USLD ont failli faire tomber le PSG ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:38:42+00:00"
+ },
+ {
+  "id": "s20261205230316-115",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "psg mercato le verdict est tombe pour le defenseur a 63 m"
+  ],
+  "title": "Rumeur : verdict sur un défenseur à 63 M€",
+  "category": "Mercato",
+  "summary": "But! Football Club (rumeur) annonce un « verdict » pour un défenseur à 63 M€ dans un dossier impliquant le PSG. Le nom et la nature du verdict ne figurent pas dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur d'un site rumeur, aucune source primaire.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : un défenseur à 63 M€ au cœur d'un dossier PSG ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:49:50+00:00"
+ },
+ {
+  "id": "s20261205230316-116",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "interet du psg lagent de quinones assure que son joueur est heureux a alqadsiah"
+  ],
+  "title": "Quiñones : l'agent assure son joueur heureux à Al-Qadsiah",
+  "category": "Mercato",
+  "summary": "Goal.com (à recouper) rapporte que l'agent de Quiñones assure que son joueur est heureux à Al-Qadsiah, alors qu'un intérêt du PSG est évoqué dans le titre. Aucune offre ni contact confirmé.",
+  "reliability": 2,
+  "reliability_reason": "Source à recouper, intérêt parisien non confirmé.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Quiñones heureux en Arabie : le PSG peut-il quand même le recruter ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T18:53:30+00:00"
+ },
+ {
+  "id": "s20261205230316-117",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "uecefc la guerre de pouvoir qui secoue le football europeen et fait exploser le duel tebas"
+  ],
+  "title": "UEC-EFC : guerre d'influence Tebas / Al-Khelaïfi",
+  "category": "Institutionnel",
+  "summary": "Foot Mercato (à recouper) évoque une guerre de pouvoir dans le football européen opposant Javier Tebas à Nasser Al-Khelaïfi. Tribuna.com et Homme Du Match (rumeurs) rapportent des propos virulents de Tebas accusant Al-Khelaïfi de « détruire le football européen ». Ces sources se recoupent sur le conflit, sans confirmation officielle.",
+  "reliability": 2,
+  "reliability_reason": "Propos repris par plusieurs sites, mais sources rumeur ou à recouper, sans source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Tebas accuse Al-Khelaïfi de détruire le football européen : le clash continue ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:00:00+00:00"
+ },
+ {
+  "id": "s20261205230316-118",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "tu es sur de te faire laminer sur la chaine lequipe obraniak critique les choix du tfc fac"
+  ],
+  "title": "Obraniak critique le choix du TFC face au PSG",
+  "category": "Déclarations",
+  "summary": "LesViolets.Com (rumeur) rapporte que Obraniak, sur La Chaîne L'Équipe, critique les choix tactiques de Toulouse face au PSG.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, citation non vérifiée.",
+  "mercato_status": "",
+  "tiktok_hook": "Obraniak tacle Toulouse avant le PSG : il a raison ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:05:00+00:00"
+ },
+ {
+  "id": "s20261205230316-119",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "mercato liverpool barcola expulse a chelsea la recrue a 125 m craque"
+  ],
+  "title": "Barcola exclu à Chelsea (titre DailyMercato)",
+  "category": "Autre",
+  "summary": "DailyMercato (rumeur) titre sur l'expulsion de Barcola à Chelsea et une recrue à 125 M€ qui craque, en la présentant comme recrue de Liverpool. Ce titre contredit les infos existantes (L'Équipe et RMC Sport, très fiables) ; le club de Barcola reste à vérifier.",
+  "reliability": 2,
+  "reliability_reason": "Contenu confirmé par des sources très fiables pour l'exclusion, mais contradiction sur le club et source rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Barcola expulsé à Chelsea : l'info est-elle bien la bonne ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:06:58+00:00"
+ },
+ {
+  "id": "s20261205230316-120",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "espanyol prete par le psg gabriel moscardo souffre dune rupture des ligaments croises",
+   "psg fin de saison pour moscardo a lespanyol",
+   "psg le couperet est tombe pour gabriel moscardo",
+   "psg terrible nouvelle pour gabriel moscardo prete a lespanyol barcelone"
+  ],
+  "title": "Gabriel Moscardo : blessure à l'Espanyol",
+  "category": "Infirmerie",
+  "summary": "MadeInParisiens (à recouper) rapporte que Gabriel Moscardo, prêté par le PSG à l'Espanyol, souffre d'une rupture des ligaments croisés. Maxifoot, But! Football Club et Onze Mondial (rumeurs) évoquent une fin de saison, sans précision de source primaire. Le diagnostic n'est pas confirmé par le club dans les titres.",
+  "reliability": 3,
+  "reliability_reason": "Une source à recouper (MadeInParisiens) avec plusieurs reprises rumeur concordantes sur la fin de saison ; pas de confirmation officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Moscardo : rupture des ligaments croisés, la saison est finie ?",
+  "tiktok_format": "Explication",
+  "priority": true,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T20:32:00+00:00"
+ },
+ {
+  "id": "s20261205230316-121",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "mercato psg luis campos a tranche face aux avances de chelsea et manchester united pour il",
+   "psg luis enrique et luis campos pas daccord sur cette recrue pour janvier"
+  ],
+  "title": "Zabarnyi et Campos : désaccord sur le recrutement",
+  "category": "Mercato",
+  "summary": "TOP Mercato (rumeur) rapporte que Luis Campos a tranché face aux avances de Chelsea et Manchester United pour Ilya Zabarnyi. Football365 (rumeur) évoque un désaccord entre Luis Enrique et Luis Campos sur une recrue pour janvier, sans nom précisé.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources rumeur, pas de déclaration officielle.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Luis Enrique et Campos ne seraient pas d'accord sur une recrue ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T21:06:36+00:00"
+ },
+ {
+  "id": "s20261205230316-122",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "zeigt was fur eine mannschaft wir sind enrique lobt sein psg"
+  ],
+  "title": "Luis Enrique lobe son PSG (OneFootball)",
+  "category": "Déclarations",
+  "summary": "OneFootball (rumeur) rapporte que Luis Enrique lobe son PSG : « Zeigt, was für eine Mannschaft wir sind ». Citation en allemand non recoupée par une source primaire.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, citation non vérifiée.",
+  "mercato_status": "",
+  "tiktok_hook": "Enrique : « Voilà quelle équipe nous sommes » ? Rumeur à vérifier.",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T19:50:10+00:00"
+ },
+ {
+  "id": "s20261205230316-123",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "on dirait le chef de file spirituel du sport europeen tebas sen prend encore a alkhelaifi",
+   "psg mercato javier tebas accuse nasser alkhelaifi de detruire le football europeen"
+  ],
+  "title": "Tebas contre Al-Khelaïfi : nouvelle salve",
+  "category": "Institutionnel",
+  "summary": "Tribuna.com et Homme Du Match (rumeurs) rapportent de nouvelles attaques de Javier Tebas contre Nasser Al-Khelaïfi, accusé de « détruire le football européen ». Les deux titres se recoupent sur le fond.",
+  "reliability": 2,
+  "reliability_reason": "Deux sites rumeur qui reprennent les mêmes propos.",
+  "mercato_status": "",
+  "tiktok_hook": "Tebas s'en prend encore à Al-Khelaïfi : que s'est-il passé cette fois ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T20:20:00+00:00"
+ },
+ {
+  "id": "s20261205230316-124",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "ademola lookman lache par diego simeone et si le psg en profitait au mercato dhiver"
+  ],
+  "title": "Lookman lâché par Simeone : piste PSG pour l'hiver ?",
+  "category": "Mercato",
+  "summary": "TOP Mercato (rumeur) évoque Ademola Lookman, lâché par Diego Simeone, et une possible piste du PSG pour le mercato d'hiver. Aucune offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, aucune offre.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Lookman lâché par Simeone : le PSG va-t-il frapper en janvier ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T20:29:01+00:00"
+ },
+ {
+  "id": "s20261205230316-125",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "le parc vendu au psg ca avance selon le maire de paris"
+  ],
+  "title": "Parc des Princes : vente au PSG « ça avance » (maire de Paris)",
+  "category": "Institutionnel",
+  "summary": "Foot01 (rumeur) rapporte que le maire de Paris affirme que la vente du Parc au PSG « ça avance ». Aucune date ni montant dans le titre.",
+  "reliability": 2,
+  "reliability_reason": "Propos du maire repris par une source rumeur, à vérifier auprès de la mairie.",
+  "mercato_status": "",
+  "tiktok_hook": "Le Parc vendu au PSG ? Le maire dit que ça avance.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T21:30:00+00:00"
+ },
+ {
+  "id": "s20261205230316-126",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "mercato psg 893 minutes chacun soule ou van bommel pour laile"
+  ],
+  "title": "Mercato PSG : Soulé ou Van Bommel pour l'aile ?",
+  "category": "Mercato",
+  "summary": "DailyMercato (rumeur) s'interroge sur le choix entre Soulé et Van Bommel pour l'aile, en mettant en avant 893 minutes de temps de jeu. Aucune offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, débat sans information officielle.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Soulé ou Van Bommel pour l'aile du PSG : qui ferait le meilleur choix ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T21:43:00+00:00"
+ },
+ {
+  "id": "s20261205230316-127",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "paris fc le mans 00 les notes des joueurs parisiens avec koleosho entreprenant sinayoko tr"
+  ],
+  "title": "Paris FC - Le Mans : notes des joueurs parisiens",
+  "category": "Matchs",
+  "summary": "Le Parisien (très fiable) publie les notes des joueurs parisiens lors de Paris FC - Le Mans (0-0), avec Koleosho mis en avant et Sinayoko jugé effacé. Ce match ne concerne pas le PSG (Paris FC).",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable, mais il s'agit du Paris FC et non du PSG.",
+  "mercato_status": "",
+  "tiktok_hook": "Paris FC - Le Mans : Koleosho a-t-il été le meilleur Parisien ?",
+  "tiktok_format": "Top 3",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T22:04:15+00:00"
+ },
+ {
+  "id": "s20261205230316-128",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "newspros rumeur le psg aurait tranche pour le remplacant de kvaratskhelia footy insider"
+  ],
+  "title": "Rumeur : le PSG aurait tranché pour le remplaçant de Kvaratskhelia",
+  "category": "Mercato",
+  "summary": "Les Titis du PSG relaient Footy Insider (rumeur) : le PSG aurait tranché pour le remplaçant de Kvaratskhelia. Le nom n'est pas indiqué dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur relayée, aucun nom ni source primaire.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : le PSG aurait déjà choisi le remplaçant de Kvara ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-05T23:03:16.757928+00:00",
+  "last_article_at": "2026-12-05T22:54:00+00:00"
+ },
+ {
   "id": "s20261204234816-74",
   "created_at": "2026-12-04T23:48:16.229086+00:00",
   "article_keys": [
@@ -435,25 +926,6 @@
   "last_article_at": "2026-12-05T15:05:00+00:00"
  },
  {
-  "id": "s20261205170316-101",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "psg et si le veritable zabarnyi etait enfin arrive",
-   "ilya zabarnyi devrait rester au psg"
-  ],
-  "title": "Zabarnyi devrait rester au PSG",
-  "category": "Mercato",
-  "summary": "AllezParis et Les Transferts (rumeurs) affirment que Ilya Zabarnyi devrait rester au PSG. Aucune offre ni départ confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Sources Rumeur, pas de source primaire.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Zabarnyi restera au PSG ? Deux médias le disent, sans preuve.",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T15:37:05+00:00"
- },
- {
   "id": "s20261205170316-102",
   "created_at": "2026-12-05T17:03:16.935794+00:00",
   "article_keys": [
@@ -649,30 +1121,6 @@
   "priority": false,
   "updated_at": "2026-12-05T17:02:51.721837+00:00",
   "last_article_at": "2026-12-04T22:56:49+00:00"
- },
- {
-  "id": "s20261205072652-83",
-  "created_at": "2026-12-05T07:26:52.000576+00:00",
-  "article_keys": [
-   "revelees les trois pistes prioritaires du psg pour cet hiver avec un ancien joueur de lom",
-   "mercato anis hadj moussa dans les petits papiers du psg",
-   "5 pistes pour remplacer kvara en janvier",
-   "mercato psg un buteur relance a istanbul revient dans les radars",
-   "mercato psg prete a lespanyol moscardo redoute une rupture des croises",
-   "mercato deux transferts en 5 mois le psg tente limpossible",
-   "mercato psg paris propose un premier contrat pro a kanabiyik et paisley"
-  ],
-  "title": "Mercato : pistes pour remplacer Kvara et renforts cet hiver",
-  "category": "Mercato",
-  "summary": "Selon Tribuna.com et Sport.fr (rumeurs), le PSG chercherait des renforts en janvier, Kvaratskhelia étant cité comme départ à remplacer. Des noms circulent (Anis Hadj Moussa selon El Moudjahid, Mora, Scherhant, Prestianni), sans offre ni contact confirmé. Deux titres (LiveFoot, Foot Parisien) évoquent un buteur relancé à Istanbul et un dossier de deux transferts en cinq mois, sans précision.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources de niveau Rumeur, aucune source primaire.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Rumeur : le PSG chercherait déjà un remplaçant à Kvara en janvier ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-05T07:26:52.000576+00:00",
-  "last_article_at": "2026-12-05T06:42:00+00:00"
  },
  {
   "id": "s20261205072652-84",
@@ -954,25 +1402,6 @@
   "priority": false,
   "updated_at": "2026-12-04T23:48:05.913805+00:00",
   "last_article_at": "2026-12-04T22:39:48+00:00"
- },
- {
-  "id": "s20261204074554-74",
-  "created_at": "2026-12-04T07:45:54.822150+00:00",
-  "article_keys": [
-   "rc lens oughourlian a boucle un accord qui rend deja dingue alkhelaifi au psg",
-   "le rc lens rejoint le syndicat de clubs europeens de javier tebas concurrent de lefc de na"
-  ],
-  "title": "RC Lens : accord Oughourlian rumeur",
-  "category": "Autre",
-  "summary": "L'Équipe (très fiable) rapporte que le RC Lens rejoint le syndicat de clubs européens de Javier Tebas, concurrent de l'EFC de Nasser Al-Khelaïfi. Le lien avec le PSG reste indirect.",
-  "reliability": 4,
-  "reliability_reason": "Source très fiable, lien avec le PSG indirect.",
-  "mercato_status": "",
-  "tiktok_hook": "Le RC Lens rejoint le camp Tebas : le PSG est-il concerné ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-04T23:48:05.913805+00:00",
-  "last_article_at": "2026-12-04T13:47:35+00:00"
  },
  {
   "id": "s20261204074535-67",
