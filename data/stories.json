@@ -1,5 +1,289 @@
 [
  {
+  "id": "s20261205230316-110",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "psg un forfait deja acte pour le derby"
+  ],
+  "title": "Rumeur de forfait pour le derby",
+  "category": "Infirmerie",
+  "summary": "Paris Supporters (rumeur) annonce un forfait pour le derby, sans nom ni confirmation.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur isolée sans nom",
+  "mercato_status": "",
+  "tiktok_hook": "Un forfait pour le derby ? Rien n'est confirmé pour l'instant.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-05T18:15:42+00:00"
+ },
+ {
+  "id": "s20261205230316-111",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "milizac psg les dates de louverture de la billetterie pour le 32e de finale de la coupe de",
+   "un moment fort a lapproche des fetes brest se rejouit daccueillir milizacpsg en coupe de f"
+  ],
+  "title": "Milizac-PSG : billetterie et accueil à Brest",
+  "category": "Matchs",
+  "summary": "",
+  "reliability": 4,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-05T19:30:00+00:00"
+ },
+ {
+  "id": "s20261205230316-120",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "espanyol prete par le psg gabriel moscardo souffre dune rupture des ligaments croises",
+   "psg fin de saison pour moscardo a lespanyol",
+   "psg le couperet est tombe pour gabriel moscardo",
+   "psg terrible nouvelle pour gabriel moscardo prete a lespanyol barcelone"
+  ],
+  "title": "Gabriel Moscardo : blessure à l'Espanyol",
+  "category": "Infirmerie",
+  "summary": "MadeInParisiens (à recouper) rapporte que Gabriel Moscardo, prêté à l'Espanyol, souffre d'une rupture des ligaments croisés. CNews, Paristeam, Maxifoot, But! Football Club et Onze Mondial évoquent aussi cette blessure, sans confirmation officielle du club.",
+  "reliability": 3,
+  "reliability_reason": "À recouper, plusieurs médias concordants, pas de confirmation club",
+  "mercato_status": "",
+  "tiktok_hook": "Gabriel Moscardo blessé ? La rupture évoquée reste à confirmer.",
+  "tiktok_format": "explication",
+  "priority": true,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-05T20:32:00+00:00"
+ },
+ {
+  "id": "s20261205170316-82",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg apres doue et kvara une nouvelle grosse blessure",
+   "football un joueur prete par le psg victime dune rupture du ligament croise du genou",
+   "apres kvaratskhelia et doue un troisieme joueur du psg victime dune rupture du ligament cr",
+   "psg et de trois terrible nouvelle pour gabriel moscardo actualite paris psg"
+  ],
+  "title": "Rumeur d'une nouvelle grosse blessure au PSG",
+  "category": "Infirmerie",
+  "summary": "VIPSG.Fr (rumeur) affirme qu'une nouvelle grosse blessure toucherait le PSG après Doué et Kvaratskhelia. Aucun nom ni confirmation.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur isolée",
+  "mercato_status": "",
+  "tiktok_hook": "Rumeur d'une nouvelle grosse blessure au PSG : à prendre avec des pincettes.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-06T12:27:00+00:00"
+ },
+ {
+  "id": "s20261205170316-97",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "premier league chelsea humilie liverpool a 11 contre 10 apres lexpulsion de bradley barcol",
+   "liverpool bradley barcola expulse lors du choc face a chelsea",
+   "dans le choc de la premier league chelsea ecrase un liverpool en grande difficulte bradley",
+   "bradley barcola expulse lors du choc de premier league entre chelsea et liverpool",
+   "premier league carton rouge un seul tir lapresmidi terrible de bradley barcola qui fait co"
+  ],
+  "title": "",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 3,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-05T16:32:25+00:00"
+ },
+ {
+  "id": "s20261206131345-156",
+  "created_at": "2026-12-06T13:13:45.502039+00:00",
+  "article_keys": [
+   "aston villapsg larbitre designe tres peu de cartons et un bon souvenir",
+   "un arbitre espagnol designe pour le match aston villapsg",
+   "ldc larbitre de aston villa psg designe et ca va rappeler un bon souvenir aux parisiens",
+   "ldc un arbitre espagnol au sifflet pour aston villa psg",
+   "discipline arbitre peu reference pour aston villapsg",
+   "ligue des champions un arbitre espagnol designe pour aston villapsg",
+   "ligue des champions voici larbitre pour le match du psg contre aston villa"
+  ],
+  "title": "Aston Villa/PSG : l'arbitre désigné",
+  "category": "Matchs",
+  "summary": "Plusieurs médias annoncent l'arbitre espagnol du match Aston Villa-PSG en Ligue des champions. L'Équipe (très fiable) confirme la désignation d'Alejandro Hernández Hernández ; les autres sources (Tribuna, Canal Supporters, CulturePSG, Foot Mercato, CNews, MadeInParisiens) concordent sur le nom sans annoncer de détail nouveau. Certains titres évoquent un « bon souvenir » sans précision.",
+  "reliability": 4,
+  "reliability_reason": "Très fiable (L'Équipe) avec plusieurs sources concordantes",
+  "mercato_status": "",
+  "tiktok_hook": "Qui va siffler Aston Villa-PSG ? Le verdict de l'arbitre est tombé.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-06T12:24:00+00:00"
+ },
+ {
+  "id": "s20261206131345-157",
+  "created_at": "2026-12-06T13:13:45.502039+00:00",
+  "article_keys": [
+   "alejandro hernandez sifflera aston villapsg en ligue des champions"
+  ],
+  "title": "Alejandro Hernández sifflera Aston Villa-PSG (Tu Futbolero)",
+  "category": "Matchs",
+  "summary": "Tu Futbolero (rumeur) affirme qu'Alejandro Hernández sifflera Aston Villa-PSG. Information cohérente avec la désignation rapportée par L'Équipe.",
+  "reliability": 4,
+  "reliability_reason": "Recoupé par L'Équipe (très fiable)",
+  "mercato_status": "",
+  "tiktok_hook": "Qui va siffler Aston Villa-PSG ? Le nom qui circule.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-06T09:49:17+00:00"
+ },
+ {
+  "id": "s20261206131345-158",
+  "created_at": "2026-12-06T13:13:45.502039+00:00",
+  "article_keys": [
+   "psg apres avoir convaincu en ligue 1 mika godts attendu au tournant en c1",
+   "psg luis enrique prepare une belle recompense pour mika godts en ligue des champions",
+   "newspros mika godts au psg pourquoi il faudra etre patient avec le jeune belge winamax fc",
+   "psg lizarazu attend beaucoup de godts",
+   "psg bixente lizarazu donne son avis sur la capacite de mika godts a compenser les absences",
+   "psg bixente lizarazu se prononce sur la capacite de mika godts a pallier les absences de d"
+  ],
+  "title": "Mika Godts attendu au tournant en C1",
+  "category": "Mercato",
+  "summary": "Plusieurs médias (TOP Mercato, Onze Mondial, Les Titis du PSG, Maxifoot) évoquent Mika Godts, attendu en Ligue des champions et appelé à compenser les absences de Doué et Kvaratskhelia selon Bixente Lizarazu (MadeInFoot, MadeInParisiens à recouper). Le Parisien (très fiable) avait déjà souligné qu'il « colle au système PSG ». Ce sont des analyses, sans annonce de transfert.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable (Le Parisien) sur l'analyse, reste de l'info en rumeurs",
+  "mercato_status": "",
+  "tiktok_hook": "Mika Godts, la pièce qui doit remplacer Doué et Kvaratskhelia ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:45.502039+00:00",
+  "last_article_at": "2026-12-06T11:55:00+00:00"
+ },
+ {
+  "id": "s20261206035023-136",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "13jl1 ferran torres atteint la barre des 100 buts en carriere en club",
+   "13jl1 luis enrique depasse laurent blanc et entre dans lhistoire du psg",
+   "13jl1 ferran torres marque face a toulouse et soffre un record vieux de cinq ans au psg on",
+   "13jl1 ferran torres egale deja les debuts de messi au psg avec deux fois moins de matchs",
+   "psg ferran torres affiche sa confiance avant aston villa",
+   "toulousepsg ferran torres se projette deja vers la ligue des champions",
+   "psg les verites de ferran torres sur ses debuts compliques"
+  ],
+  "title": "Ferran Torres : confiance affichée et débuts scrutés",
+  "category": "Matchs",
+  "summary": "Selon Tellement Foot, Ferran Torres affiche sa confiance avant Aston Villa, tandis que Football365 et ParisFans (rumeurs) reviennent sur ses débuts compliqués et sa projection vers la Ligue des Champions. Sports.fr (rumeur) évoque un Barça déjà résigné à son sujet, sans confirmation. Les records de buts évoqués ailleurs restent à vérifier.",
+  "reliability": 2,
+  "reliability_reason": "Uniquement des sources rumeur ou à recouper, sans déclaration officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Ferran Torres se confie sur ses débuts compliqués : c'est quoi la vérité ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-06T08:10:07+00:00"
+ },
+ {
+  "id": "s20261205230316-119",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "mercato liverpool barcola expulse a chelsea la recrue a 125 m craque",
+   "psg askou raconte comment paris a fait voler son plan en eclats",
+   "toulouse psg jens berthel askou frappe par lexigence de luis enrique envers ses joueurs"
+  ],
+  "title": "Askou raconte comment Paris a fait voler son plan",
+  "category": "Déclarations",
+  "summary": "Paristeam et live-mercato (rumeurs) rapportent que Jens Berthel Askou explique comment le PSG a fait voler son plan en éclats. Le contenu détaillé n'est pas précisé. PlanetePSG (rumeur) évoque aussi l'exigence de Luis Enrique envers ses joueurs, sans citation vérifiée.",
+  "reliability": 2,
+  "reliability_reason": "Sources rumeur seulement, contenu non précisé.",
+  "mercato_status": "",
+  "tiktok_hook": "Askou admet que le PSG a fait voler son plan en éclats ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-06T08:58:01+00:00"
+ },
+ {
+  "id": "s20261204234816-74",
+  "created_at": "2026-12-04T23:48:16.229086+00:00",
+  "article_keys": [
+   "jens berthel askou apres la defaite de toulouse face au psg le gros regret est detre entre",
+   "toulousepsg jens berthel askou reconnait la superiorite parisienne luis enrique salue la m"
+  ],
+  "title": "",
+  "category": "Déclarations",
+  "summary": "",
+  "reliability": 4,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-05T09:30:00+00:00"
+ },
+ {
+  "id": "s20261205170316-99",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "psg javier tebas relance son offensive contre nasser alkhelaifi",
+   "football plombe par lexpulsion de bradley barcola liverpool chute lourdement a chelsea"
+  ],
+  "title": "Liverpool chute à Chelsea après l'expulsion de Barcola",
+  "category": "Autre",
+  "summary": "Le Parisien (très fiable) rapporte que Liverpool chute lourdement à Chelsea, plombé par l'expulsion de Bradley Barcola. Ce match ne concerne pas le PSG directement, Barcola étant joueur parisien ; le lien est à considérer avec prudence.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable, cohérente avec L'Équipe et RMC Sport sur l'expulsion.",
+  "mercato_status": "",
+  "tiktok_hook": "Barcola expulsé à Chelsea : le PSG touché par ricochet ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-05T14:50:43+00:00"
+ },
+ {
+  "id": "s20261206131336-154",
+  "created_at": "2026-12-06T13:13:36.013130+00:00",
+  "article_keys": [
+   "mercato psg le barca deja resigne pour ferran torres"
+  ],
+  "title": "Mercato : le Barça serait résigné pour Ferran Torres ?",
+  "category": "Mercato",
+  "summary": "D'après Sports.fr (rumeur), le Barça serait déjà résigné pour Ferran Torres. Aucune offre ni contact n'est confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur isolée, aucune confirmation.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : le Barça aurait déjà fait une croix sur Ferran Torres ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-06T03:42:50+00:00"
+ },
+ {
+  "id": "s20261206131336-155",
+  "created_at": "2026-12-06T13:13:36.013130+00:00",
+  "article_keys": [
+   "psg decision actee pour le depart de torres"
+  ],
+  "title": "Foot01 annonce une décision sur le départ de Torres",
+  "category": "Mercato",
+  "summary": "Foot01 (rumeur) affirme qu'une décision serait actée pour le départ de Ferran Torres, sans précision dans le titre. Aucune source fiable ne confirme ce départ.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur, source rumeur seule.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Ferran Torres serait sur le départ ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-06T13:13:36.013130+00:00",
+  "last_article_at": "2026-12-06T07:20:00+00:00"
+ },
+ {
   "id": "s20261205072652-83",
   "created_at": "2026-12-05T07:26:52.000576+00:00",
   "article_keys": [
@@ -149,27 +433,6 @@
   "priority": false,
   "updated_at": "2026-12-06T03:50:23.512504+00:00",
   "last_article_at": "2026-12-05T14:55:00+00:00"
- },
- {
-  "id": "s20261206035023-136",
-  "created_at": "2026-12-06T03:50:23.512504+00:00",
-  "article_keys": [
-   "13jl1 ferran torres atteint la barre des 100 buts en carriere en club",
-   "13jl1 luis enrique depasse laurent blanc et entre dans lhistoire du psg",
-   "13jl1 ferran torres marque face a toulouse et soffre un record vieux de cinq ans au psg on",
-   "13jl1 ferran torres egale deja les debuts de messi au psg avec deux fois moins de matchs"
-  ],
-  "title": "Ferran Torres et Luis Enrique : records au PSG",
-  "category": "Matchs",
-  "summary": "Les Titis du PSG (rumeur) rapportent plusieurs records après Toulouse-PSG : Ferran Torres atteint 100 buts en carrière en club, égale les débuts de Messi au PSG avec deux fois moins de matchs, et égale un record vieux de cinq ans (Onze Mondial). Luis Enrique dépasse Laurent Blanc dans l'histoire du PSG selon le même site. Ces chiffres sont à vérifier auprès de sources officielles.",
-  "reliability": 2,
-  "reliability_reason": "Plusieurs titres d'un même site rumeur, reprenant Onze Mondial sans source primaire.",
-  "mercato_status": "",
-  "tiktok_hook": "Ferran Torres, Messi, Laurent Blanc : les records qui tombent au PSG (à vérifier)",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-06T03:50:23.512504+00:00",
-  "last_article_at": "2026-12-05T18:55:00+00:00"
  },
  {
   "id": "s20261206035023-137",
@@ -599,43 +862,6 @@
   "last_article_at": "2026-12-05T19:57:14+00:00"
  },
  {
-  "id": "s20261205230316-110",
-  "created_at": "2026-12-05T23:03:16.757928+00:00",
-  "article_keys": [
-   "psg un forfait deja acte pour le derby"
-  ],
-  "title": "Rumeur de forfait pour le derby",
-  "category": "Infirmerie",
-  "summary": "Paris Supporters (rumeur) annonce un forfait déjà acté pour le derby. Le joueur concerné n'est pas nommé dans le titre et aucune confirmation officielle n'existe.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur, joueur non identifié.",
-  "mercato_status": "",
-  "tiktok_hook": "Rumeur de forfait pour le derby : qui manquerait à l'appel ?",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-05T23:03:16.757928+00:00",
-  "last_article_at": "2026-12-05T18:15:42+00:00"
- },
- {
-  "id": "s20261205230316-111",
-  "created_at": "2026-12-05T23:03:16.757928+00:00",
-  "article_keys": [
-   "milizac psg les dates de louverture de la billetterie pour le 32e de finale de la coupe de",
-   "un moment fort a lapproche des fetes brest se rejouit daccueillir milizacpsg en coupe de f"
-  ],
-  "title": "Milizac-PSG : billetterie et accueil à Brest",
-  "category": "Matchs",
-  "summary": "Selon Foot Amateur Bretagne (rumeur), les dates d'ouverture de la billetterie pour Milizac-PSG (32es de finale de Coupe de France) sont connues. Foot National (rumeur) indique que Brest se réjouit d'accueillir la rencontre. Cela rejoint l'info déjà connue selon laquelle L'Équipe situe le match à Brest.",
-  "reliability": 4,
-  "reliability_reason": "Lieu confirmé par L'Équipe (très fiable) dans une info existante ; détails de billetterie non vérifiés.",
-  "mercato_status": "",
-  "tiktok_hook": "Milizac-PSG à Brest : à quelle date ouvre la billetterie ?",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-05T23:03:16.757928+00:00",
-  "last_article_at": "2026-12-05T19:30:00+00:00"
- },
- {
   "id": "s20261205230316-112",
   "created_at": "2026-12-05T23:03:16.757928+00:00",
   "article_keys": [
@@ -761,45 +987,6 @@
   "priority": false,
   "updated_at": "2026-12-05T23:03:16.757928+00:00",
   "last_article_at": "2026-12-05T19:05:00+00:00"
- },
- {
-  "id": "s20261205230316-119",
-  "created_at": "2026-12-05T23:03:16.757928+00:00",
-  "article_keys": [
-   "mercato liverpool barcola expulse a chelsea la recrue a 125 m craque"
-  ],
-  "title": "Barcola exclu à Chelsea (titre DailyMercato)",
-  "category": "Autre",
-  "summary": "DailyMercato (rumeur) titre sur l'expulsion de Barcola à Chelsea et une recrue à 125 M€ qui craque, en la présentant comme recrue de Liverpool. Ce titre contredit les infos existantes (L'Équipe et RMC Sport, très fiables) ; le club de Barcola reste à vérifier.",
-  "reliability": 2,
-  "reliability_reason": "Contenu confirmé par des sources très fiables pour l'exclusion, mais contradiction sur le club et source rumeur.",
-  "mercato_status": "",
-  "tiktok_hook": "Barcola expulsé à Chelsea : l'info est-elle bien la bonne ?",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-05T23:03:16.757928+00:00",
-  "last_article_at": "2026-12-05T19:06:58+00:00"
- },
- {
-  "id": "s20261205230316-120",
-  "created_at": "2026-12-05T23:03:16.757928+00:00",
-  "article_keys": [
-   "espanyol prete par le psg gabriel moscardo souffre dune rupture des ligaments croises",
-   "psg fin de saison pour moscardo a lespanyol",
-   "psg le couperet est tombe pour gabriel moscardo",
-   "psg terrible nouvelle pour gabriel moscardo prete a lespanyol barcelone"
-  ],
-  "title": "Gabriel Moscardo : blessure à l'Espanyol",
-  "category": "Infirmerie",
-  "summary": "MadeInParisiens (à recouper) rapporte que Gabriel Moscardo, prêté par le PSG à l'Espanyol, souffre d'une rupture des ligaments croisés. Maxifoot, But! Football Club et Onze Mondial (rumeurs) évoquent une fin de saison, sans précision de source primaire. Le diagnostic n'est pas confirmé par le club dans les titres.",
-  "reliability": 3,
-  "reliability_reason": "Une source à recouper (MadeInParisiens) avec plusieurs reprises rumeur concordantes sur la fin de saison ; pas de confirmation officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Moscardo : rupture des ligaments croisés, la saison est finie ?",
-  "tiktok_format": "Explication",
-  "priority": true,
-  "updated_at": "2026-12-05T23:03:16.757928+00:00",
-  "last_article_at": "2026-12-05T20:32:00+00:00"
  },
  {
   "id": "s20261205230316-121",
@@ -948,25 +1135,6 @@
   "last_article_at": "2026-12-05T22:54:00+00:00"
  },
  {
-  "id": "s20261204234816-74",
-  "created_at": "2026-12-04T23:48:16.229086+00:00",
-  "article_keys": [
-   "jens berthel askou apres la defaite de toulouse face au psg le gros regret est detre entre",
-   "toulousepsg jens berthel askou reconnait la superiorite parisienne luis enrique salue la m"
-  ],
-  "title": "Askou reconnaît la supériorité parisienne",
-  "category": "Déclarations",
-  "summary": "Selon L'Équipe (très fiable), l'entraîneur toulousain Jens Berthel Askou reconnaît la supériorité parisienne et regrette la mi-temps à 2-0. Il affirme n'avoir jamais vu le PSG de Luis Enrique lever le pied.",
-  "reliability": 4,
-  "reliability_reason": "Source très fiable, plusieurs reprises concordantes.",
-  "mercato_status": "",
-  "tiktok_hook": "L'entraîneur adverse admet la supériorité du PSG : le constat qui fait réagir.",
-  "tiktok_format": "réaction",
-  "priority": true,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T09:30:00+00:00"
- },
- {
   "id": "s20261204234816-75",
   "created_at": "2026-12-04T23:48:16.229086+00:00",
   "article_keys": [
@@ -1029,24 +1197,6 @@
   "priority": false,
   "updated_at": "2026-12-05T17:03:16.935794+00:00",
   "last_article_at": "2026-12-05T12:19:27+00:00"
- },
- {
-  "id": "s20261205170316-82",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "psg apres doue et kvara une nouvelle grosse blessure"
-  ],
-  "title": "Rumeur d'une nouvelle grosse blessure au PSG",
-  "category": "Infirmerie",
-  "summary": "VIPSG.Fr (rumeur) affirme qu'une nouvelle grosse blessure toucherait le PSG après Doué et Kvaratskhelia. Aucun nom ni confirmation officielle dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Unique source Rumeur, titre racoleur sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "Encore une blessure au PSG ? Une rumeur annonce un nouveau coup dur, à vérifier.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T12:41:32+00:00"
  },
  {
   "id": "s20261205170316-83",
@@ -1307,28 +1457,6 @@
   "last_article_at": "2026-12-05T14:29:00+00:00"
  },
  {
-  "id": "s20261205170316-97",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "premier league chelsea humilie liverpool a 11 contre 10 apres lexpulsion de bradley barcol",
-   "liverpool bradley barcola expulse lors du choc face a chelsea",
-   "dans le choc de la premier league chelsea ecrase un liverpool en grande difficulte bradley",
-   "bradley barcola expulse lors du choc de premier league entre chelsea et liverpool",
-   "premier league carton rouge un seul tir lapresmidi terrible de bradley barcola qui fait co"
-  ],
-  "title": "Bradley Barcola exclu lors de Chelsea-Liverpool",
-  "category": "Autre",
-  "summary": "Selon L'Équipe et RMC Sport (très fiables), Bradley Barcola a été expulsé lors du choc de Premier League entre Chelsea et Liverpool, Chelsea s'imposant. Selon Foot Mercato (à recouper), Chelsea humilie Liverpool à 11 contre 10. Le fait que Barcola joue pour Liverpool est contradictoire avec les autres titres : à vérifier, le titre semble confondre les clubs.",
-  "reliability": 3,
-  "reliability_reason": "Source très fiable sur l'expulsion, mais incohérence sur le club de Barcola dans les titres.",
-  "mercato_status": "",
-  "tiktok_hook": "Barcola expulsé dans le choc Chelsea-Liverpool : un match à 11 contre 10 pour les Reds.",
-  "tiktok_format": "chrono",
-  "priority": false,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T16:32:25+00:00"
- },
- {
   "id": "s20261205170316-98",
   "created_at": "2026-12-05T17:03:16.935794+00:00",
   "article_keys": [
@@ -1345,24 +1473,6 @@
   "priority": false,
   "updated_at": "2026-12-05T17:03:16.935794+00:00",
   "last_article_at": "2026-12-05T14:30:00+00:00"
- },
- {
-  "id": "s20261205170316-99",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "psg javier tebas relance son offensive contre nasser alkhelaifi"
-  ],
-  "title": "Tebas relance son offensive contre Al-Khelaïfi",
-  "category": "Institutionnel",
-  "summary": "PlanetePSG.com (rumeur) rapporte que Javier Tebas relance son offensive contre Nasser Al-Khelaïfi. Le lien avec l'info sur le RC Lens et le syndicat de clubs de Tebas reste indirect.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée.",
-  "mercato_status": "",
-  "tiktok_hook": "Tebas contre Al-Khelaïfi : nouvelle offensive, selon PlanetePSG.",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T14:37:01+00:00"
  },
  {
   "id": "s20261205170316-100",
