@@ -1,5 +1,487 @@
 [
  {
+  "id": "s20261205072652-83",
+  "created_at": "2026-12-05T07:26:52.000576+00:00",
+  "article_keys": [
+   "revelees les trois pistes prioritaires du psg pour cet hiver avec un ancien joueur de lom",
+   "mercato anis hadj moussa dans les petits papiers du psg",
+   "5 pistes pour remplacer kvara en janvier",
+   "mercato psg un buteur relance a istanbul revient dans les radars",
+   "mercato psg prete a lespanyol moscardo redoute une rupture des croises",
+   "mercato deux transferts en 5 mois le psg tente limpossible",
+   "mercato psg paris propose un premier contrat pro a kanabiyik et paisley",
+   "mercato termines les millions du qatar luis enrique a trouve la nouvelle arme fatale du ps"
+  ],
+  "title": "Mercato : Luis Enrique et la « nouvelle arme fatale »",
+  "category": "Mercato",
+  "summary": "LiveFoot (rumeur) annonce que Luis Enrique aurait trouvé la « nouvelle arme fatale » du PSG, sans nom ni offre précisé. Le titre évoque une fin des millions qataris.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement une source rumeur, titre racoleur sans nom ni offre.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Luis Enrique aurait trouvé sa « nouvelle arme fatale »… mais qui ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T22:59:59+00:00"
+ },
+ {
+  "id": "s20261206035023-129",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg ferran torres enfin le reveil"
+  ],
+  "title": "Ferran Torres : réveil et record de buts",
+  "category": "Matchs",
+  "summary": "Selon Les Titis du PSG (rumeur), Ferran Torres atteindrait la barre des 100 buts en carrière en club, après un but face à Toulouse qui lui offre un record vieux de cinq ans au PSG (Onze Mondial, rumeur). AfricaFootUnited (rumeur) parle d'un réveil. Ces chiffres restent à vérifier auprès d'une source officielle.",
+  "reliability": 2,
+  "reliability_reason": "Reprises de sites rumeur, pas de source primaire ni officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Ferran Torres bientôt à 100 buts en club ? Le record avancé par la presse, à vérifier",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T10:09:23+00:00"
+ },
+ {
+  "id": "s20261206035023-130",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "toute lactualite du paris saintgermain"
+  ],
+  "title": "Actualité PSG : publication générique du club",
+  "category": "Institutionnel",
+  "summary": "Le compte officiel du PSG publie une page générale « Toute l'actualité du Paris Saint-Germain », sans contenu précis dans le titre.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle du club, mais contenu non précisé.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG publie son actu du jour, mais quel contenu ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T12:09:04+00:00"
+ },
+ {
+  "id": "s20261206035023-131",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "snipes habille le streetwear aux couleurs du psg avec une collection reservee dabord a ses"
+  ],
+  "title": "Snipes : collection streetwear PSG réservée aux membres",
+  "category": "Autre",
+  "summary": "Fresh Mag Paris (rumeur) annonce une collection streetwear aux couleurs du PSG chez Snipes, réservée d'abord à ses membres. Il s'agit d'un contenu boutique/promotionnel.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, sujet commercial.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T12:35:19+00:00"
+ },
+ {
+  "id": "s20261206035023-132",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "senny mayulu candidat au trophee unfp du joueur du mois de novembre"
+  ],
+  "title": "Senny Mayulu candidat au Trophée UNFP",
+  "category": "Autre",
+  "summary": "Tu Futbolero (rumeur) annonce que Senny Mayulu est candidat au Trophée UNFP du joueur du mois de novembre. Les Titis du PSG et Paris Supporters relaient une sélection en Ligue 1 pour ce trophée, et le PSG publie un appel au vote pour Mayulu.",
+  "reliability": 4,
+  "reliability_reason": "Candidature relayée par plusieurs médias et par le club (appel au vote officiel), mais le vote et le résultat ne sont pas encore connus.",
+  "mercato_status": "",
+  "tiktok_hook": "Senny Mayulu en lice pour le joueur du mois : votez pour lui ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T11:22:50+00:00"
+ },
+ {
+  "id": "s20261206035023-133",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "toulouse psg le constat sans filtre de christ tape apres la defaite"
+  ],
+  "title": "Toulouse-PSG : le constat de Christ Tapé",
+  "category": "Déclarations",
+  "summary": "PlanetePSG.com (rumeur) rapporte le constat de Christ Tapé après la défaite de son équipe face au PSG. Le contenu précis de ses propos n'est pas indiqué dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, contenu non détaillé.",
+  "mercato_status": "",
+  "tiktok_hook": "Christ Tapé fait son constat après Toulouse-PSG, mais que dit-il ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T13:59:47+00:00"
+ },
+ {
+  "id": "s20261206035023-134",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newsclub on dirait le chef de file spirituel du sport europeen tebas sen prend encore a al"
+  ],
+  "title": "Tebas s'en prend encore à Al-Khelaïfi",
+  "category": "Institutionnel",
+  "summary": "Selon Cadena SER (relayé par Les Titis du PSG, rumeur), Javier Tebas s'en prend encore à Nasser Al-Khelaïfi en le qualifiant de « chef de file spirituel du sport européen ». Ce nouvel épisode s'inscrit dans le conflit déjà connu entre les deux hommes, sans confirmation officielle.",
+  "reliability": 2,
+  "reliability_reason": "Reprise d'un média espagnol via un site rumeur, cohérent avec les autres sources sur le conflit.",
+  "mercato_status": "",
+  "tiktok_hook": "Tebas remet ça contre Al-Khelaïfi : « chef de file spirituel du sport européen »",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T14:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-135",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros il a besoin detre a son meilleur poste en numero 9 braun veut voir dembele en poi"
+  ],
+  "title": "Braun veut voir Dembélé en numéro 9",
+  "category": "Déclarations",
+  "summary": "Selon RMC Sport (très fiable, relayé par Les Titis du PSG), Braun estime que Dembélé doit être à son meilleur poste, en numéro 9. Cela rejoint le débat sur le positionnement de Dembélé.",
+  "reliability": 3,
+  "reliability_reason": "Source très fiable (RMC Sport), mais relayée par un site rumeur et une seule source identifiée.",
+  "mercato_status": "",
+  "tiktok_hook": "Dembélé en numéro 9 ? L'avis de Braun",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T14:55:00+00:00"
+ },
+ {
+  "id": "s20261206035023-136",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "13jl1 ferran torres atteint la barre des 100 buts en carriere en club",
+   "13jl1 luis enrique depasse laurent blanc et entre dans lhistoire du psg",
+   "13jl1 ferran torres marque face a toulouse et soffre un record vieux de cinq ans au psg on",
+   "13jl1 ferran torres egale deja les debuts de messi au psg avec deux fois moins de matchs"
+  ],
+  "title": "Ferran Torres et Luis Enrique : records au PSG",
+  "category": "Matchs",
+  "summary": "Les Titis du PSG (rumeur) rapportent plusieurs records après Toulouse-PSG : Ferran Torres atteint 100 buts en carrière en club, égale les débuts de Messi au PSG avec deux fois moins de matchs, et égale un record vieux de cinq ans (Onze Mondial). Luis Enrique dépasse Laurent Blanc dans l'histoire du PSG selon le même site. Ces chiffres sont à vérifier auprès de sources officielles.",
+  "reliability": 2,
+  "reliability_reason": "Plusieurs titres d'un même site rumeur, reprenant Onze Mondial sans source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Ferran Torres, Messi, Laurent Blanc : les records qui tombent au PSG (à vérifier)",
+  "tiktok_format": "top 3",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T18:55:00+00:00"
+ },
+ {
+  "id": "s20261206035023-137",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "rashford au psg ca devient tres serieux"
+  ],
+  "title": "Rashford au PSG : le dossier se précise ?",
+  "category": "Mercato",
+  "summary": "Foot01 (rumeur) affirme que le dossier Rashford au PSG devient « très sérieux ». Aucune offre ni contact confirmé dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, aucune offre ni contact confirmé.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Rashford au PSG, le dossier devient-il sérieux ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T17:00:00+00:00"
+ },
+ {
+  "id": "s20261206035023-138",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "aston villa la folie a villa park avant la venue du psg en ligue des champions"
+  ],
+  "title": "Aston Villa : ambiance à Villa Park avant PSG",
+  "category": "Matchs",
+  "summary": "Paris Supporters (rumeur) évoque une ambiance survoltée à Villa Park avant la venue du PSG en Ligue des champions. Aucun fait précis dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, article d'ambiance sans fait vérifiable.",
+  "mercato_status": "",
+  "tiktok_hook": "Villa Park en folie avant Aston Villa-PSG",
+  "tiktok_format": "avant/après",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T17:05:12+00:00"
+ },
+ {
+  "id": "s20261206035023-139",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros benoit costil sinquiete de lexposition trop rapide dakliouche au psg rmc sport"
+  ],
+  "title": "Costil s'inquiète de l'exposition d'Akliouche",
+  "category": "Déclarations",
+  "summary": "Selon RMC Sport (très fiable, relayé par Les Titis du PSG), Benoît Costil s'inquiète de l'exposition trop rapide d'Akliouche au PSG.",
+  "reliability": 3,
+  "reliability_reason": "Source très fiable (RMC Sport), relayée par un site rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Costil s'inquiète pour Akliouche : trop exposé, trop vite ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T17:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-140",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg un titi en lice pour une belle recompense"
+  ],
+  "title": "Un Titi en lice pour une récompense",
+  "category": "Autre",
+  "summary": "Paris Supporters (rumeur) annonce qu'un supporter parisien (Titi) est en lice pour une récompense, sans précision dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, contenu non précisé.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T17:27:59+00:00"
+ },
+ {
+  "id": "s20261206035023-141",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg un defenseur de ligue 1 a 60 millions deuros dans le viseur",
+   "psg deux geants veulent recruter zabarnyi",
+   "mercato psg illia zabarnyi suscite de nouvelles convoitises",
+   "mercato psg la premier league a loffensive pour zabarnyi"
+  ],
+  "title": "Zabarnyi et Upamecano : intérêts de clubs",
+  "category": "Mercato",
+  "summary": "Plusieurs sites rumeur évoquent l'intérêt pour des défenseurs : Foot01 affirme que deux géants veulent recruter Zabarnyi, Tellement Foot et Foot Sur 7 évoquent de nouvelles convoitises ou une offensive de Premier League, et VIPSG.Fr annonce un défenseur de Ligue 1 à 60 M€ dans le viseur. Les Titis du PSG (rumeur) affirment que le PSG fonce sur Upamecano (clause abordable, selon Riles). Aucune offre ni contact confirmé ; les clubs et noms restent non confirmés.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources rumeur, sans offre ni contact confirmé.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Zabarnyi et Upamecano dans le viseur, mais aucune offre confirmée",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-06T00:38:00+00:00"
+ },
+ {
+  "id": "s20261206035023-142",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "premier league aston villa revient des enfers face a crystal palace avant daffronter le ps"
+  ],
+  "title": "Aston Villa revient des enfers face à Crystal Palace",
+  "category": "Matchs",
+  "summary": "MadeInFoot (à recouper) rapporte qu'Aston Villa revient des enfers face à Crystal Palace avant d'affronter le PSG en Ligue des champions. Cela rejoint les infos déjà connues sur Ibrahim Mbaye et le match de Villa.",
+  "reliability": 2,
+  "reliability_reason": "Une source à recouper, concordante avec d'autres titres mais sans source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Aston Villa miraculé avant d'accueillir le PSG ?",
+  "tiktok_format": "avant/après",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T18:41:00+00:00"
+ },
+ {
+  "id": "s20261206035023-143",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros senny mayulu en lice pour le titre de joueur du mois de novembre en ligue 1"
+  ],
+  "title": "Senny Mayulu en lice pour le joueur du mois en Ligue 1",
+  "category": "Autre",
+  "summary": "Les Titis du PSG (rumeur) annoncent que Senny Mayulu est en lice pour le titre de joueur du mois de novembre en Ligue 1. Cela rejoint l'info sur la candidature au Trophée UNFP.",
+  "reliability": 2,
+  "reliability_reason": "Information relayée par un site rumeur, concordante avec d'autres titres.",
+  "mercato_status": "",
+  "tiktok_hook": "Mayulu en lice pour le joueur du mois : votez pour lui ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T19:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-144",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "13jl1 ligue 1 le psg dernier rempart infranchissable avant la pause a domicile"
+  ],
+  "title": "Ligue 1 : le PSG dernier rempart à domicile",
+  "category": "Matchs",
+  "summary": "Les Titis du PSG (rumeur) affirment que le PSG est le dernier rempart infranchissable avant la pause à domicile en Ligue 1. Information d'analyse sans détail chiffré dans le titre.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, article d'analyse.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG, dernier rempart infranchissable en L1 ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T19:55:00+00:00"
+ },
+ {
+  "id": "s20261206035023-145",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros ligue des champions le psg a 1012 matchs dun exploit historique du real madrid th"
+  ],
+  "title": "Real Madrid : le PSG à 10-12 matchs d'un exploit",
+  "category": "Autre",
+  "summary": "The Touchline (relayé par Les Titis du PSG, rumeur) évoque le PSG à 10-12 matchs d'un exploit historique du Real Madrid en Ligue des champions. Le titre ne précise pas l'exploit.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, titre peu explicite.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T20:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-146",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newsanciens kangin lee revele le role de diego simeone dans son depart du psg et son arriv"
+  ],
+  "title": "Kang-in Lee et le rôle de Simeone dans son départ",
+  "category": "Mercato",
+  "summary": "Selon AS (relayé par Les Titis du PSG, rumeur), Kang-in Lee révèle le rôle de Diego Simeone dans son départ du PSG et son arrivée à l'Atlético de Madrid. Cela rejoint l'info déjà connue sur les propos de Kang-in Lee, non confirmés officiellement.",
+  "reliability": 1,
+  "reliability_reason": "Reprise rumeur, sources non indépendantes, aucune confirmation officielle.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : Simeone aurait joué un rôle dans le départ de Kang-in Lee",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T20:55:00+00:00"
+ },
+ {
+  "id": "s20261206035023-147",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros le prodige du barca iu martinez cite kvaratskhelia comme son joueur prefere marca"
+  ],
+  "title": "Iu Martínez cite Kvaratskhelia",
+  "category": "Autre",
+  "summary": "Selon Marca (relayé par Les Titis du PSG, rumeur), le jeune Barcelonais Iu Martínez cite Kvaratskhelia comme son joueur préféré.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, anecdote sans enjeu sportif direct.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T21:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-148",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "podcasts le coup du mou du pfc muet face au mans les parisiens calent en championnat 0512"
+  ],
+  "title": "Le PSG muet face au Mans, les parisiens calent en championnat",
+  "category": "Matchs",
+  "summary": "RMC Sport (très fiable) évoque un podcast sur le Paris FC muet face au Mans et les parisiens qui calent en championnat. Ce titre concerne le Paris FC et non le PSG.",
+  "reliability": 3,
+  "reliability_reason": "Source très fiable, mais sujet concernant le Paris FC et non le PSG.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T23:10:22+00:00"
+ },
+ {
+  "id": "s20261206035023-149",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg u17 paris fc u17 heure du match et compositions championnat u17"
+  ],
+  "title": "PSG U17 - Paris FC U17 : heure et compositions",
+  "category": "Matchs",
+  "summary": "LiveFoot (rumeur) annonce l'heure et les compositions du match PSG U17 - Paris FC U17. Information de niveau jeunes.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, niveau jeunes, aucun résultat.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-05T23:52:38+00:00"
+ },
+ {
+  "id": "s20261206035023-150",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "mercato le barca a fixe un prix pour balde le paris saintgermain en a pris note",
+   "cet attaquant a 50 m a deja ete contacte par le paris saintgermain"
+  ],
+  "title": "Mercato : Baldé et autres pistes à 50 M€",
+  "category": "Mercato",
+  "summary": "Sport.fr (rumeur) affirme que le Barça a fixé un prix pour Baldé et que le PSG en a pris note. Le même site évoque un attaquant à 50 M€ déjà contacté par le PSG. Aucune offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur unique, sans offre ni contact confirmé.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : le PSG aurait pris note du prix de Baldé",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-06T02:02:00+00:00"
+ },
+ {
+  "id": "s20261206035023-151",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg a toulouse la 10e victoire de suite a fini a dix apres le carton rouge de mayulu"
+  ],
+  "title": "Toulouse-PSG : victoire à dix après le rouge à Mayulu",
+  "category": "Matchs",
+  "summary": "Jeunesfooteux (rumeur) rapporte la 10e victoire de suite du PSG à Toulouse, achevée à dix après le carton rouge de Mayulu. Ces faits sont cohérents avec le résultat 2-0 déjà connu.",
+  "reliability": 4,
+  "reliability_reason": "Fait cohérent avec le score confirmé et plusieurs sources, mais source rumeur seule ici.",
+  "mercato_status": "",
+  "tiktok_hook": "10e victoire d'affilée… mais à dix après le rouge de Mayulu",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-06T00:20:26+00:00"
+ },
+ {
+  "id": "s20261206035023-152",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros ballon dor africain 2026 hakimi a ecrase mane et diaz le detail des votes devoile"
+  ],
+  "title": "Ballon d'Or africain 2026 : Hakimi devant Mané et Diaz",
+  "category": "Autre",
+  "summary": "Les Titis du PSG (rumeur) relaient des votes du Ballon d'Or africain 2026 où Achraf Hakimi devancerait Mané et Diaz. Information reprise d'une source rumeur, à vérifier.",
+  "reliability": 1,
+  "reliability_reason": "Reprise d'un site rumeur, aucun résultat officiel dans les titres.",
+  "mercato_status": "",
+  "tiktok_hook": "Hakimi devant Mané au Ballon d'Or africain ? Les votes à vérifier",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-06T00:25:00+00:00"
+ },
+ {
+  "id": "s20261206035023-153",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "newspros rumeur le psg fonce sur dayot upamecano sa clause liberatoire est abordable riles"
+  ],
+  "title": "Le PSG fonce sur Upamecano ?",
+  "category": "Mercato",
+  "summary": "Les Titis du PSG (rumeur), citant Riles, affirment que le PSG fonce sur Dayot Upamecano et que sa clause libératoire est abordable. Aucune offre confirmée.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur relayée, aucune source primaire.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : le PSG fonce sur Upamecano, clause abordable ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-06T03:50:23.512504+00:00",
+  "last_article_at": "2026-12-06T00:55:00+00:00"
+ },
+ {
   "id": "s20261205170316-101",
   "created_at": "2026-12-05T17:03:16.935794+00:00",
   "article_keys": [
@@ -17,31 +499,6 @@
   "priority": false,
   "updated_at": "2026-12-05T23:03:16.757928+00:00",
   "last_article_at": "2026-12-05T15:37:05+00:00"
- },
- {
-  "id": "s20261205072652-83",
-  "created_at": "2026-12-05T07:26:52.000576+00:00",
-  "article_keys": [
-   "revelees les trois pistes prioritaires du psg pour cet hiver avec un ancien joueur de lom",
-   "mercato anis hadj moussa dans les petits papiers du psg",
-   "5 pistes pour remplacer kvara en janvier",
-   "mercato psg un buteur relance a istanbul revient dans les radars",
-   "mercato psg prete a lespanyol moscardo redoute une rupture des croises",
-   "mercato deux transferts en 5 mois le psg tente limpossible",
-   "mercato psg paris propose un premier contrat pro a kanabiyik et paisley",
-   "mercato termines les millions du qatar luis enrique a trouve la nouvelle arme fatale du ps"
-  ],
-  "title": "Mercato : Luis Enrique et la « nouvelle arme fatale »",
-  "category": "Mercato",
-  "summary": "LiveFoot (rumeur) annonce que Luis Enrique aurait trouvé la « nouvelle arme fatale » du PSG, sans nom ni offre précisé. Le titre évoque une fin des millions qataris.",
-  "reliability": 1,
-  "reliability_reason": "Titre racoleur d'un site rumeur, aucune source primaire.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Rumeur : la nouvelle arme fatale du PSG, c'est qui ?",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-05T23:03:16.757928+00:00",
-  "last_article_at": "2026-12-05T22:59:59+00:00"
  },
  {
   "id": "s20261204074554-74",
