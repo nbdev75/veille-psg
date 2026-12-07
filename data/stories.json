@@ -11,14 +11,14 @@
   ],
   "title": "Rumeur d'une nouvelle grosse blessure au PSG",
   "category": "Infirmerie",
-  "summary": "VIPSG.Fr (rumeur) affirme qu'un troisième joueur du PSG serait victime d'une rupture des ligaments croisés, après Doué et Kvaratskhelia. Aucun nom ni confirmation.",
+  "summary": "VIPSG.Fr (rumeur) affirme qu'un troisième joueur du PSG serait victime d'une rupture des ligaments croisés, après Doué et Kvaratskhelia. Aucun nom ni confirmation officielle.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des sources rumeur.",
+  "reliability_reason": "Uniquement une source rumeur.",
   "mercato_status": "",
-  "tiktok_hook": "Rumeur : une 3e rupture des ligaments croisés au PSG ?",
-  "tiktok_format": "Réaction",
+  "tiktok_hook": "Un 3e blessé aux ligaments croisés ? Rien n'est confirmé, la rumeur circule.",
+  "tiktok_format": "réaction",
   "priority": false,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
   "last_article_at": "2026-12-06T17:36:00+00:00"
  },
  {
@@ -50,19 +50,23 @@
    "psg fabian ruiz vers un nouveau forfait face a aston villa en ligue des champions",
    "tres bonne nouvelle pour fabian ruiz avant aston villa psg",
    "aston villa psg surprise un blesse va faire son retour",
-   "tv aston villa psg a quelle heure et sur quelle chaine"
+   "tv aston villa psg a quelle heure et sur quelle chaine",
+   "aston villa psg excellente nouvelle pour fabian ruiz avant villa park",
+   "supercoupe deurope aston villa peutil creer la surprise face au psg",
+   "psg nuno mendes contraint de sortir sur blessure",
+   "psg un seul doute avant aston villa"
   ],
-  "title": "Aston Villa-PSG : points sur les absents, la compo et Fabián Ruiz",
+  "title": "Aston Villa-PSG : compo, doutes et absents",
   "category": "Matchs",
-  "summary": "L'Équipe (très fiable) indique qu'il reste un doute sur Fabián Ruiz avant Aston Villa-PSG en Ligue des champions. Le Parisien (très fiable) annonce qu'il revient dans le groupe parisien pour le déplacement à Birmingham ; MadeInParisiens (à recouper) évoque plutôt un nouveau forfait possible, ce qui contredit le retour annoncé. CulturePSG (à recouper) parle de 5 absents dont 4 importants, peu d'incertains ; Onze Mondial (rumeur) évoque un gros forfait supplémentaire, sans nom. Les autres pages (Paris Supporters, PlanetePSG, Tu Futbolero, Canal Supporters, ParisFans, Football365) sont des rumeurs sur la compo ou le retour de Ruiz.",
+  "summary": "L'Équipe (très fiable) indique qu'il reste un doute sur Fabián Ruiz avant Aston Villa-PSG en Ligue des champions. Pour Ruiz, PlanetePSG (rumeur) parle d'une « excellente nouvelle » et AfricaFootUnited (rumeur) évoque un seul doute ; MadeInFoot (à recouper) évoque plutôt un Villa qui pourrait créer la surprise, sans fait nouveau sur les absents. Les infos restent contradictoires : retour annoncé d'un côté, nouveau forfait possible de l'autre.",
   "reliability": 4,
-  "reliability_reason": "Le Parisien très fiable confirme le retour de Fabián Ruiz, mais L'Équipe évoque un doute et MadeInParisiens un possible forfait : sources contradictoires.",
+  "reliability_reason": "Source très fiable (L'Équipe) avec d'autres sources concordant sur un doute, mais retour de Ruiz contesté selon les sites.",
   "mercato_status": "",
-  "tiktok_hook": "Fabián Ruiz revient ou pas ? Le Parisien dit oui, L'Équipe parle de doute",
-  "tiktok_format": "Avant/après",
+  "tiktok_hook": "Fabián Ruiz sera-t-il dans le groupe à Birmingham ? Les infos se contredisent.",
+  "tiktok_format": "débat",
   "priority": true,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
-  "last_article_at": "2026-12-06T21:20:00+00:00"
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T22:29:48+00:00"
  },
  {
   "id": "s20261206131345-158",
@@ -90,19 +94,22 @@
    "newspros rumeur le psg pret a miser 100 millions deuros sur antonio nusa sport",
    "psg le premier verdict dedulundi spaghetti sur lintegration de mika godts",
    "pfc le psg kebbal ne reve pas",
-   "psgparis fc ilan kebbal annonce la couleur"
+   "psgparis fc ilan kebbal annonce la couleur",
+   "un marseillais au psg loffensive se confirme",
+   "le psg veut jules kounde jusqua 50 m pour le barca",
+   "classement ligue 1 lom sempare de la 2e place le psg garde huit points davance apres la 13"
   ],
-  "title": "Mercato PSG : rumeurs multiples (Campos, Ngoy, Nusa, Kroupi, Safonov...)",
+  "title": "Mercato PSG : rumeurs multiples",
   "category": "Mercato",
-  "summary": "Plusieurs sites rumeur évoquent des pistes sans offre confirmée : Nusa (Les Titis du PSG, Tu Futbolero : Leipzig voudrait 100 M€, Luis Enrique refuserait selon Sport.fr), Safonov plutôt que Suzuki (DailyMercato), Nathan Ngoy (PlanetePSG), Kroupi (Sport.fr), un défenseur à 50 M€ (But! Football Club), un Marseillais pour remplacer Doué (Mercato365). Mediasportif (rumeur) affirme que Chelsea et Man United ont tenté leur chance pour un cadre parisien, réponse « catégorique ». L'Équipe (très fiable) explique que le PSG ne regrette pas le transfert avorté de Zion Suzuki l'été dernier. Mika Godts : Edu-Lundi Spaghetti (PlanetePSG, rumeur) donne son avis, sans transfert.",
-  "reliability": 2,
-  "reliability_reason": "Très peu de sources fiables ; l'essentiel repose sur des rumeurs non concordantes.",
+  "summary": "Un Marseillais au PSG (Foot01, rumeur) et Jules Koundé à 50 M€ pour le Barça (Tu Futbolero, rumeur) sont évoqués sans offre confirmée. Ce sont des rumeurs isolées, à prendre avec prudence.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sites rumeur, aucune source primaire.",
   "mercato_status": "Rumeur",
-  "tiktok_hook": "Mercato PSG : 10 pistes en une soirée, laquelle est vraie ?",
-  "tiktok_format": "Top 3",
+  "tiktok_hook": "Un Marseillais au PSG ? Foot01 l'affirme, sans aucune preuve.",
+  "tiktok_format": "réaction",
   "priority": false,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
-  "last_article_at": "2026-12-06T21:43:00+00:00"
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T22:04:00+00:00"
  },
  {
   "id": "s20261205072652-83",
@@ -116,19 +123,21 @@
    "mercato deux transferts en 5 mois le psg tente limpossible",
    "mercato psg paris propose un premier contrat pro a kanabiyik et paisley",
    "mercato termines les millions du qatar luis enrique a trouve la nouvelle arme fatale du ps",
-   "limbroglio qui la empeche de venir a ete une bonne nouvelle pourquoi le psg ne regrette pa"
+   "limbroglio qui la empeche de venir a ete une bonne nouvelle pourquoi le psg ne regrette pa",
+   "le psg na finalement aucun regret concernant le transfert avorte de zion suzuki",
+   "newspros le psg na finalement aucun regret concernant le transfert avorte de zion suzuki l"
   ],
   "title": "Zion Suzuki : le PSG ne regrette pas le transfert avorté",
   "category": "Mercato",
-  "summary": "Selon L'Équipe (très fiable), le PSG ne regrette pas le transfert avorté de Zion Suzuki l'été dernier, l'imbroglio ayant été jugé « une bonne nouvelle ».",
+  "summary": "Selon L'Équipe (très fiable), le PSG ne regrette pas le transfert avorté de Zion Suzuki l'été dernier, l'imbroglio ayant été jugé « une bonne nouvelle ». Tribuna.com et Les Titis du PSG relaient la même info en la citant à L'Équipe.",
   "reliability": 3,
-  "reliability_reason": "Une source très fiable seule, sans recoupement.",
+  "reliability_reason": "Une source très fiable (L'Équipe) ; les reprises (Tribuna, Titis) ne sont pas indépendantes.",
   "mercato_status": "",
-  "tiktok_hook": "Le PSG ne regrette pas d'avoir raté Zion Suzuki ?",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "Le PSG ne regrette pas d'avoir raté Zion Suzuki. Pourquoi ?",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
-  "last_article_at": "2026-12-06T17:45:00+00:00"
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T22:25:00+00:00"
  },
  {
   "id": "s20261206035023-130",
@@ -143,19 +152,138 @@
    "defaite face au psg les adieux de mckenzie et le tirage de la cdf les 7 infos a retenir de",
    "6jc1 fabian ruiz disponible face a aston villa de nouveaux details devoiles le parisien",
    "le programme du psg cette semaine aston villa et paris fc pour la derniere au parc",
-   "psg outre doue et kvara encore un gros forfait pour luis enrique a aston villa"
+   "psg outre doue et kvara encore un gros forfait pour luis enrique a aston villa",
+   "starligue le psg ne sarrete pas"
   ],
-  "title": "Autres infos PSG : Tokyo, StarLigue, U17",
+  "title": "StarLigue : le PSG ne s'arrête pas",
   "category": "Autre",
-  "summary": "Le PSG (site officiel) annonce que Nzuzi Diasivi finit 5e du Grand Slam de Tokyo et deux Parisiennes 7e. Le PSG féminin ou handball est concerné par la StarLigue, mais hors football principal. Les U17 du PSG s'adjugent le derby (CulturePSG, à recouper).",
-  "reliability": 4,
-  "reliability_reason": "Résultat officiel pour Tokyo ; autres infos à recouper.",
+  "summary": "Sports.fr (rumeur) évoque le PSG dans la StarLigue, hors football principal.",
+  "reliability": 1,
+  "reliability_reason": "Source rumeur, contenu hors football.",
   "mercato_status": "",
-  "tiktok_hook": "Nzuzi Diasivi 5e à Tokyo : le PSG brille hors football",
-  "tiktok_format": "Chrono",
+  "tiktok_hook": "",
+  "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
   "last_article_at": "2026-12-06T21:42:55+00:00"
+ },
+ {
+  "id": "s20261206214638-159",
+  "created_at": "2026-12-06T21:46:38.833483+00:00",
+  "article_keys": [
+   "psg un 3e joueur victile dune rupture des ligaments croises lincroyable serie noire"
+  ],
+  "title": "Rumeur : un 3e joueur du PSG blessé aux ligaments croisés",
+  "category": "Infirmerie",
+  "summary": "VIPSG.Fr (rumeur) affirme à nouveau qu'un troisième joueur du PSG serait blessé aux ligaments croisés, sans nom ni confirmation officielle.",
+  "reliability": 1,
+  "reliability_reason": "Même source rumeur que l'info déjà connue.",
+  "mercato_status": "",
+  "tiktok_hook": "Un 3e blessé aux ligaments croisés ? Rien n'est confirmé, la rumeur circule.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T17:36:00+00:00"
+ },
+ {
+  "id": "s20261205230316-111",
+  "created_at": "2026-12-05T23:03:16.757928+00:00",
+  "article_keys": [
+   "milizac psg les dates de louverture de la billetterie pour le 32e de finale de la coupe de",
+   "un moment fort a lapproche des fetes brest se rejouit daccueillir milizacpsg en coupe de f",
+   "coupe de france tout savoir sur la billetterie pour le match milizacpsg"
+  ],
+  "title": "Milizac-PSG : billetterie",
+  "category": "Matchs",
+  "summary": "Contenu billetterie, à ignorer.",
+  "reliability": 4,
+  "reliability_reason": "Billetterie hors veille vidéo.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T15:08:33+00:00"
+ },
+ {
+  "id": "s20261205170316-97",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "premier league chelsea humilie liverpool a 11 contre 10 apres lexpulsion de bradley barcol",
+   "liverpool bradley barcola expulse lors du choc face a chelsea",
+   "dans le choc de la premier league chelsea ecrase un liverpool en grande difficulte bradley",
+   "bradley barcola expulse lors du choc de premier league entre chelsea et liverpool",
+   "premier league carton rouge un seul tir lapresmidi terrible de bradley barcola qui fait co"
+  ],
+  "title": "",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 3,
+  "reliability_reason": "Info existante sans contenu.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-05T16:32:25+00:00"
+ },
+ {
+  "id": "s20261206035023-151",
+  "created_at": "2026-12-06T03:50:23.512504+00:00",
+  "article_keys": [
+   "psg a toulouse la 10e victoire de suite a fini a dix apres le carton rouge de mayulu"
+  ],
+  "title": "Toulouse-PSG : victoire à dix après le rouge à Mayulu",
+  "category": "Matchs",
+  "summary": "Jeunesfooteux (rumeur) rapporte la 10e victoire de suite du PSG à Toulouse, achevée à dix après le carton rouge de Mayulu.",
+  "reliability": 4,
+  "reliability_reason": "Cohérent avec le score 2-0 déjà connu.",
+  "mercato_status": "",
+  "tiktok_hook": "Mayulu expulsé à Toulouse : le PSG gagne quand même 2-0 à dix.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T00:20:26+00:00"
+ },
+ {
+  "id": "s20261205170316-81",
+  "created_at": "2026-12-05T17:03:16.935794+00:00",
+  "article_keys": [
+   "luis enriquecette mentalite dans ce type de match est necessaire"
+  ],
+  "title": "",
+  "category": "Déclarations",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "Non renseigné.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-05T12:19:27+00:00"
+ },
+ {
+  "id": "s20261207031810-159",
+  "created_at": "2026-12-07T03:18:10.077564+00:00",
+  "article_keys": [
+   "tfc 02 psg le but annonce pour ferran torres revient a mckenzie la ffl sen regale",
+   "tfc 02 psg les notes des toulousains",
+   "restes sigur ou tape la data divise sur le meilleur toulousain face au psg",
+   "tfc 02 psg pouvaiton esperer mieux lemission en direct ici",
+   "starligue le psg ne sarrete pas"
+  ],
+  "title": "TFC 0-2 PSG : réactions et notes côté Toulouse",
+  "category": "Matchs",
+  "summary": "Toulouse s'est incliné 2-0 face au PSG. Les sites rapportent les notes des Toulousains, le débat sur le meilleur joueur toulousain (Restes, Sigur ou Tapé selon la data) et un but attribué à McKenzie plutôt qu'à Ferran Torres (LesViolets.Com, rumeur). Le résultat 2-0 est déjà connu.",
+  "reliability": 4,
+  "reliability_reason": "Score 2-0 cohérent avec les infos déjà connues ; détails (notes, but attribué) issus d'un seul site rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Le but de Ferran Torres attribué à un Toulousain ? Le débat enflamme les réseaux.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-07T03:18:10.077564+00:00",
+  "last_article_at": "2026-12-06T18:13:45+00:00"
  },
  {
   "id": "s20261205230316-107",
@@ -178,24 +306,6 @@
   "last_article_at": "2026-12-06T17:59:00+00:00"
  },
  {
-  "id": "s20261206214638-159",
-  "created_at": "2026-12-06T21:46:38.833483+00:00",
-  "article_keys": [
-   "psg un 3e joueur victile dune rupture des ligaments croises lincroyable serie noire"
-  ],
-  "title": "Rumeur : un 3e joueur du PSG blessé aux ligaments croisés",
-  "category": "Infirmerie",
-  "summary": "VIPSG.Fr (rumeur) affirme qu'un troisième joueur du PSG serait victime d'une rupture des ligaments croisés, parlant d'une « incroyable série noire ». Aucun nom ni confirmation officielle dans le titre ; cela rejoint la rumeur de nouvelle grosse blessure déjà connue.",
-  "reliability": 1,
-  "reliability_reason": "Seule source rumeur, aucun nom.",
-  "mercato_status": "",
-  "tiktok_hook": "Rumeur d'une 3e blessure grave au PSG ?",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-06T21:46:38.833483+00:00",
-  "last_article_at": "2026-12-06T17:36:00+00:00"
- },
- {
   "id": "s20261205230316-110",
   "created_at": "2026-12-05T23:03:16.757928+00:00",
   "article_keys": [
@@ -212,26 +322,6 @@
   "priority": false,
   "updated_at": "2026-12-06T21:46:28.722377+00:00",
   "last_article_at": "2026-12-05T18:15:42+00:00"
- },
- {
-  "id": "s20261205230316-111",
-  "created_at": "2026-12-05T23:03:16.757928+00:00",
-  "article_keys": [
-   "milizac psg les dates de louverture de la billetterie pour le 32e de finale de la coupe de",
-   "un moment fort a lapproche des fetes brest se rejouit daccueillir milizacpsg en coupe de f",
-   "coupe de france tout savoir sur la billetterie pour le match milizacpsg"
-  ],
-  "title": "Milizac-PSG : billetterie et accueil à Brest",
-  "category": "Matchs",
-  "summary": "Billetterie de Coupe de France pour Milizac-PSG (Ouest-France, à recouper). Contenu billetterie, à ignorer pour la veille vidéo.",
-  "reliability": 4,
-  "reliability_reason": "Info existante.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-06T21:46:28.722377+00:00",
-  "last_article_at": "2026-12-06T15:08:33+00:00"
  },
  {
   "id": "s20261205230316-120",
@@ -253,28 +343,6 @@
   "priority": false,
   "updated_at": "2026-12-06T21:46:28.722377+00:00",
   "last_article_at": "2026-12-05T20:32:00+00:00"
- },
- {
-  "id": "s20261205170316-97",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "premier league chelsea humilie liverpool a 11 contre 10 apres lexpulsion de bradley barcol",
-   "liverpool bradley barcola expulse lors du choc face a chelsea",
-   "dans le choc de la premier league chelsea ecrase un liverpool en grande difficulte bradley",
-   "bradley barcola expulse lors du choc de premier league entre chelsea et liverpool",
-   "premier league carton rouge un seul tir lapresmidi terrible de bradley barcola qui fait co"
-  ],
-  "title": "",
-  "category": "Autre",
-  "summary": "",
-  "reliability": 3,
-  "reliability_reason": "Info existante sans titre.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-06T21:46:28.722377+00:00",
-  "last_article_at": "2026-12-05T16:32:25+00:00"
  },
  {
   "id": "s20261206131345-157",
@@ -1052,24 +1120,6 @@
   "last_article_at": "2026-12-05T23:52:38+00:00"
  },
  {
-  "id": "s20261206035023-151",
-  "created_at": "2026-12-06T03:50:23.512504+00:00",
-  "article_keys": [
-   "psg a toulouse la 10e victoire de suite a fini a dix apres le carton rouge de mayulu"
-  ],
-  "title": "Toulouse-PSG : victoire à dix après le rouge à Mayulu",
-  "category": "Matchs",
-  "summary": "Jeunesfooteux (rumeur) rapporte la 10e victoire de suite du PSG à Toulouse, achevée à dix après le carton rouge de Mayulu. Ces faits sont cohérents avec le résultat 2-0 déjà connu.",
-  "reliability": 4,
-  "reliability_reason": "Fait cohérent avec le score confirmé et plusieurs sources, mais source rumeur seule ici.",
-  "mercato_status": "",
-  "tiktok_hook": "10e victoire d'affilée… mais à dix après le rouge de Mayulu",
-  "tiktok_format": "chrono",
-  "priority": false,
-  "updated_at": "2026-12-06T03:50:23.512504+00:00",
-  "last_article_at": "2026-12-06T00:20:26+00:00"
- },
- {
   "id": "s20261206035023-152",
   "created_at": "2026-12-06T03:50:23.512504+00:00",
   "article_keys": [
@@ -1374,24 +1424,6 @@
   "priority": false,
   "updated_at": "2026-12-05T17:03:16.935794+00:00",
   "last_article_at": "2026-12-05T10:33:00+00:00"
- },
- {
-  "id": "s20261205170316-81",
-  "created_at": "2026-12-05T17:03:16.935794+00:00",
-  "article_keys": [
-   "luis enriquecette mentalite dans ce type de match est necessaire"
-  ],
-  "title": "Luis Enrique : « Cette mentalité dans ce type de match est nécessaire »",
-  "category": "Déclarations",
-  "summary": "Selon Canal Supporters PSG 24-7 (rumeur), Luis Enrique met en avant la mentalité nécessaire dans ce type de match. Citation non vérifiée par une source fiable dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Source de niveau Rumeur, citation non recoupée.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique parle de mentalité : c'est ce qu'il aurait dit, selon une source non vérifiée ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-05T17:03:16.935794+00:00",
-  "last_article_at": "2026-12-05T12:19:27+00:00"
  },
  {
   "id": "s20261205170316-83",
