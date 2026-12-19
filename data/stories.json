@@ -33,19 +33,371 @@
    "psg pas de choix du futur stade avant 2027 parc des princes massy et poissy toujours en co",
    "le psg reporte le choix de son futur stade a 2027",
    "gros coup de froid dans le mercato du psg",
-   "jt foot mercato gros coup de froid dans le mercato du psg"
+   "jt foot mercato gros coup de froid dans le mercato du psg",
+   "futur stade du psg un report qui seme le doute sur lavenir au parc des princes"
   ],
   "title": "Futur stade : le PSG reporte sa décision",
   "category": "Institutionnel",
-  "summary": "Selon L'Équipe et RMC Sport (très fiables), le PSG reporte sa décision sur le futur stade (Parc des Princes, Massy ou Poissy). Eurosport, Ouest-France, MadeInParisiens et MadeInFoot (à recouper) relaient le report, certains évoquant 2027 sans confirmation officielle. Plusieurs sites rumeur parlent aussi de « Parc des Princes sauvé pour un an » ou de Poissy toujours en attente : ces détails ne sont pas confirmés par les sources très fiables.",
+  "summary": "Footeo News (rumeur) relaie à son tour le report de la décision sur le futur stade, qui sème le doute sur l'avenir au Parc des Princes. Aucune annonce officielle nouvelle ; les détails (Massy, Poissy, 2027) restent non confirmés.",
   "reliability": 4,
-  "reliability_reason": "Deux sources très fiables (L'Équipe, RMC Sport) concordantes, plus plusieurs relais à recouper.",
+  "reliability_reason": "Dossier déjà noté 4 (sources très fiables L'Équipe et RMC Sport). Le nouveau titre n'est qu'une reprise rumeur, sans source indépendante supplémentaire.",
   "mercato_status": "",
-  "tiktok_hook": "Le PSG repousse sa décision sur son futur stade : ce que l'on sait vraiment.",
+  "tiktok_hook": "Le PSG repousse le choix de son futur stade : le Parc des Princes est-il toujours dans la course ?",
   "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T20:50:00+00:00"
+ },
+ {
+  "id": "s20261218173948-126",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "club la date de reprise du psg se precise",
+   "psg le programme de la reprise hivernale est fixe"
+  ],
+  "title": "Programme de la reprise hivernale du PSG",
+  "category": "Institutionnel",
+  "summary": "Selon PlanetePSG (rumeur), le programme de la reprise hivernale serait fixé, sans détail vérifiable. CulturePSG (à recouper) annonçait seulement que la date de reprise se précise.",
+  "reliability": 2,
+  "reliability_reason": "Une seule source rumeur pour le programme, et une source à recouper sans date.",
+  "mercato_status": "",
+  "tiktok_hook": "La reprise hivernale du PSG se précise, mais le programme est-il vraiment fixé ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T15:31:19+00:00"
+ },
+ {
+  "id": "s20261218173948-127",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "psg luis enrique na pas oublie la defaite face au paris fc",
+   "luis enrique message fort avant milizacpsg",
+   "psg luis enrique avertit avant milizac en coupe de france",
+   "saintpierre milizac psg le grand secret de luis enrique pour eviter le relachement apres l",
+   "psg luis enrique si on arrive en pensant que le match sera facile"
+  ],
+  "title": "Luis Enrique avertit avant Milizac",
+  "category": "Déclarations",
+  "summary": "Selon MadeInParisiens (à recouper), Luis Enrique met en garde : « Si on arrive en pensant que le match sera facile... ». Paris Supporters et PlanetePSG (rumeurs) relaient la même idée. Propos non confirmés officiellement.",
+  "reliability": 2,
+  "reliability_reason": "Citation reprise par des sites à recouper et rumeurs, sans source officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "« Si on arrive en pensant que le match sera facile... » : Luis Enrique se méfie de Milizac ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T19:10:30+00:00"
+ },
+ {
+  "id": "s20261218173948-128",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "psg luis enrique avant saintpierre milizac psg si on arrive en pensant que le match sera f",
+   "psg luis enrique sur limportance du turnover",
+   "saintpierre milizac psg luis enrique faitil de la coupe de france une priorite",
+   "psg cest clairement un attaquant luis enrique fixe le role de quentin ndjantou",
+   "saintpierre milizac psg comment luis enrique prepare ce duel desequilibre face a une n2",
+   "psg le ballon dor ousmane dembele incertain pour le 32e de finale de la coupe de france fa"
+  ],
+  "title": "Dembélé incertain pour Milizac",
+  "category": "Infirmerie",
+  "summary": "Ouest-France (à recouper) et maville.com (rumeur) donnent Dembélé incertain pour le 32e de Coupe de France face à Milizac. Aucune information médicale officielle.",
+  "reliability": 2,
+  "reliability_reason": "Incertitude relayée par une source à recouper et une rumeur, sans communiqué du club.",
+  "mercato_status": "",
+  "tiktok_hook": "Dembélé incertain pour Milizac ? Ce qu'on sait (et ce qu'on ne sait pas)",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T18:25:00+00:00"
+ },
+ {
+  "id": "s20261218173948-130",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "flash luis enrique confirme pour ousmane dembele avant milizac",
+   "video milizac psg on sait deja la difficulte de ce match luis enrique redoute un match pie"
+  ],
+  "title": "Luis Enrique redoute un match piège",
+  "category": "Déclarations",
+  "summary": "Ouest-France (à recouper) rapporte que Luis Enrique redoute un match piège à Milizac, dans une vidéo. Propos non confirmés par une source officielle.",
+  "reliability": 2,
+  "reliability_reason": "Source à recouper, une seule référence.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique redoute un match piège contre Milizac : la vidéo qui fait réagir",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T18:08:47+00:00"
+ },
+ {
+  "id": "s20261218173948-134",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "live la conference de presse de luis enrique avant le 32e de coupe de france",
+   "coupe de france 32e de finale saintpierre milizac fc paris saintgermain",
+   "lexcitation des amateurs de la saintpierre milizac avant le match de leur vie contre le ps",
+   "sp milizac paris saintgermain qui sont ces joueurs et benevoles exceptionnels qui se prepa",
+   "portrait un combat de plus et une juste recompense atteint dun cancer des testicules ce jo",
+   "video milizac psg on sait deja la difficulte de ce match luis enrique redoute un match pie",
+   "milizac psg le petit club breton atil vraiment sa chance en coupe de france les sites de p",
+   "psg mercato vitinha et zaireemery recoivent une offre de prolongation jusquen 2032",
+   "milizac psg la compo probable chevalier reprend les buts",
+   "plusieurs titis presents dans le groupe du psg pour milizac",
+   "akliouche faux 9 deux titis titulaires contre milizac",
+   "saintpierre milizacpsg lequipe parisienne annoncee avec une grande rotation",
+   "podcasts allo jerome corentin jacob defenseur de milizac futur adversaire du psg 1812",
+   "podcasts chevalier va enfin rejouer avec le psg avec valentin jamin 1812"
+  ],
+  "title": "Mercato et Ayari",
+  "category": "Mercato",
+  "summary": "Paris Supporters (rumeur) annonce que trois clubs foncent sur Khalil Ayari et que Paris aurait déjà tranché, sans précision.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur, aucune source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Trois clubs sur Khalil Ayari, Paris aurait déjà tranché ? Rumeur à prendre avec des pincettes",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T19:13:00+00:00"
+ },
+ {
+  "id": "s20261218173948-135",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "psg mercato bye bye chevalier paris lance loffensive pour son futur gardien",
+   "mercato je reviendrais au psg khalil ayari la pepite parisienne affole leurope apres son p",
+   "gros coup de froid dans le mercato du psg",
+   "jt foot mercato gros coup de froid dans le mercato du psg"
+  ],
+  "title": "Coup de froid dans le mercato du PSG",
+  "category": "Mercato",
+  "summary": "Foot Mercato (à recouper) affirme qu'il y a un gros coup de froid dans le mercato du PSG, sans préciser le dossier concerné.",
+  "reliability": 2,
+  "reliability_reason": "Source à recouper, titre vague.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Gros coup de froid dans le mercato du PSG ? Mais lequel de dossier ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T17:55:00+00:00"
+ },
+ {
+  "id": "s20261218215117-159",
+  "created_at": "2026-12-18T21:51:17.072468+00:00",
+  "article_keys": [
+   "psg luis enrique fait une grande annonce pour lucas chevalier"
+  ],
+  "title": "Chevalier : Luis Enrique confirme la première (rumeur)",
+  "category": "Matchs",
+  "summary": "Foot Sur 7 (rumeur) affirme que Luis Enrique confirme la grande première de Lucas Chevalier. Foot01 (rumeur) évoque un dernier match avant un départ en Italie, non confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des rumeurs, pas de source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Rumeur : Luis Enrique aurait confirmé la titularisation de Chevalier ? Et un départ en Italie ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T18:06:00+00:00"
+ },
+ {
+  "id": "s20261218173948-115",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "un revenant va etre titulaire avec le psg contre milizac",
+   "lucas chevalier titulaire avec le psg apres 330 jours dabsence",
+   "une premiere depuis le 23 janvier chevalier titulaire avec le psg contre saintpierre miliz",
+   "milizac psg lucas chevalier sera titulaire dans les buts parisiens lors du 32e de finale d",
+   "coupe de france psg lucas chevalier titulaire face a saintpierre de milizac",
+   "mercato psg titulaire pour la 1re fois depuis janvier chevalier en vitrine",
+   "saintpierre milizac psg luis enrique officialise le grand retour de lucas chevalier",
+   "psg lucas chevalier sera titulaire dans les buts parisiens lors du 32e de finale de la cou",
+   "coupe de france je vais faire tourner lucas chevalier va profiter de la rotation lors de m",
+   "coupe de france lucas chevalier retrouve enfin la competition apres onze mois sur le banc ",
+   "psg luis enrique avant saintpierre milizac psg si on arrive en pensant que le match sera f",
+   "saintpierre milizac psg comment luis enrique prepare ce duel desequilibre face a une n2",
+   "saintpierre milizac psg luis enrique faitil de la coupe de france une priorite",
+   "psg luis enrique sur limportance du turnover",
+   "live la conference de presse de luis enrique avant le 32e de coupe de france",
+   "ce match est une fete a quelques jours de milizac psg la figure du football breton christo",
+   "milizac face au psg en coupe de france cest loccasion de montrer qu on peut essayer de ren",
+   "je pensais que safonov etait une des limites du psg dans sa quete de double il ma fait men"
+  ],
+  "title": "Lucas Chevalier titulaire contre Milizac en Coupe de France",
+  "category": "Matchs",
+  "summary": "Selon Eurosport (à recouper), Lucas Chevalier serait titulaire pour le 32e face à Milizac, sa première depuis le 23 janvier. RMC Sport (très fiable, podcast) annonce aussi Chevalier titulaire. Une source rumeur évoque un départ en Italie, non confirmé.",
+  "reliability": 3,
+  "reliability_reason": "RMC Sport (très fiable) et Eurosport (à recouper) concordent sur la titularisation, mais sans compo officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Chevalier titulaire contre Milizac : son retour attendu depuis le 23 janvier ?",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T16:15:01+00:00"
+ },
+ {
+  "id": "s20261218174000-146",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "milizacpsg une chance sur 10 millions avant le 32e",
+   "match premieres tendances pour les compositions de milizacpsg",
+   "milizac psg le ballon dor ousmane dembele incertain pour le 32e de finale de la coupe de f",
+   "video milizac psg flash dans le visage ambition nba le coach alexis capela raconte sa foll",
+   "la date de reprise des joueurs du psg apres la treve hivernale",
+   "match au moins 3 cadres dispenses de milizacpsg",
+   "saintpierre de milizacpsg la composition probable des parisiens avec chevalier boly et ndj",
+   "vitinha futur entraineur la certitude de luis enrique au psg",
+   "psg dugarry ne comprend pas pour dembele"
+  ],
+  "title": "Milizac-PSG : avant le 32e de Coupe de France",
+  "category": "Matchs",
+  "summary": "Le Parisien (très fiable) donne une composition probable avec Chevalier, Boly et Ndjantou titulaires. Ouest-France (à recouper) annonce Dembélé incertain et CulturePSG (à recouper) évoque au moins trois cadres dispensés. Aucune composition officielle.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable (Le Parisien) sur une compo probable, complétée par des sources à recouper.",
+  "mercato_status": "",
+  "tiktok_hook": "Avant Milizac : trois cadres dispensés ? La compo probable du PSG",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T17:26:15+00:00"
+ },
+ {
+  "id": "s20261218174000-147",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "psg mercato voici pourquoi le club parisien ne pourra pas compter sur son jeune gardien av"
+  ],
+  "title": "Gardien parisien absent jusqu'en 2027 (rumeur)",
+  "category": "Infirmerie",
+  "summary": "Homme Du Match (rumeur) affirme que le jeune gardien du PSG ne pourra pas compter sur lui avant 2027. Aucun détail médical vérifiable.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur isolée sans détail médical ni source officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Rumeur : un gardien du PSG absent jusqu'en 2027 ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T16:32:00+00:00"
+ },
+ {
+  "id": "s20261218174000-148",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "psg luis enrique a annonce avoir trouve un nouveau buteur qui cartonne"
+  ],
+  "title": "Luis Enrique et un nouveau buteur (rumeur)",
+  "category": "Déclarations",
+  "summary": "But! Football Club (rumeur) affirme que Luis Enrique a annoncé avoir trouvé un nouveau buteur, sans nom.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur sans nom ni citation vérifiable.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique aurait trouvé un nouveau buteur ? Qui serait-ce ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T16:40:00+00:00"
+ },
+ {
+  "id": "s20261218174000-149",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "rc lens psg mercato leca cible khalil ayari et sa reponse est deja tombee"
+  ],
+  "title": "RC Lens : Leca cible Khalil Ayari (rumeur)",
+  "category": "Mercato",
+  "summary": "Mediasportif (rumeur) affirme que Leca cible Khalil Ayari. Aucun élément officiel.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur isolée sans source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Rumeur : le RC Lens veut Khalil Ayari ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T17:05:00+00:00"
+ },
+ {
+  "id": "s20261218174000-150",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "omlevski le psg derriere la sanction un collectif a des doutes"
+  ],
+  "title": "OM-Levski : le PSG derrière la sanction ?",
+  "category": "Autre",
+  "summary": "Foot01 (rumeur) évoque une position du PSG derrière une sanction dans le dossier OM-Levski. Hors sujet direct, non confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur, sujet hors PSG direct.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG derrière une sanction contre l'OM ? Rumeur à vérifier",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T17:00:00+00:00"
+ },
+ {
+  "id": "s20261218173948-121",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "les feminines du psg connaissent leur adversaire en barrage de luwcl",
+   "ligue des champions feminine le tirage au sort des barrages pour le psg et le paris fc",
+   "ligue des champions feminine barrages de la phase a elimination directe romareal madrid pa",
+   "ligue des champions feminine i tirage i le psg tombe sur arsenal en barrages le pfc face a",
+   "ligue des champions feminine le psg face a arsenal le paris fc contre la juventus en barra",
+   "le psg sera face a arsenal en playoffs de ligue des champions la juventus pour le paris fc"
+  ],
+  "title": "Tirage des play-offs de Ligue des champions féminine : PSG face à Arsenal",
+  "category": "Matchs",
+  "summary": "L'UEFA a publié le tirage des barrages de la phase à élimination directe de la Ligue des champions féminine : Paris SG affrontera Arsenal. L'Équipe (très fiable) confirme le tirage. Le vainqueur affrontera l'OL Lyonnes.",
+  "reliability": 5,
+  "reliability_reason": "Tirage publié par l'UEFA (source officielle), confirmé par L'Équipe.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG féminin tombe sur Arsenal en play-offs de Ligue des champions !",
+  "tiktok_format": "réaction",
   "priority": true,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T18:30:00+00:00"
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T16:24:10+00:00"
+ },
+ {
+  "id": "s20261218173948-122",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "video saintpierre milizacpsg lequipe pour la coupe de france avec boly et digne",
+   "psg la superbe histoire de dembele qui va retrouver son steven gerrard contre saintpierre "
+  ],
+  "title": "Équipe probable Milizac-PSG (rumeurs)",
+  "category": "Matchs",
+  "summary": "ParisFans (rumeur) évoque une équipe possible avec Boly et Digne. Le Parisien (très fiable) donne une composition probable avec Chevalier, Boly et Ndjantou. Aucune composition officielle.",
+  "reliability": 2,
+  "reliability_reason": "Compos probables non officielles ; Le Parisien seul très fiable, les autres sources rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Compo probable contre Milizac : Chevalier, Boly, Ndjantou ? Réponse dans la conf'",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T15:35:00+00:00"
+ },
+ {
+  "id": "s20261218173948-123",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "le psg et le paris fc sont fixees sur leur sort en ligue des champions",
+   "le psg sera face a arsenal en playoffs de ligue des champions la juventus pour le paris fc",
+   "coupe de france milizac face a lequipe qui valait 4 milliards le match des extremes contre",
+   "coupe de france i saintpierre milizac psg i quentin ndjantou la f1 de luis enrique sincrus",
+   "noel avant lheure les joueurs de saintpierremilizac realisent leur reve face au psg",
+   "st pierre milizac paris saintgermain en direct coupe de france football scores resultats 1"
+  ],
+  "title": "Milizac-PSG : le match vu par les médias",
+  "category": "Matchs",
+  "summary": "Plusieurs médias présentent le 32e de Coupe de France face à Saint-Pierre Milizac : chiffres de l'équipe amateur (Ouest-France, à recouper), ambiance et rêve des joueurs (Eurosport, à recouper), et direct annoncé par Eurosport. Le PSG et le Paris FC sont également évoqués pour la Ligue des champions. L'Équipe (très fiable) annonce que le PSG affrontera Arsenal en play-offs de C1 féminine, la Juventus pour le Paris FC.",
+  "reliability": 3,
+  "reliability_reason": "Une source très fiable (L'Équipe) pour les play-offs, le reste à recouper.",
+  "mercato_status": "",
+  "tiktok_hook": "Milizac, équipe amateur, face au PSG : l'équipe qui valait 4 milliards en chiffres",
+  "tiktok_format": "comparaison",
+  "priority": false,
+  "updated_at": "2026-12-19T01:10:12.899862+00:00",
+  "last_article_at": "2026-12-18T23:51:01+00:00"
  },
  {
   "id": "s20261218174000-143",
@@ -149,140 +501,6 @@
   "priority": false,
   "updated_at": "2026-12-18T21:51:17.072468+00:00",
   "last_article_at": "2026-12-18T19:10:30+00:00"
- },
- {
-  "id": "s20261218173948-126",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "club la date de reprise du psg se precise",
-   "psg le programme de la reprise hivernale est fixe"
-  ],
-  "title": "Programme de la reprise hivernale du PSG",
-  "category": "Institutionnel",
-  "summary": "PlanetePSG (rumeur) affirme que le programme de la reprise hivernale est fixé. CulturePSG (à recouper) annonçait déjà que la date de reprise se précise, sans la donner.",
-  "reliability": 2,
-  "reliability_reason": "Source rumeur, rejoint une info à recouper sans date précise.",
-  "mercato_status": "",
-  "tiktok_hook": "La reprise du PSG se précise, mais la date reste à confirmer.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T15:31:19+00:00"
- },
- {
-  "id": "s20261218173948-127",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg luis enrique na pas oublie la defaite face au paris fc",
-   "luis enrique message fort avant milizacpsg",
-   "psg luis enrique avertit avant milizac en coupe de france",
-   "saintpierre milizac psg le grand secret de luis enrique pour eviter le relachement apres l"
-  ],
-  "title": "Luis Enrique avertit avant Milizac",
-  "category": "Déclarations",
-  "summary": "Paris Supporters (rumeur) rapporte que Luis Enrique met en garde avant Milizac, et PlanetePSG (rumeur) évoque son secret pour éviter le relâchement après l'Intercontinentale. MadeInParisiens (à recouper) cite des propos : « Si on arrive en pensant que le match sera facile... ». Propos non confirmés officiellement.",
-  "reliability": 2,
-  "reliability_reason": "Propos repris par des sources à recouper, rumeur pour les autres.",
-  "mercato_status": "",
-  "tiktok_hook": "« Si on arrive en pensant que le match sera facile... » : Luis Enrique se méfie de Milizac.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T19:10:30+00:00"
- },
- {
-  "id": "s20261218173948-128",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg luis enrique avant saintpierre milizac psg si on arrive en pensant que le match sera f",
-   "psg luis enrique sur limportance du turnover",
-   "saintpierre milizac psg luis enrique faitil de la coupe de france une priorite",
-   "psg cest clairement un attaquant luis enrique fixe le role de quentin ndjantou",
-   "saintpierre milizac psg comment luis enrique prepare ce duel desequilibre face a une n2",
-   "psg le ballon dor ousmane dembele incertain pour le 32e de finale de la coupe de france fa"
-  ],
-  "title": "Dembélé incertain pour Milizac (maville)",
-  "category": "Infirmerie",
-  "summary": "maville.com (rumeur) annonce Dembélé incertain pour le 32e face à Milizac. Ouest-France (à recouper) rapportait déjà la même incertitude.",
-  "reliability": 2,
-  "reliability_reason": "Rejoint une info à recouper ; pas de communication officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Dembélé incertain pour Milizac : rien d'officiel pour l'instant.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T18:25:00+00:00"
- },
- {
-  "id": "s20261218173948-130",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "flash luis enrique confirme pour ousmane dembele avant milizac",
-   "video milizac psg on sait deja la difficulte de ce match luis enrique redoute un match pie"
-  ],
-  "title": "Luis Enrique redoute un match piège",
-  "category": "Déclarations",
-  "summary": "Ouest-France (à recouper) rapporte que Luis Enrique redoute un match piège à Milizac, en vidéo.",
-  "reliability": 2,
-  "reliability_reason": "Source à recouper isolée.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique redoute un match piège à Milizac.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T18:08:47+00:00"
- },
- {
-  "id": "s20261218173948-134",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "live la conference de presse de luis enrique avant le 32e de coupe de france",
-   "coupe de france 32e de finale saintpierre milizac fc paris saintgermain",
-   "lexcitation des amateurs de la saintpierre milizac avant le match de leur vie contre le ps",
-   "sp milizac paris saintgermain qui sont ces joueurs et benevoles exceptionnels qui se prepa",
-   "portrait un combat de plus et une juste recompense atteint dun cancer des testicules ce jo",
-   "video milizac psg on sait deja la difficulte de ce match luis enrique redoute un match pie",
-   "milizac psg le petit club breton atil vraiment sa chance en coupe de france les sites de p",
-   "psg mercato vitinha et zaireemery recoivent une offre de prolongation jusquen 2032",
-   "milizac psg la compo probable chevalier reprend les buts",
-   "plusieurs titis presents dans le groupe du psg pour milizac",
-   "akliouche faux 9 deux titis titulaires contre milizac",
-   "saintpierre milizacpsg lequipe parisienne annoncee avec une grande rotation",
-   "podcasts allo jerome corentin jacob defenseur de milizac futur adversaire du psg 1812",
-   "podcasts chevalier va enfin rejouer avec le psg avec valentin jamin 1812"
-  ],
-  "title": "",
-  "category": "Matchs",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T19:13:00+00:00"
- },
- {
-  "id": "s20261218173948-135",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg mercato bye bye chevalier paris lance loffensive pour son futur gardien",
-   "mercato je reviendrais au psg khalil ayari la pepite parisienne affole leurope apres son p",
-   "gros coup de froid dans le mercato du psg",
-   "jt foot mercato gros coup de froid dans le mercato du psg"
-  ],
-  "title": "Coup de froid dans le mercato du PSG",
-  "category": "Mercato",
-  "summary": "Foot Mercato (à recouper) affirme qu'il y a un gros coup de froid dans le mercato du PSG. Le titre ne précise pas le dossier concerné.",
-  "reliability": 2,
-  "reliability_reason": "Source à recouper, sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "Gros coup de froid dans le mercato du PSG : de quel dossier parle-t-on ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T17:55:00+00:00"
  },
  {
   "id": "s20261218173948-136",
@@ -502,24 +720,6 @@
   "last_article_at": "2026-12-18T19:08:40+00:00"
  },
  {
-  "id": "s20261218215117-159",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "psg luis enrique fait une grande annonce pour lucas chevalier"
-  ],
-  "title": "Luis Enrique annonce une grande nouvelle pour Chevalier (rumeur)",
-  "category": "Matchs",
-  "summary": "Paristeam (rumeur) affirme que Luis Enrique fait une grande annonce pour Lucas Chevalier. Contenu non précisé.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur isolée sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique aurait une grande annonce pour Chevalier ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T18:06:00+00:00"
- },
- {
   "id": "s20261215164101-127",
   "created_at": "2026-12-15T16:41:01.974361+00:00",
   "article_keys": [
@@ -545,41 +745,6 @@
   "last_article_at": "2026-12-16T16:07:00+00:00"
  },
  {
-  "id": "s20261218173948-115",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "un revenant va etre titulaire avec le psg contre milizac",
-   "lucas chevalier titulaire avec le psg apres 330 jours dabsence",
-   "une premiere depuis le 23 janvier chevalier titulaire avec le psg contre saintpierre miliz",
-   "milizac psg lucas chevalier sera titulaire dans les buts parisiens lors du 32e de finale d",
-   "coupe de france psg lucas chevalier titulaire face a saintpierre de milizac",
-   "mercato psg titulaire pour la 1re fois depuis janvier chevalier en vitrine",
-   "saintpierre milizac psg luis enrique officialise le grand retour de lucas chevalier",
-   "psg lucas chevalier sera titulaire dans les buts parisiens lors du 32e de finale de la cou",
-   "coupe de france je vais faire tourner lucas chevalier va profiter de la rotation lors de m",
-   "coupe de france lucas chevalier retrouve enfin la competition apres onze mois sur le banc ",
-   "psg luis enrique avant saintpierre milizac psg si on arrive en pensant que le match sera f",
-   "saintpierre milizac psg comment luis enrique prepare ce duel desequilibre face a une n2",
-   "saintpierre milizac psg luis enrique faitil de la coupe de france une priorite",
-   "psg luis enrique sur limportance du turnover",
-   "live la conference de presse de luis enrique avant le 32e de coupe de france",
-   "ce match est une fete a quelques jours de milizac psg la figure du football breton christo",
-   "milizac face au psg en coupe de france cest loccasion de montrer qu on peut essayer de ren",
-   "je pensais que safonov etait une des limites du psg dans sa quete de double il ma fait men"
-  ],
-  "title": "Lucas Chevalier titulaire contre Milizac en Coupe de France",
-  "category": "Matchs",
-  "summary": "Selon Eurosport, Chevalier serait titulaire pour le 32e face à Milizac, sa première depuis le 23 janvier. Ouest-France et beIN le donnent titulaire (à recouper / rumeur). Une source affirme un départ en Italie (Foot01, rumeur), non confirmé.",
-  "reliability": 3,
-  "reliability_reason": "Titularisation annoncée par plusieurs titres, pas de compo officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Chevalier titulaire contre Milizac : retour attendu ?",
-  "tiktok_format": "chrono",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T16:15:01+00:00"
- },
- {
   "id": "s20261218174000-145",
   "created_at": "2026-12-18T17:40:00.790695+00:00",
   "article_keys": [
@@ -597,104 +762,6 @@
   "priority": false,
   "updated_at": "2026-12-18T17:40:00.790695+00:00",
   "last_article_at": "2026-12-18T16:53:00+00:00"
- },
- {
-  "id": "s20261218174000-146",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "milizacpsg une chance sur 10 millions avant le 32e",
-   "match premieres tendances pour les compositions de milizacpsg",
-   "milizac psg le ballon dor ousmane dembele incertain pour le 32e de finale de la coupe de f",
-   "video milizac psg flash dans le visage ambition nba le coach alexis capela raconte sa foll",
-   "la date de reprise des joueurs du psg apres la treve hivernale",
-   "match au moins 3 cadres dispenses de milizacpsg",
-   "saintpierre de milizacpsg la composition probable des parisiens avec chevalier boly et ndj",
-   "vitinha futur entraineur la certitude de luis enrique au psg",
-   "psg dugarry ne comprend pas pour dembele"
-  ],
-  "title": "Milizac-PSG : avant le 32e de Coupe de France",
-  "category": "Matchs",
-  "summary": "Le Parisien (très fiable) donne une composition probable avec Chevalier, Boly et Ndjantou titulaires. Ouest-France (à recouper) annonce Dembélé incertain. CulturePSG (à recouper) évoque au moins trois cadres dispensés. Paris Supporters (rumeur) parle de « une chance sur 10 millions » pour Milizac. Aucune compo officielle.",
-  "reliability": 3,
-  "reliability_reason": "Une source très fiable sur la compo probable, reste non officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Milizac-PSG : qui joue vraiment ? La compo probable en 60 secondes",
-  "tiktok_format": "explication",
-  "priority": true,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T17:26:15+00:00"
- },
- {
-  "id": "s20261218174000-147",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "psg mercato voici pourquoi le club parisien ne pourra pas compter sur son jeune gardien av"
-  ],
-  "title": "Gardien parisien absent jusqu'en 2027 (rumeur)",
-  "category": "Infirmerie",
-  "summary": "Homme Du Match (rumeur) affirme que le jeune gardien du PSG ne pourra pas compter sur lui avant 2027. Pas de détail médical vérifiable.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur, sans précision médicale.",
-  "mercato_status": "",
-  "tiktok_hook": "Un jeune gardien absent jusqu'en 2027 ? Ce que dit la rumeur",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T16:32:00+00:00"
- },
- {
-  "id": "s20261218174000-148",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "psg luis enrique a annonce avoir trouve un nouveau buteur qui cartonne"
-  ],
-  "title": "Luis Enrique et un nouveau buteur (rumeur)",
-  "category": "Déclarations",
-  "summary": "But! Football Club (rumeur) affirme que Luis Enrique a annoncé avoir trouvé un nouveau buteur. Nom et détails absents du titre.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur, titre racoleur sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique aurait trouvé un nouveau buteur ? Qui ? (rumeur)",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T16:40:00+00:00"
- },
- {
-  "id": "s20261218174000-149",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "rc lens psg mercato leca cible khalil ayari et sa reponse est deja tombee"
-  ],
-  "title": "RC Lens : Leca cible Khalil Ayari (rumeur)",
-  "category": "Mercato",
-  "summary": "Mediasportif (rumeur) affirme que Leca cible Khalil Ayari et que sa réponse serait déjà tombée. Aucun détail officiel.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur isolée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Selon Mediasportif, Khalil Ayari aurait déjà répondu ? (rumeur)",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T17:05:00+00:00"
- },
- {
-  "id": "s20261218174000-150",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "omlevski le psg derriere la sanction un collectif a des doutes"
-  ],
-  "title": "OM-Levski : le PSG derrière la sanction ?",
-  "category": "Autre",
-  "summary": "Foot01 (rumeur) évoque une position du PSG derrière une sanction dans le dossier OM-Levski. Hors sujet direct PSG, non confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur, sujet extérieur au PSG.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T17:00:00+00:00"
  },
  {
   "id": "s20261218174000-151",
@@ -838,65 +905,6 @@
   "priority": false,
   "updated_at": "2026-12-18T17:39:48.345875+00:00",
   "last_article_at": "2026-12-18T15:21:02+00:00"
- },
- {
-  "id": "s20261218173948-121",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "les feminines du psg connaissent leur adversaire en barrage de luwcl",
-   "ligue des champions feminine le tirage au sort des barrages pour le psg et le paris fc",
-   "ligue des champions feminine barrages de la phase a elimination directe romareal madrid pa",
-   "ligue des champions feminine i tirage i le psg tombe sur arsenal en barrages le pfc face a",
-   "ligue des champions feminine le psg face a arsenal le paris fc contre la juventus en barra"
-  ],
-  "title": "Tirage des barrages de Ligue des champions féminine : PSG face à Arsenal",
-  "category": "Matchs",
-  "summary": "L'UEFA (officiel) publie les barrages de la phase à élimination directe de Ligue des champions féminine avec Paris SG - Arsenal. Eurosport (à recouper) confirme le tirage, Sortir à Paris et Yahoo (rumeurs) le relaient. Canal Supporters PSG 24-7 (rumeur) annonce aussi l'adversaire.",
-  "reliability": 5,
-  "reliability_reason": "Publication officielle de l'UEFA confirmant le tirage.",
-  "mercato_status": "",
-  "tiktok_hook": "Le PSG féminin tombe sur Arsenal en barrages de la Ligue des champions !",
-  "tiktok_format": "réaction",
-  "priority": true,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T16:24:10+00:00"
- },
- {
-  "id": "s20261218173948-122",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "video saintpierre milizacpsg lequipe pour la coupe de france avec boly et digne",
-   "psg la superbe histoire de dembele qui va retrouver son steven gerrard contre saintpierre "
-  ],
-  "title": "Équipe probable Milizac-PSG : Boly, Digne ? et histoire Dembélé-Gerrard",
-  "category": "Matchs",
-  "summary": "ParisFans (rumeur) évoque une équipe possible avec Boly et Digne pour Milizac-PSG, sans compo officielle. Onze Mondial (rumeur) raconte une histoire de Dembélé avec son « Steven Gerrard » qu'il retrouverait à Milizac.",
-  "reliability": 1,
-  "reliability_reason": "Sources rumeur, pas de compo officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Boly et Digne titulaires ? Ce qu'on sait (et ce qu'on ne sait pas) de la compo.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T15:35:00+00:00"
- },
- {
-  "id": "s20261218173948-123",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "le psg et le paris fc sont fixees sur leur sort en ligue des champions"
-  ],
-  "title": "PSG et Paris FC fixés sur leur sort en Ligue des champions",
-  "category": "Matchs",
-  "summary": "SO FOOT (à recouper) annonce que le PSG et le Paris FC sont fixés sur leur sort en Ligue des champions. Le titre ne précise pas le contenu détaillé.",
-  "reliability": 2,
-  "reliability_reason": "Source à recouper, titre sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "PSG et Paris FC fixés sur leur sort en C1 ? Les détails arrivent.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T13:48:38+00:00"
  },
  {
   "id": "s20261218173948-129",
