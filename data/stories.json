@@ -128,19 +128,26 @@
    "milizacpsg 06 les tops et les flops presque que du bon",
    "coupe de france le psg ecrase milizac 60 akliouche et les jeunes brillent",
    "coupe de france le psg deroule face a milizac et file en seiziemes de finale",
-   "le psg elimine saintpierre de milizac en coupe de france"
+   "le psg elimine saintpierre de milizac en coupe de france",
+   "le psg provoque une sortie musclee de lula sur la coupe intercontinentale",
+   "le psg ecrase milizac 60 et se qualifie pour le prochain tour de la coupe de france",
+   "psg cruise to a dominant 60 coupe de france victory over milizac",
+   "psg feiert einen souveranen 60sieg gegen milizac und zieht in die nachste runde ein",
+   "psg goleia o milizac por 6 a 0 e avanca a proxima fase da copa da franca",
+   "psg arrasa 60 al milizac y avanza a la siguiente ronda de la copa de francia",
+   "psg quentin ndjantou savoure la large victoire 60 face a milizac en coupe de france"
   ],
-  "title": "Milizac-PSG : réactions et coulisses",
+  "title": "Milizac-PSG : victoire 6-0 en 32es de Coupe de France",
   "category": "Matchs",
-  "summary": "Selon Le Meilleur Du PSG et Prudencia Media (rumeurs), le PSG a battu Milizac en 32e de Coupe de France, avec un score de 6-0 repris par des sites non officiels. Les réactions de Luis Enrique sont relayées par Foot en France, Tellement Foot et Les Titis du PSG (rumeurs). Le score reste à confirmer par une source officielle.",
+  "summary": "Plusieurs sites (dont OneFootball en plusieurs langues et Foot Sur 7) annoncent le PSG vainqueur 6-0 de Milizac en 32es de Coupe de France. Quentin Ndjantou, lui aussi relayé par Mediasportif, savoure la victoire. Le score n'est repris que par des sources classées 'Rumeur' : il reste à confirmer par une source officielle ou un média très fiable.",
   "reliability": 3,
-  "reliability_reason": "Victoire et qualification relayées par plusieurs sites, mais sources surtout 'Rumeur' ; score non confirmé par source officielle.",
+  "reliability_reason": "Score repris par de nombreux sites, mais uniquement classés 'Rumeur' (reprises multiples d'une même info, non indépendantes).",
   "mercato_status": "",
-  "tiktok_hook": "Le PSG déroule à Milizac : Luis Enrique a-t-il été satisfait ?",
+  "tiktok_hook": "Le PSG s'impose 6-0 à Milizac : la qualif est-elle déjà acquise ?",
   "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-20T17:12:23+00:00"
+  "priority": true,
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-21T07:05:00+00:00"
  },
  {
   "id": "s20261218173948-120",
@@ -164,14 +171,14 @@
   ],
   "title": "Younes Idder : premier but pro à 18 ans",
   "category": "Matchs",
-  "summary": "Selon Paristeam (rumeur), Younes Idder s'offre une statistique de Mbappé lors du match face à Milizac, dans la continuité de ses premiers pas avec le PSG. Le détail exact de la statistique n'est pas précisé dans le titre.",
+  "summary": "",
   "reliability": 2,
-  "reliability_reason": "Une seule source 'Rumeur' ; détail de la stat non précisé.",
+  "reliability_reason": "",
   "mercato_status": "",
-  "tiktok_hook": "Younes Idder, 18 ans, déjà dans les stats de Mbappé ? (rumeur à vérifier)",
-  "tiktok_format": "réaction",
+  "tiktok_hook": "",
+  "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T22:43:00+00:00"
  },
  {
@@ -236,44 +243,25 @@
    "lus concarneau l3 herite du gros lot en 16eme finale avec le paris saintgermain l1",
    "newspros 16fcdf le psg affrontera concarneau l3",
    "on vit ca comme un cadeau de noel lentraineur de concarneau stephane moulin ravi a lidee d",
-   "4 chocs de ligue 1 lorient pour les ulis le psg a concarneau le tirage des 16emes de la co"
+   "4 chocs de ligue 1 lorient pour les ulis le psg a concarneau le tirage des 16emes de la co",
+   "concarneaupsg quel stade pour le 16e de coupe",
+   "coupe de france psg om les ulis le tirage au sort complet des 16es de finale",
+   "coupe de france marseille ira a thaon le psg affrontera concarneau en 16es de finale",
+   "derby breton entre brest et rennes tirage favorable pour le psg et lom",
+   "psg ladversaire en 116eme de coupe de france est connu",
+   "concarneau stan janno na pas oublie pacho"
   ],
-  "title": "Coupe de France : le PSG connaît son adversaire en 16es (Concarneau)",
+  "title": "Coupe de France : le PSG affrontera Concarneau en 16es de finale",
   "category": "Matchs",
-  "summary": "Selon L'Équipe (très fiable), le président de Concarneau's entraîneur Stéphane Moulin se dit ravi de recevoir le PSG en 16es de finale de Coupe de France, en tant que 'cadeau de Noël'. Le tirage est relayé par plusieurs sites (Les Titis du PSG, NewsOuest, 433foot), tous classés 'Rumeur' ou 'À recouper' ; le lieu de la rencontre reste discuté, selon Ouest-France relayant le président de Concarneau.",
+  "summary": "Selon L'Équipe (très fiable), le président de Concarneau se dit ravi de recevoir le PSG en 16es de finale, en 'cadeau de Noël'. Plusieurs sites (beIN SPORTS, 懂球帝, PlanetePSG, Paris Supporters, Paristeam) relaient ce tirage, classés 'Rumeur'. Le lieu de la rencontre reste discuté selon Paris Supporters et Ouest-France.",
   "reliability": 5,
-  "reliability_reason": "Adversaire confirmé par L'Équipe (très fiable) et relayé par plusieurs sources ; l'adversaire est issu d'un tirage officiel.",
+  "reliability_reason": "Confirmé par L'Équipe (très fiable) et concordant avec plusieurs sites ; le lieu reste à confirmer.",
   "mercato_status": "",
-  "tiktok_hook": "Le PSG va à Concarneau en 16es : le petit club qui rêve déjà de Noël",
+  "tiktok_hook": "Le PSG connaît son adversaire en 16es : Concarneau, un 'cadeau de Noël' ?",
   "tiktok_format": "explication",
   "priority": true,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-20T23:49:42+00:00"
- },
- {
-  "id": "s20261218173948-122",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "video saintpierre milizacpsg lequipe pour la coupe de france avec boly et digne",
-   "psg la superbe histoire de dembele qui va retrouver son steven gerrard contre saintpierre ",
-   "32fcdf les xi probables pour milizacpsg selon la presse",
-   "milizac psg les compos probables selon la presse surprise au milieu",
-   "milizac affronte le psg en 32es de finale de la coupe de france",
-   "saintpierre milizac vs psg score en live composition classement",
-   "idder koukaba boly ndjantou quelles perspectives pour ces jeunes joueurs du psg a la fete ",
-   "on a suivi le match face au psg au shoot bar de milizac"
-  ],
-  "title": "Milizac-PSG vécu au Shoot Bar de Milizac",
-  "category": "Matchs",
-  "summary": "",
-  "reliability": 2,
-  "reliability_reason": "Article d'ambiance sans fait nouveau.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-20T16:29:02+00:00"
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-21T07:00:00+00:00"
  },
  {
   "id": "s20261218215117-158",
@@ -291,12 +279,12 @@
   "category": "Matchs",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T17:54:30+00:00"
  },
  {
@@ -314,12 +302,12 @@
   "category": "Matchs",
   "summary": "",
   "reliability": 3,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T23:51:01+00:00"
  },
  {
@@ -363,12 +351,12 @@
   "category": "Autre",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T21:25:00+00:00"
  },
  {
@@ -384,16 +372,16 @@
    "ligue des champions feminines les barrages entre le psg et arsenal fixes",
    "le psg assure contre strasbourg en arkema premiere ligue le pfc maitrise lens"
   ],
-  "title": "Ligue des champions féminine : PSG face à Arsenal en barrages",
+  "title": "",
   "category": "Matchs",
   "summary": "",
   "reliability": 5,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T19:29:23+00:00"
  },
  {
@@ -402,16 +390,16 @@
   "article_keys": [
    "le psg et le paris fc sont fixes sur leur sort en ligue des champions"
   ],
-  "title": "Paris FC et PSG fixés sur leur sort en Ligue des champions féminine",
+  "title": "",
   "category": "Matchs",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T13:48:38+00:00"
  },
  {
@@ -446,16 +434,16 @@
    "hakimi reclame des garanties",
    "psg stade rennais mercato lucas chevalier a tranche pour son futur club"
   ],
-  "title": "Lucas Chevalier : avenir et choix du club",
+  "title": "",
   "category": "Mercato",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T16:00:00+00:00"
  },
  {
@@ -480,12 +468,12 @@
   "category": "Infirmerie",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T19:27:04+00:00"
  },
  {
@@ -498,12 +486,12 @@
   "category": "Infirmerie",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T16:32:00+00:00"
  },
  {
@@ -523,12 +511,12 @@
   "category": "Déclarations",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T15:30:00+00:00"
  },
  {
@@ -538,16 +526,16 @@
    "mercato psg une offre de prolongation xxl pour warren zaireemery et vitinha",
    "le psg a trouve son nouveau gardien en allemagne"
   ],
-  "title": "Le PSG aurait trouvé son gardien en Allemagne (rumeur)",
+  "title": "",
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Rumeur",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T15:43:00+00:00"
  },
  {
@@ -565,16 +553,16 @@
    "psg vitinha zaireemery kvaratskhelia paris verrouille son effectif",
    "dembele et kvaratskhelia au psg le compte a rebours avant les fetes est lance rmc"
   ],
-  "title": "Dembélé et Kvaratskhelia : compte à rebours avant les fêtes",
+  "title": "",
   "category": "Mercato",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Rumeur",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T16:29:47+00:00"
  },
  {
@@ -590,12 +578,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T18:50:00+00:00"
  },
  {
@@ -623,12 +611,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T11:50:30+00:00"
  },
  {
@@ -645,19 +633,21 @@
    "newspros rumeur luis enrique prend une grosse decision pout antonio nusa el desmarque",
    "mercato manchester city debarque au psg pour remplacer rayan cherki",
    "mercato le psg va renoncer a ses nouveaux grands principes pour ce gamin de 20 ans",
-   "mercato psg luis enrique fait un choix fort pour antonio nusa"
+   "mercato psg luis enrique fait un choix fort pour antonio nusa",
+   "enrique presse le psg de signer nusa",
+   "mercato psg antonio nusa luis enrique reclame une exception a plus de 100 millions"
   ],
-  "title": "Mercato PSG : Nusa, Kroupi et dossiers en cours",
+  "title": "Mercato PSG : Antonio Nusa, Luis Enrique réclame une exception à plus de 100 millions",
   "category": "Mercato",
-  "summary": "Selon Foot Mercato (à recouper), le PSG se retire d'un gros dossier, sans précision dans le titre. Plusieurs sites (Les Titis du PSG, Foot Sur 7, Sport.fr, LiveFoot, tous 'Rumeur') évoquent une décision de Luis Enrique concernant Antonio Nusa et un dossier Manchester City pour remplacer Rayan Cherki, sans offre confirmée. DailyMercato et Football365 (rumeurs) évoquaient déjà Kroupi et le prix de Nusa.",
+  "summary": "Selon Paris Supporters, Luis Enrique réclamerait une exception pour Antonio Nusa, avec un prix évoqué à plus de 100 millions. YSscores affirme de son côté qu'Enrique presse le PSG de signer Nusa. Ces informations restent des rumeurs : aucune offre ni accord confirmé.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des sources 'Rumeur' et une source 'À recouper' isolée sans précision ; aucune source primaire.",
+  "reliability_reason": "Uniquement des sources classées 'Rumeur', titres racoleurs.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Rumeur : Luis Enrique aurait pris une grosse décision pour Antonio Nusa ?",
-  "tiktok_format": "explication",
+  "tiktok_hook": "Rumeur : 100 millions pour Antonio Nusa, le PSG prêt à tout ?",
+  "tiktok_format": "débat",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-21T00:28:00+00:00"
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-21T07:00:47+00:00"
  },
  {
   "id": "s20261218173948-117",
@@ -670,53 +660,13 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Rumeur",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-20T15:00:00+00:00"
- },
- {
-  "id": "s20261218173948-141",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "je narrive pas a mettre des mots ladessus romain toanen 24 ans apte pour affronter le psg "
-  ],
-  "title": "",
-  "category": "Infirmerie",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-18T16:23:43+00:00"
- },
- {
-  "id": "s20261218173948-127",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg luis enrique na pas oublie la defaite face au paris fc",
-   "luis enrique message fort avant milizacpsg",
-   "psg luis enrique avertit avant milizac en coupe de france",
-   "saintpierre milizac psg le grand secret de luis enrique pour eviter le relachement apres l",
-   "psg luis enrique si on arrive en pensant que le match sera facile"
-  ],
-  "title": "",
-  "category": "Déclarations",
-  "summary": "",
-  "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-18T19:10:30+00:00"
  },
  {
   "id": "s20261217141348-100",
@@ -737,19 +687,20 @@
    "mercato le psg prepare son offensive pour michael olise",
    "mercato pourquoi le psg et le real madrid peuvent vraiment y croire pour michael olise",
    "mercato bayern real madrid psg le feuilleton olise ne fait que commencer",
-   "medias coupe intercontinentale la ou le psg a floppe"
+   "medias coupe intercontinentale la ou le psg a floppe",
+   "mercato psg voici le prix dementiel reclame pour le transfert de michael olise"
   ],
-  "title": "Olise : le PSG dans la course",
+  "title": "Olise : le prix réclamé par le PSG pour Michael Olise",
   "category": "Mercato",
-  "summary": "",
+  "summary": "Selon PlanetePSG.com (rumeur), un prix 'démentiel' serait réclamé pour le transfert de Michael Olise. Le montant n'est pas précisé dans le titre ; aucune offre confirmée.",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "Source unique classée 'Rumeur', montant non précisé.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "",
-  "tiktok_format": "",
+  "tiktok_hook": "Un prix 'démentiel' pour Olise : rumeur ou vrai montant ?",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-19T12:22:35+00:00"
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-21T05:00:01+00:00"
  },
  {
   "id": "s20261217194037-113",
@@ -763,31 +714,33 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T22:30:00+00:00"
  },
  {
   "id": "s20261218174000-148",
   "created_at": "2026-12-18T17:40:00.790695+00:00",
   "article_keys": [
-   "psg luis enrique a annonce avoir trouve un nouveau buteur qui cartonne"
+   "psg luis enrique a annonce avoir trouve un nouveau buteur qui cartonne",
+   "enrique demande au paris saintgermain de maintenir sa soif de titres en 2027",
+   "psg le meilleur club de ma carriere la magnifique declaration damour dun cadre de luis enr"
   ],
-  "title": "Luis Enrique annonce un nouveau buteur (rumeur)",
+  "title": "Luis Enrique et Antonio Nusa : déclarations rapportées",
   "category": "Déclarations",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-18T16:40:00+00:00"
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-21T06:30:00+00:00"
  },
  {
   "id": "s20261218173948-135",
@@ -803,12 +756,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Rumeur",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T13:23:16+00:00"
  },
  {
@@ -834,12 +787,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T19:13:00+00:00"
  },
  {
@@ -868,12 +821,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T12:53:00+00:00"
  },
  {
@@ -911,12 +864,12 @@
   "category": "Matchs",
   "summary": "",
   "reliability": 3,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T13:50:33+00:00"
  },
  {
@@ -938,12 +891,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T05:55:15+00:00"
  },
  {
@@ -987,12 +940,12 @@
   "category": "Institutionnel",
   "summary": "",
   "reliability": 4,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T20:50:00+00:00"
  },
  {
@@ -1006,12 +959,12 @@
   "category": "Institutionnel",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T15:31:19+00:00"
  },
  {
@@ -1025,12 +978,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Rumeur",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T18:20:00+00:00"
  },
  {
@@ -1044,12 +997,12 @@
   "category": "Autre",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T20:00:00+00:00"
  },
  {
@@ -1142,19 +1095,20 @@
    "nouvelle coupe pour le psg qui remporte sa finale intercontinentale",
    "info a la une le psg sur le toit du monde",
    "le paris saintgermain remporte la coupe intercontinentale des clubs pour la deuxieme fois ",
-   "le psg sest impose facilement conservant avec succes son titre en coupe intercontinentale"
+   "le psg sest impose facilement conservant avec succes son titre en coupe intercontinentale",
+   "bonnet a pompon psg bleu marine"
   ],
   "title": "PSG 2-0 Mamelodi Sundowns : Paris conserve la Coupe intercontinentale",
   "category": "Matchs",
   "summary": "",
   "reliability": 5,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
-  "last_article_at": "2026-12-17T13:08:35+00:00"
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
+  "last_article_at": "2026-12-20T09:15:01+00:00"
  },
  {
   "id": "s20261218215117-159",
@@ -1166,12 +1120,12 @@
   "category": "Matchs",
   "summary": "",
   "reliability": 4,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T18:06:00+00:00"
  },
  {
@@ -1188,12 +1142,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T17:43:00+00:00"
  },
  {
@@ -1207,12 +1161,12 @@
   "category": "Déclarations",
   "summary": "",
   "reliability": 2,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T18:08:47+00:00"
  },
  {
@@ -1226,12 +1180,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T18:00:59+00:00"
  },
  {
@@ -1245,12 +1199,12 @@
   "category": "Matchs",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T18:05:59+00:00"
  },
  {
@@ -1264,12 +1218,12 @@
   "category": "Mercato",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "reliability_reason": "",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-19T13:25:00+00:00"
  },
  {
@@ -1287,8 +1241,73 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-20T17:10:47.954630+00:00",
+  "updated_at": "2026-12-21T07:10:07.345619+00:00",
   "last_article_at": "2026-12-18T15:38:28+00:00"
+ },
+ {
+  "id": "s20261218173948-122",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "video saintpierre milizacpsg lequipe pour la coupe de france avec boly et digne",
+   "psg la superbe histoire de dembele qui va retrouver son steven gerrard contre saintpierre ",
+   "32fcdf les xi probables pour milizacpsg selon la presse",
+   "milizac psg les compos probables selon la presse surprise au milieu",
+   "milizac affronte le psg en 32es de finale de la coupe de france",
+   "saintpierre milizac vs psg score en live composition classement",
+   "idder koukaba boly ndjantou quelles perspectives pour ces jeunes joueurs du psg a la fete ",
+   "on a suivi le match face au psg au shoot bar de milizac"
+  ],
+  "title": "Milizac-PSG vécu au Shoot Bar de Milizac",
+  "category": "Matchs",
+  "summary": "",
+  "reliability": 2,
+  "reliability_reason": "Article d'ambiance sans fait nouveau.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "last_article_at": "2026-12-20T16:29:02+00:00"
+ },
+ {
+  "id": "s20261218173948-141",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "je narrive pas a mettre des mots ladessus romain toanen 24 ans apte pour affronter le psg "
+  ],
+  "title": "",
+  "category": "Infirmerie",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "last_article_at": "2026-12-18T16:23:43+00:00"
+ },
+ {
+  "id": "s20261218173948-127",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "psg luis enrique na pas oublie la defaite face au paris fc",
+   "luis enrique message fort avant milizacpsg",
+   "psg luis enrique avertit avant milizac en coupe de france",
+   "saintpierre milizac psg le grand secret de luis enrique pour eviter le relachement apres l",
+   "psg luis enrique si on arrive en pensant que le match sera facile"
+  ],
+  "title": "",
+  "category": "Déclarations",
+  "summary": "",
+  "reliability": 2,
+  "reliability_reason": "Pas de nouveau titre rattaché.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-21T01:06:51.625377+00:00",
+  "last_article_at": "2026-12-18T19:10:30+00:00"
  },
  {
   "id": "s20261218174000-143",
