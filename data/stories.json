@@ -23,19 +23,20 @@
    "psg kobel pour pousser lucas chevalier vers la sortie",
    "mercato psg luis campos tente une star daston villa a 65m",
    "psg koble au psg pour quel statut",
-   "podcasts kobel au psg pour concurrencer safonov 2212"
+   "podcasts kobel au psg pour concurrencer safonov 2212",
+   "mercato dhiver gregor kobel au cur du bras de fer psg"
   ],
   "title": "Gregor Kobel : le PSG cité pour remplacer Chevalier",
   "category": "Mercato",
-  "summary": "RMC Sport (Très fiable) consacre un podcast et un article à un possible intérêt du PSG pour Gregor Kobel, présenté comme concurrent de Safonov ou solution au départ de Chevalier. Un autre titre de Sport.fr (Rumeur) évoque une piste de Luis Campos visant un gardien d'Aston Villa à 65 M€, sans nom confirmé. Aucune offre ni accord officiel ; le statut reste un intérêt non confirmé.",
+  "summary": "RMC Sport (Très fiable) évoque un possible intérêt du PSG pour Gregor Kobel, présenté comme solution au départ de Lucas Chevalier ou concurrent de Safonov. Un nouveau titre (rdcsport.cd, Rumeur) parle d'un « bras de fer » autour de Kobel, sans élément officiel. Aucune offre ni accord confirmé.",
   "reliability": 3,
-  "reliability_reason": "Une source Très fiable (RMC Sport) rapporte l'intérêt, sans offre ni accord confirmé ; les autres sources sont des rumeurs.",
+  "reliability_reason": "Une source Très fiable (RMC Sport) sur l'intérêt, reprises Rumeur non indépendantes.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "RMC Sport le dit : le PSG regarde Kobel. Plan pour Chevalier ou simple piste ?",
-  "tiktok_format": "Explication",
-  "priority": true,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T22:15:07+00:00"
+  "tiktok_hook": "Le PSG pense à Kobel pour remplacer Chevalier ? Ce qu'on sait vraiment.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-22T23:32:57+00:00"
  },
  {
   "id": "s20261218173948-119",
@@ -85,14 +86,14 @@
   ],
   "title": "Mercato PSG : Nusa, offre et plafond",
   "category": "Mercato",
-  "summary": "Homme Du Match (Rumeur) présente Antonio Nusa comme une piste secrète, et PlanetePSG.com (Rumeur) rapporte que Sébastien Vidal aurait un « point très chaud » sur ce dossier. Aucune offre officielle ni accord confirmé.",
+  "summary": "Des titres de type rumeur (Homme Du Match, PlanetePSG.com) présentent Antonio Nusa comme une piste et évoquent un dossier « très chaud » autour de Sébastien Vidal. Aucune offre officielle ni accord confirmé.",
   "reliability": 2,
-  "reliability_reason": "Sources Rumeur isolées.",
+  "reliability_reason": "Uniquement des sources Rumeur.",
   "mercato_status": "Rumeur",
-  "tiktok_hook": "Nusa dans le viseur du PSG ? Une piste secrète, selon la rumeur.",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "Nusa au PSG, une vraie piste ou une rumeur de plus ?",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T18:42:00+00:00"
  },
  {
@@ -140,19 +141,24 @@
    "mercato psg lucas chevalier face a un choix decisif pour relancer sa carriere",
    "mercato psg avant douvrir la porte paris met la pression sur lucas chevalier",
    "mercato psg lucas chevalier pret a aller au bras de fer",
-   "le psg attend la decision de lucas chevalier"
+   "le psg attend la decision de lucas chevalier",
+   "warren zaireemery sur le depart en janvier la grosse revelation de fabrizio romano",
+   "mercato psg direction la premier league pour warren zaireemery fabrizio romano lache ses i",
+   "psg le depart de zaireemery inquiete paris",
+   "psg lucas chevalier pret a partir tottenham principal candidat",
+   "mercato psg paris prend une decision durgence pour zaireemery"
   ],
   "title": "Avenir de Lucas Chevalier : le PSG attend sa décision",
   "category": "Mercato",
-  "summary": "Plusieurs titres (VIPSG.Fr, PlanetePSG.com en Rumeur) évoquent un départ possible de Lucas Chevalier, avec une décision attendue. Chevalier est aussi cité dans un titre de Ouest-France/Stade Rennais Mercato. Aucune décision ni offre confirmée.",
+  "summary": "Plusieurs titres évoquent un départ de Lucas Chevalier. Selon Sport.fr (Rumeur), Chevalier serait prêt à partir avec Tottenham comme principal candidat ; Foot01 évoque une inquiétude du PSG. Aucune offre ni accord confirmé.",
   "reliability": 2,
-  "reliability_reason": "Sources Rumeur, aucune décision confirmée.",
+  "reliability_reason": "Reprises de rumeurs (Sport.fr, Foot01, PlanetePSG) sans source officielle.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Chevalier sur le départ ? Le PSG attendrait sa décision, selon les rumeurs.",
-  "tiktok_format": "Débat",
+  "tiktok_hook": "Chevalier prêt à partir, Tottenham en tête ? Rumeur à prendre avec des pincettes.",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T15:18:00+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T08:35:00+00:00"
  },
  {
   "id": "s20261217141348-92",
@@ -170,89 +176,21 @@
    "psg gambardella les jeunes iront a reims en 32es",
    "chevalier le psg a deja son remplacant en tete",
    "mercato psg le remplacant de lucas chevalier deja identifie",
-   "psg stade rennais mercato lia predit le futur club de lucas chevalier"
+   "psg stade rennais mercato lia predit le futur club de lucas chevalier",
+   "psg apres lucas chevalier un defenseur de paris place sur le marche des transferts",
+   "psg real madrid mercato un transfert a 222 m pour olise"
   ],
   "title": "Successeur de Lucas Chevalier : le PSG a choisi ?",
   "category": "Mercato",
-  "summary": "Sports.fr et Football365 (Rumeur) évoquent un successeur déjà choisi pour Lucas Chevalier, sans nom confirmé. But! Football Club (Rumeur) va plus loin avec une prédiction IA sur le futur club de Chevalier, sans valeur de source.",
+  "summary": "Des titres évoquent un successeur déjà choisi pour Lucas Chevalier, sans nom confirmé. Un titre de Footeo News (Rumeur) indique qu'un défenseur du PSG est placé sur le marché, sans précision d'offre.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des rumeurs et une prédiction IA.",
+  "reliability_reason": "Uniquement des rumeurs sans nom ni source primaire.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Chevalier bientôt ailleurs ? Une IA prédit son club, mais ce n'est que de la rumeur.",
-  "tiktok_format": "Débat",
+  "tiktok_hook": "Le PSG a déjà choisi le successeur de Chevalier ? Rumeur, rien de confirmé.",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T21:40:00+00:00"
- },
- {
-  "id": "s20261218174000-145",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "psg chevalier un dernier match avant de signer en italie",
-   "psg luis enrique confirme la grande premiere de lucas chevalier",
-   "psg lucas chevalier premier et dernier match de la saison",
-   "psg vers une derniere danse pour chevalier",
-   "lucas chevalier dernier retour avant lexil",
-   "un nouveau depart pour le gardien du psg lucas chevalier foot coupe de france",
-   "un retour sur les terrains avant un depart pour lucas chevalier",
-   "psg lucas chevalier un piege tendu par luis enrique",
-   "mercato quel avenir pour lucas chevalier au psg",
-   "lucas chevalier ce quil na pas demande au psg",
-   "le psg fixe deux conditions pour laisser partir lucas chevalier",
-   "mercato psg un rendezvous decisif se profile entre lucas chevalier et les dirigeants paris",
-   "psg lucas chevalier va rencontrer luis campos",
-   "psg chevalier de retour luis enrique sexplique",
-   "le psg trouve le successeur de chevalier en allemagne",
-   "lucas chevalier declasse au psg retrouve la cage parisienne pour la parenthese de la coupe",
-   "saintpierre de milizacpsg a quelle heure et sur quelle chaine tv voir le match de coupe de",
-   "il doit partir du psg olmeta critique le choix de titulariser chevalier face a saintpierre",
-   "mercato psg chevalier un depart a une seule condition",
-   "je ne crois pas jerome rothen doute du message de luis enrique sur la titularisation de ch",
-   "psg ce que lucas chevalier na pas encore demande a sa direction",
-   "mercato psg la verite derriere le retour de lucas chevalier",
-   "lucas chevalier au psg le plan de pret qui peut tout changer en janvier lequipe",
-   "lucas chevalier titulaire avec le psg apres onze mois sans jouer",
-   "psg chevalier bientot fixe sur son avenir vers un enorme retournement de situation",
-   "hakimi reclame des garanties",
-   "psg stade rennais mercato lucas chevalier a tranche pour son futur club",
-   "apres hong kong le psg poursuit son expansion a shanghai",
-   "transferts 300 m pour le barca 72 m par an loffre en or massif du psg pour lamine yamal",
-   "mercato un attaquant a 70 millions deuros ecarte par le psg",
-   "jt foot mercato le psg sactive sur le mercato",
-   "le psg pris pour un pigeon luis campos en a raslebol",
-   "le borussia dortmund fait tout pour climatiser le psg des cet hiver",
-   "le paris saintgermain veut le chiper dortmund declenche letat durgence pour blinder sa sta",
-   "milan enrage contre le piege a 90 me du psg",
-   "psg mercato luis enrique a recale un ancien de ligue 1 mbappe ny est pas pour rien",
-   "mercato psg la contre offensive du bayern munich pour contrer la menace parisienne",
-   "mercato luis enrique aurait dit non a guela doue",
-   "la raison de la non venue de guela doue au psg devoilee",
-   "mercato psg luis enrique a dit non au frere de desire doue",
-   "mercato ferran torres malheureux au psg cest vrai ou cest totalement bidon",
-   "mercato le psg pret a miser gros pour remplacer un ousmane dembele en mitemps therapeutiqu",
-   "au psg le veritable patron netait pas forcement ibrahimovic",
-   "psg une recrue hivernale se precise pour enrique",
-   "psg deux nouvelles signatures finalisees dans les prochains jours",
-   "ligue 1 psg grosse activite mercato confirmee",
-   "psg beraldo lannonce surprise",
-   "paris saintgermain sactive pour prolonger les contrats de ses stars et hakimi figure sur l",
-   "mercato psg pourquoi luis enrique a dit non au frere de desire doue",
-   "mercato psg luis enrique a dit non a guela doue transferts paris psg",
-   "pourquoi luis enrique a bloque la venue de guela doue au psg cet ete reponse",
-   "les dessous du transfert avorte de guela doue au psg devoiles",
-   "mbappe a bien prive le psg du frere de desire doue"
-  ],
-  "title": "",
-  "category": "Déclarations",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T13:57:41+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T08:20:00+00:00"
  },
  {
   "id": "s20261217194037-111",
@@ -297,14 +235,14 @@
   ],
   "title": "Cyberattaque : données d'abonnés potentiellement exposées",
   "category": "Institutionnel",
-  "summary": "Sportune (À recouper) rapporte que six clubs professionnels (OM, PSG, OL, LOSC…) ont déjà été touchés par des cyberattaques. Le PSG aurait prévenu ses abonnés d'une exposition possible de données (adresse, téléphone, date de naissance selon certains titres) via ses applications de billetterie, selon MadeInFoot (À recouper) et plusieurs médias Rumeur. Aucun communiqué officiel repris dans les titres ; à prendre avec prudence.",
+  "summary": "Selon Sportune et MadeInFoot (À recouper), des données d'abonnés du PSG pourraient être exposées via les applications de billetterie. Aucun communiqué officiel repris dans les titres.",
   "reliability": 3,
-  "reliability_reason": "Plusieurs sources À recouper concordantes, sans communiqué officiel dans les titres.",
+  "reliability_reason": "Plusieurs sources À recouper concordantes, pas de confirmation officielle.",
   "mercato_status": "",
-  "tiktok_hook": "Le PSG hacké ? Des données d'abonnés pourraient avoir fuité, voici ce qu'on sait.",
-  "tiktok_format": "Explication",
-  "priority": true,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "tiktok_hook": "Tes données de billetterie du PSG sont peut-être exposées ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T20:20:28+00:00"
  },
  {
@@ -334,19 +272,25 @@
    "mercato le psg veut reunir les freres kvaratskhelia",
    "un deuxieme kvaratskhelia au psg luis enrique dit oui",
    "mercato apres khvicha le psg compte bien soffrir tornike kvaratskhelia",
-   "psg le frere de kvaratskhelia cible"
+   "psg le frere de kvaratskhelia cible",
+   "psg les freres kvaratskhelia reunis un possible obstacle nomme luis enrique",
+   "psg il veut preparer lavenir paris se lance aussi sur tornike kvaratskhelia",
+   "psg la story de kvaratskhelia met le feu au mercato",
+   "mercato un deuxieme kvaratskhelia au sein du psg",
+   "la story de kvaratskhelia qui choque le psg",
+   "mercato la story de khvicha kvaratskhelia enflamme les supporters parisiens pour le mercat"
   ],
   "title": "Kvaratskhelia : le frère de Khvicha dans le viseur du PSG",
   "category": "Mercato",
-  "summary": "Maxifoot (Rumeur) rapporte que le frère de Khvicha Kvaratskhelia, Tornike, est ciblé par le PSG, rejoignant plusieurs médias (DailyMercato, AllezParis, Sport.fr, Elbotola, Foot01 en Rumeur). MadeInParisiens (À recouper) affirme que le club se lance sur ce joueur ; Foot01 évoque un accord de principe de Luis Enrique, sans preuve. Aucune offre ni accord officiel.",
+  "summary": "Plusieurs médias rapportent que Tornike Kvaratskhelia, frère de Khvicha, serait ciblé par le PSG. MadeInParisiens et Foot Mercato (À recouper) évoquent une « story » de Khvicha qui agiterait le mercato ; Onze Mondial (Rumeur) parle d'un possible obstacle lié à Luis Enrique, sans preuve. Aucune offre ni accord officiel.",
   "reliability": 2,
-  "reliability_reason": "Sources Rumeur et À recouper isolées, sans offre ni accord confirmé.",
+  "reliability_reason": "Sources À recouper isolées et reprises de rumeurs, aucune source primaire.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Le frère de Kvaratskhelia dans le viseur du PSG ? Rumeur à prendre avec des pincettes.",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "Un deuxième Kvaratskhelia au PSG ? La story qui fait trembler les fans.",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T18:50:00+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T08:24:00+00:00"
  },
  {
   "id": "s20261218173948-115",
@@ -507,27 +451,8 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T14:21:58+00:00"
- },
- {
-  "id": "s20261218173948-136",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg ces clubs amateurs qui ont deja fait tomber paris en coupe de france",
-   "psg mercato le qatar reve de deux stars alkhelaifi a deja sa preference"
-  ],
-  "title": "",
-  "category": "Mercato",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-18T18:20:00+00:00"
  },
  {
   "id": "s20261219140047-156",
@@ -540,12 +465,12 @@
   "category": "Mercato",
   "summary": "Même dossier que le successeur de Chevalier : rumeurs sur un choix déjà fait, sans nom confirmé.",
   "reliability": 1,
-  "reliability_reason": "Rumeurs seules.",
+  "reliability_reason": "Rumeurs uniquement.",
   "mercato_status": "Intérêt",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-19T13:25:00+00:00"
  },
  {
@@ -557,14 +482,14 @@
   ],
   "title": "Dembélé : premiers doutes évoqués",
   "category": "Infirmerie",
-  "summary": "VIPSG.Fr (Rumeur) évoque les premiers doutes autour d'Ousmane Dembélé, sans information médicale officielle. Aucun communiqué du club dans les titres.",
+  "summary": "VIPSG.Fr (Rumeur) évoque les premiers doutes autour d'Ousmane Dembélé, sans information médicale officielle. Aucun communiqué du club.",
   "reliability": 1,
-  "reliability_reason": "Seule une source Rumeur, sans information médicale officielle.",
+  "reliability_reason": "Source Rumeur uniquement.",
   "mercato_status": "",
-  "tiktok_hook": "Rumeur sur Dembélé ? Les premiers doutes évoqués, on attend le club.",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "",
+  "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T17:00:23+00:00"
  },
  {
@@ -572,40 +497,20 @@
   "created_at": "2026-12-18T17:40:00.790695+00:00",
   "article_keys": [
    "psg mercato voici pourquoi le club parisien ne pourra pas compter sur son jeune gardien av",
-   "le psg compte bien prolonger le contrat de plusieurs cadres"
+   "le psg compte bien prolonger le contrat de plusieurs cadres",
+   "lequipe le psg fait de la prolongation dachraf hakimi sa priorite absolue"
   ],
   "title": "Prolongations : le PSG veut garder ses cadres",
   "category": "Mercato",
-  "summary": "Canal Supporters PSG 24-7 (Rumeur) rapporte que le PSG compte prolonger le contrat de plusieurs cadres. Information non confirmée par le club.",
+  "summary": "Selon L'Équipe (repris par un média Rumeur), le PSG ferait de la prolongation d'Achraf Hakimi sa priorité absolue. Canal Supporters PSG 24-7 (Rumeur) évoque plus largement la prolongation de cadres. Non confirmé par le club.",
   "reliability": 1,
-  "reliability_reason": "Source Rumeur seule.",
+  "reliability_reason": "Attribution à L'Équipe via un relais Rumeur, non vérifiée directement.",
   "mercato_status": "Rumeur",
-  "tiktok_hook": "Le PSG veut prolonger ses cadres ? Rumeur à ce stade.",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "Hakimi, priorité absolue pour le PSG ? Info à vérifier.",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T08:09:08+00:00"
- },
- {
-  "id": "s20261218174000-144",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "mercato psg apres diomande leipzig ressort le meme coup avec nusa",
-   "mercato psg la reponse sans appel de leipzig dans le dossier antonio nusa",
-   "psg mercato leipzig annonce le prochain club dantonio nusa",
-   "nous conserverons antonio au rb leipzig audela du mercato hivernal le rb leipzig envoie un"
-  ],
-  "title": "",
-  "category": "Mercato",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-18T18:50:00+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T02:56:00+00:00"
  },
  {
   "id": "s20261217194037-113",
@@ -615,19 +520,21 @@
    "il a change le jeu nasser alkhelaifi estime que lentraineur du psg luis enrique a revoluti",
    "le psg ou le real madrid pour olise papin a tranche",
    "mercato le psg pret a toutes les folies pour olise",
-   "transferts psg cest confirme pour michael olise"
+   "transferts psg cest confirme pour michael olise",
+   "mercato psg revirement spectaculaire pour michael olise",
+   "psg real madrid mercato un transfert a 222 m pour olise"
   ],
   "title": "Olise : le PSG prêt à tout, confirmation évoquée (rumeur)",
   "category": "Mercato",
-  "summary": "Sport.fr (Rumeur) affirme que le PSG est prêt à tout pour Michael Olise. Un titre de 433foot et VIPSG.Fr (Rumeur) parle d'une « confirmation » et de montants de 300 M€ non vérifiés ; Foot Sur 7 et Football.fr parlent aussi de confirmation sans contenu précis. Aucune offre ni accord officiel, et les montants ne sont pas vérifiés.",
+  "summary": "Sport.fr (Rumeur) affirme que le PSG est prêt à tout pour Michael Olise. Foot Sur 7 (Rumeur) évoque un « revirement spectaculaire ». But! Football Club (Rumeur) cite un montant de 222 M€ non vérifié. Aucune offre ni accord officiel.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur, titres vagues et montant non vérifié.",
+  "reliability_reason": "Uniquement des rumeurs, montants non vérifiés.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Olise au PSG, c'est confirmé ? Non, pour l'instant ce n'est que de la rumeur.",
-  "tiktok_format": "Débat",
+  "tiktok_hook": "Olise au PSG à 222 M€ ? Rumeur, rien de confirmé.",
+  "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-22T23:03:13+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T08:20:00+00:00"
  },
  {
   "id": "s20261222002324-150",
@@ -646,7 +553,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T05:03:00+00:00"
  },
  {
@@ -660,34 +567,15 @@
   ],
   "title": "Cyberattaque : données d'abonnés potentiellement exposées",
   "category": "Institutionnel",
-  "summary": "Même dossier que la cyberattaque déjà suivie : données d'abonnés potentiellement exposées via les applications de billetterie, selon MadeInFoot et ici.fr (À recouper). Pas de communiqué officiel repris.",
+  "summary": "Même dossier que la cyberattaque : données d'abonnés potentiellement exposées via les applications de billetterie, selon MadeInFoot et ici.fr (À recouper). Pas de communiqué officiel.",
   "reliability": 3,
-  "reliability_reason": "Sources À recouper concordantes, pas de communiqué officiel.",
+  "reliability_reason": "Sources À recouper concordantes, pas de confirmation officielle.",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T07:23:57+00:00"
- },
- {
-  "id": "s20261218174000-149",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "rc lens psg mercato leca cible khalil ayari et sa reponse est deja tombee",
-   "mercato rc lens les sang et or lorgnent une pepite du psg"
-  ],
-  "title": "RC Lens : Leca cible Khalil Ayari (rumeur)",
-  "category": "Mercato",
-  "summary": "Rumeur sur une cible de Leca à Lens, sans lien direct avec le PSG.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur, sujet non lié au PSG.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-23T02:06:50.376730+00:00",
-  "last_article_at": "2026-12-19T18:00:59+00:00"
  },
  {
   "id": "s20261219215948-157",
@@ -775,109 +663,21 @@
    "us concarneau je serai tres heureux de serrer la main de luis enrique stephane moulin se t",
    "psg direction le moustoir de lorient pour affronter concarneau en coupe de france",
    "coupe de france le cadeau de noel du psg a milizac",
-   "coupe de france le cassetete se poursuit pour lus concarneau avant la reception du psg"
+   "coupe de france le cassetete se poursuit pour lus concarneau avant la reception du psg",
+   "coupe de france psg a concarneau et om a thaon les lieux des 16es fixes",
+   "coupes denouement imminent pour le stade de concarneaupsg"
   ],
   "title": "Concarneau-PSG (16es) : lieu et coup de théâtre discutés",
   "category": "Matchs",
-  "summary": "Selon Foot National (Rumeur), le casse-tête se poursuit pour l'US Concarneau avant la réception du PSG en 16es de Coupe de France. Aucune confirmation officielle du club ou de la FFF dans les titres, et le lieu du match reste discuté.",
+  "summary": "Le lieu de Concarneau-PSG (16es de Coupe de France) reste discuté. Head Topics (Rumeur) annonce les lieux fixés ; CulturePSG (À recouper) évoque un dénouement imminent, et MadeInParisiens (À recouper) deux nouvelles options. Aucune confirmation officielle du club ou de la FFF dans les titres.",
   "reliability": 2,
-  "reliability_reason": "Source Rumeur isolée ; les infos sur le lieu restent non confirmées officiellement.",
+  "reliability_reason": "Sources À recouper et Rumeur non confirmées par la FFF ou les clubs.",
   "mercato_status": "",
-  "tiktok_hook": "Concarneau-PSG : où va se jouer le match, la rumeur continue ?",
-  "tiktok_format": "Explication",
+  "tiktok_hook": "Concarneau-PSG : où va-t-on jouer ? Le lieu se fait attendre.",
+  "tiktok_format": "chrono",
   "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T20:01:00+00:00"
- },
- {
-  "id": "s20261222212350-135",
-  "created_at": "2026-12-22T21:23:50.837378+00:00",
-  "article_keys": [
-   "newsanciens dans laxe il y avait un king laurent blanc raconte comment il a convaincu cava"
-  ],
-  "title": "Laurent Blanc raconte le repositionnement de Cavani en ailier gauche",
-  "category": "Autre",
-  "summary": "Selon Les Titis du PSG (source Rumeur, reprise d'une interview de Kampo), Laurent Blanc explique comment il a convaincu Edinson Cavani de jouer ailier gauche au PSG, avec la phrase « Dans l'axe il y avait un King ». Il s'agit d'un récit d'ancien entraîneur, sans lien avec l'actualité immédiate.",
-  "reliability": 2,
-  "reliability_reason": "Une seule source Rumeur, reprise d'une interview sans lien d'actualité vérifié dans le titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Laurent Blanc révèle comment il a fait de Cavani un ailier gauche ?",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T19:55:00+00:00"
- },
- {
-  "id": "s20261222212350-136",
-  "created_at": "2026-12-22T21:23:50.837378+00:00",
-  "article_keys": [
-   "psg ndjantou repond aux compliments denrique"
-  ],
-  "title": "Ndjantou répond aux compliments de Luis Enrique",
-  "category": "Déclarations",
-  "summary": "Selon Maxifoot (Rumeur), le joueur Ndjantou répond aux compliments de Luis Enrique. Le titre ne donne pas le contenu précis de la réponse.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, titre sans contenu précis.",
-  "mercato_status": "",
-  "tiktok_hook": "Ndjantou répond à Luis Enrique : que dit-il exactement ?",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T20:05:41+00:00"
- },
- {
-  "id": "s20261222212350-137",
-  "created_at": "2026-12-22T21:23:50.837378+00:00",
-  "article_keys": [
-   "mercato psg un renfort pour lattaque les mots forts denrique"
-  ],
-  "title": "Mercato PSG : Les mots forts de Luis Enrique sur un renfort en attaque",
-  "category": "Mercato",
-  "summary": "Selon Foot Sur 7 (Rumeur), Luis Enrique aurait tenu des propos forts sur un éventuel renfort offensif. Le titre n'indique ni nom de joueur ni offre.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur seule, titre interrogatif sans nom ni contenu vérifié.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Un renfort en attaque au PSG ? Luis Enrique aurait parlé ?",
-  "tiktok_format": "Débat",
-  "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T20:13:10+00:00"
- },
- {
-  "id": "s20261222212350-138",
-  "created_at": "2026-12-22T21:23:50.837378+00:00",
-  "article_keys": [
-   "psg luis enrique une benediction pour les titis parisiens"
-  ],
-  "title": "Luis Enrique salue les jeunes parisiens : « une bénédiction »",
-  "category": "Déclarations",
-  "summary": "Selon RMC Sport (source Très fiable), Luis Enrique qualifie les Titis parisiens de « bénédiction ». Le propos est rapporté par un média reconnu, sans contexte détaillé dans le titre.",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable (RMC Sport) ; pas encore de concordance indépendante dans les titres.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique : « une bénédiction » pour les jeunes du PSG ?",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T20:16:55+00:00"
- },
- {
-  "id": "s20261222212350-139",
-  "created_at": "2026-12-22T21:23:50.837378+00:00",
-  "article_keys": [
-   "podcasts kobel au psg infos du jour 2212"
-  ],
-  "title": "Kobel au PSG ? Infos du jour (RMC Sport)",
-  "category": "Mercato",
-  "summary": "RMC Sport (Très fiable) consacre un podcast du jour à un possible intérêt pour Gregor Kobel. Le titre ne donne pas d'élément nouveau vérifié au-delà de l'intérêt déjà rapporté.",
-  "reliability": 3,
-  "reliability_reason": "Source Très fiable, mais le titre ne contient qu'une question sur l'intérêt, sans offre ni accord.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Kobel au PSG ? RMC Sport pose la question du jour.",
-  "tiktok_format": "Débat",
-  "priority": false,
-  "updated_at": "2026-12-22T21:23:50.837378+00:00",
-  "last_article_at": "2026-12-22T20:19:48+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T07:28:00+00:00"
  },
  {
   "id": "s20261221175004-149",
@@ -915,19 +715,20 @@
    "lorient aurait dit oui a concarneau pour le psg coupe de france paris psg",
    "concarneaupsg enorme coup de theatre coupe de france paris psg",
    "coupe de france lorient jouera finalement a domicile ce qui complique la tache de concarne",
-   "coupe de france 3 stades bretons ou le parc quelle enceinte pour concarneaupsg"
+   "coupe de france 3 stades bretons ou le parc quelle enceinte pour concarneaupsg",
+   "concarneau psg le choix imminent du stade"
   ],
   "title": "Concarneau-PSG (16es) : lieu et coup de théâtre discutés",
   "category": "Matchs",
-  "summary": "Selon ici.fr (À recouper), Lorient jouera finalement à domicile, ce qui complique la tâche de Concarneau pour recevoir le PSG en 16es de Coupe de France. Paristeam (Rumeur) évoque un accord de Lorient pour accueillir la rencontre et parle d'un « énorme coup de théâtre », sans détail vérifié. Onze Mondial (Rumeur) propose plusieurs stades bretons ou le Parc comme options. Aucune confirmation officielle du club ou de la FFF dans les titres.",
+  "summary": "Selon ici.fr (À recouper), Lorient jouerait finalement à domicile ; Paristeam (Rumeur) évoque un accord de Lorient. PlanetePSG.com (Rumeur) annonce un choix imminent du stade. Aucune confirmation officielle.",
   "reliability": 2,
-  "reliability_reason": "Un seul média À recouper (ici.fr) et plusieurs Rumeurs, sans source officielle ; les versions sur le lieu restent à confirmer.",
+  "reliability_reason": "Sources À recouper et Rumeur, aucune confirmation officielle.",
   "mercato_status": "",
-  "tiktok_hook": "Concarneau-PSG : le match pourrait se jouer à Lorient ? Rumeur à prendre avec prudence",
-  "tiktok_format": "explication",
+  "tiktok_hook": "Concarneau-PSG : le stade enfin choisi ?",
+  "tiktok_format": "chrono",
   "priority": false,
-  "updated_at": "2026-12-22T21:23:42.801832+00:00",
-  "last_article_at": "2026-12-22T16:32:00+00:00"
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T07:48:45+00:00"
  },
  {
   "id": "s20261218215117-158",
@@ -950,7 +751,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T21:23:42.801832+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-19T17:54:30+00:00"
  },
  {
@@ -975,7 +776,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T21:23:42.801832+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-20T16:29:02+00:00"
  },
  {
@@ -1019,7 +820,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:51.828682+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T02:33:11+00:00"
  },
  {
@@ -1070,7 +871,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:51.828682+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T10:30:32+00:00"
  },
  {
@@ -1139,12 +940,12 @@
   "category": "Autre",
   "summary": "Aucun nouveau titre sur ce dossier dans cette mise à jour.",
   "reliability": 2,
-  "reliability_reason": "Bilans non officiels et rumeurs.",
+  "reliability_reason": "Pas de nouveau titre.",
   "mercato_status": "",
-  "tiktok_hook": "Bilan de mi-saison : qui s'en sort le mieux au PSG ?",
-  "tiktok_format": "top 3",
+  "tiktok_hook": "",
+  "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:51.828682+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-22T11:14:51+00:00"
  },
  {
@@ -1164,7 +965,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:40.050341+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T06:30:00+00:00"
  },
  {
@@ -1183,7 +984,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:40.050341+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-18T18:08:47+00:00"
  },
  {
@@ -1202,7 +1003,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:40.050341+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-20T15:43:00+00:00"
  },
  {
@@ -1227,7 +1028,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T15:46:40.050341+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-20T15:30:00+00:00"
  },
  {
@@ -1255,7 +1056,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T07:29:37.805902+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T21:04:00+00:00"
  },
  {
@@ -1274,7 +1075,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T07:29:37.805902+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-18T15:31:19+00:00"
  },
  {
@@ -1293,7 +1094,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T07:29:37.805902+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-19T20:00:00+00:00"
  },
  {
@@ -1311,7 +1112,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T07:29:37.805902+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-18T18:06:00+00:00"
  },
  {
@@ -1416,7 +1217,7 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T07:29:37.805902+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-20T09:15:01+00:00"
  },
  {
@@ -1427,14 +1228,14 @@
   ],
   "title": "Infirmerie PSG (nouveau titre isolé)",
   "category": "Infirmerie",
-  "summary": "Un titre isolé concerne l'infirmerie du PSG, sans contenu exploitable dans les données fournies.",
+  "summary": "",
   "reliability": 1,
-  "reliability_reason": "Titre isolé sans contenu vérifiable.",
+  "reliability_reason": "",
   "mercato_status": "",
-  "tiktok_hook": "Point infirmerie : pas d'info exploitable pour l'instant.",
-  "tiktok_format": "réaction",
+  "tiktok_hook": "",
+  "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-22T00:23:47.084734+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-18T15:38:28+00:00"
  },
  {
@@ -1496,12 +1297,12 @@
   "category": "Autre",
   "summary": "",
   "reliability": 1,
-  "reliability_reason": "placeholder",
+  "reliability_reason": "",
   "mercato_status": "",
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T17:50:00.007147+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T14:20:43+00:00"
  },
  {
@@ -1532,8 +1333,307 @@
   "tiktok_hook": "",
   "tiktok_format": "",
   "priority": false,
-  "updated_at": "2026-12-21T17:49:50.078392+00:00",
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
   "last_article_at": "2026-12-21T09:28:40+00:00"
+ },
+ {
+  "id": "s20261217194025-107",
+  "created_at": "2026-12-17T19:40:25.835194+00:00",
+  "article_keys": [
+   "psg dembele se fait recadrer",
+   "psg mercato desire doue apercu en bequilles a doha lors du sacre intercontinental",
+   "psg mercato jerome rothen tire le signal dalarme apres la victoire en coupe intercontinent"
+  ],
+  "title": "",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-17T18:42:00+00:00"
+ },
+ {
+  "id": "s20261223084228-120",
+  "created_at": "2026-12-23T08:42:28.725544+00:00",
+  "article_keys": [
+   "psg decouvrez le parcours de joao neves en video",
+   "psg quentin ndjantou brise le silence sur sa grave blessure",
+   "a 16 ans le petit frere de kvaratskhelia affole quatre cadors europeens et lun deux aurait",
+   "lucas chevalier discovers rwanda on an unforgettable adventure",
+   "lucas chevalier decouvre le rwanda lors dune aventure inoubliable",
+   "le prix des places au parc des princes fait debat le parisien",
+   "billet au psg ca fait deja longtemps que zaireemery est jeune",
+   "bayern barca et psg envoient leurs recruteurs pour manzambi",
+   "liverpool barcola renvoye au psg pour corriger son erreur",
+   "mercato psg voici les raisons pour lesquelles luis enrique a recale guela doue a paris",
+   "mercato psg critique pour donnarumma luis enrique peut bomber le torse",
+   "cetait un peu difficile joao neves raconte son transfert a 60 m au psg",
+   "les confidences de joao neves dans le nouveau documentaire du psg",
+   "mercato le psg veut eviter un nouveau cas barcola",
+   "3722 m le psg veut repousser les limites du sponsoring"
+  ],
+  "title": "Joao Neves, Ndjantou, Barcola, Beraldo, Doué et autres infos",
+  "category": "Autre",
+  "summary": "Titres isolés : parcours de João Neves (ParisFans, Goal.com à recouper), blessure de Quentin Ndjantou évoquée par PlanetePSG (Rumeur), Barcola à Liverpool (Foot01, Rumeur), Beraldo en fin de parcours selon Foot Sur 7 (Rumeur), Guéla Doué écarté selon PlanetePSG (Rumeur), 372,2 M€ de sponsoring (Paris Supporters, Rumeur), Manzambi suivi par plusieurs clubs selon AfricaFoot (Rumeur). Aucune information officielle.",
+  "reliability": 1,
+  "reliability_reason": "Titres isolés, rumeurs ou sources À recouper.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG en mode rumeurs : Beraldo, Doué, Manzambi... que retenir ?",
+  "tiktok_format": "top 3",
+  "priority": false,
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T08:38:55+00:00"
+ },
+ {
+  "id": "s20261223084228-121",
+  "created_at": "2026-12-23T08:42:28.725544+00:00",
+  "article_keys": [
+   "paris saintgermain",
+   "jeuconcours lequipe deux places pour psg angers a gagner ce mercredi",
+   "mercato psg voici les deux postes prioritaires cibles par luis campos pour cet hiver",
+   "mercato psg johan manzambi la nouvelle priorite de luis campos pour cet hiver",
+   "revue de presse lobstacle du prix des places au parc des princes",
+   "vinicius met un vent au psg et devoile son prochain club",
+   "coupe de france deux nouvelles options apparaissent pour accueillir laffiche entre lus con",
+   "mercato psg ca sent deja la fin pour lucas beraldo a paris",
+   "the psg criminal investigation nobody is talking about",
+   "psg un record historique vieux de plus de 50 ans vient de tomber",
+   "psg apres lucas chevalier un defenseur de paris place sur le marche des transferts"
+  ],
+  "title": "Divers PSG : Manzambi, Vinicius, prix des places, Zaïre-Emery",
+  "category": "Autre",
+  "summary": "Titres divers : Warren Zaïre-Emery évoqué sur le départ en janvier (Tribuna, Rumeur) ; Manzambi, priorité de Campos selon PlanetePSG (Rumeur). Le prix des places au Parc fait débat (Le Parisien via Paris Supporters, Rumeur). Aucune information officielle.",
+  "reliability": 1,
+  "reliability_reason": "Titres isolés ou rumeurs.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T08:42:28.725544+00:00",
+  "last_article_at": "2026-12-23T07:50:00+00:00"
+ },
+ {
+  "id": "s20261218174000-145",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "psg chevalier un dernier match avant de signer en italie",
+   "psg luis enrique confirme la grande premiere de lucas chevalier",
+   "psg lucas chevalier premier et dernier match de la saison",
+   "psg vers une derniere danse pour chevalier",
+   "lucas chevalier dernier retour avant lexil",
+   "un nouveau depart pour le gardien du psg lucas chevalier foot coupe de france",
+   "un retour sur les terrains avant un depart pour lucas chevalier",
+   "psg lucas chevalier un piege tendu par luis enrique",
+   "mercato quel avenir pour lucas chevalier au psg",
+   "lucas chevalier ce quil na pas demande au psg",
+   "le psg fixe deux conditions pour laisser partir lucas chevalier",
+   "mercato psg un rendezvous decisif se profile entre lucas chevalier et les dirigeants paris",
+   "psg lucas chevalier va rencontrer luis campos",
+   "psg chevalier de retour luis enrique sexplique",
+   "le psg trouve le successeur de chevalier en allemagne",
+   "lucas chevalier declasse au psg retrouve la cage parisienne pour la parenthese de la coupe",
+   "saintpierre de milizacpsg a quelle heure et sur quelle chaine tv voir le match de coupe de",
+   "il doit partir du psg olmeta critique le choix de titulariser chevalier face a saintpierre",
+   "mercato psg chevalier un depart a une seule condition",
+   "je ne crois pas jerome rothen doute du message de luis enrique sur la titularisation de ch",
+   "psg ce que lucas chevalier na pas encore demande a sa direction",
+   "mercato psg la verite derriere le retour de lucas chevalier",
+   "lucas chevalier au psg le plan de pret qui peut tout changer en janvier lequipe",
+   "lucas chevalier titulaire avec le psg apres onze mois sans jouer",
+   "psg chevalier bientot fixe sur son avenir vers un enorme retournement de situation",
+   "hakimi reclame des garanties",
+   "psg stade rennais mercato lucas chevalier a tranche pour son futur club",
+   "apres hong kong le psg poursuit son expansion a shanghai",
+   "transferts 300 m pour le barca 72 m par an loffre en or massif du psg pour lamine yamal",
+   "mercato un attaquant a 70 millions deuros ecarte par le psg",
+   "jt foot mercato le psg sactive sur le mercato",
+   "le psg pris pour un pigeon luis campos en a raslebol",
+   "le borussia dortmund fait tout pour climatiser le psg des cet hiver",
+   "le paris saintgermain veut le chiper dortmund declenche letat durgence pour blinder sa sta",
+   "milan enrage contre le piege a 90 me du psg",
+   "psg mercato luis enrique a recale un ancien de ligue 1 mbappe ny est pas pour rien",
+   "mercato psg la contre offensive du bayern munich pour contrer la menace parisienne",
+   "mercato luis enrique aurait dit non a guela doue",
+   "la raison de la non venue de guela doue au psg devoilee",
+   "mercato psg luis enrique a dit non au frere de desire doue",
+   "mercato ferran torres malheureux au psg cest vrai ou cest totalement bidon",
+   "mercato le psg pret a miser gros pour remplacer un ousmane dembele en mitemps therapeutiqu",
+   "au psg le veritable patron netait pas forcement ibrahimovic",
+   "psg une recrue hivernale se precise pour enrique",
+   "psg deux nouvelles signatures finalisees dans les prochains jours",
+   "ligue 1 psg grosse activite mercato confirmee",
+   "psg beraldo lannonce surprise",
+   "paris saintgermain sactive pour prolonger les contrats de ses stars et hakimi figure sur l",
+   "mercato psg pourquoi luis enrique a dit non au frere de desire doue",
+   "mercato psg luis enrique a dit non a guela doue transferts paris psg",
+   "pourquoi luis enrique a bloque la venue de guela doue au psg cet ete reponse",
+   "les dessous du transfert avorte de guela doue au psg devoiles",
+   "mbappe a bien prive le psg du frere de desire doue"
+  ],
+  "title": "",
+  "category": "Déclarations",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "last_article_at": "2026-12-22T13:57:41+00:00"
+ },
+ {
+  "id": "s20261218173948-136",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "psg ces clubs amateurs qui ont deja fait tomber paris en coupe de france",
+   "psg mercato le qatar reve de deux stars alkhelaifi a deja sa preference"
+  ],
+  "title": "",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "last_article_at": "2026-12-18T18:20:00+00:00"
+ },
+ {
+  "id": "s20261218174000-144",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "mercato psg apres diomande leipzig ressort le meme coup avec nusa",
+   "mercato psg la reponse sans appel de leipzig dans le dossier antonio nusa",
+   "psg mercato leipzig annonce le prochain club dantonio nusa",
+   "nous conserverons antonio au rb leipzig audela du mercato hivernal le rb leipzig envoie un"
+  ],
+  "title": "",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "last_article_at": "2026-12-18T18:50:00+00:00"
+ },
+ {
+  "id": "s20261218174000-149",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "rc lens psg mercato leca cible khalil ayari et sa reponse est deja tombee",
+   "mercato rc lens les sang et or lorgnent une pepite du psg"
+  ],
+  "title": "RC Lens : Leca cible Khalil Ayari (rumeur)",
+  "category": "Mercato",
+  "summary": "Rumeur sur une cible de Leca à Lens, sans lien direct avec le PSG.",
+  "reliability": 1,
+  "reliability_reason": "Rumeur, sujet non lié au PSG.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-23T02:06:50.376730+00:00",
+  "last_article_at": "2026-12-19T18:00:59+00:00"
+ },
+ {
+  "id": "s20261222212350-135",
+  "created_at": "2026-12-22T21:23:50.837378+00:00",
+  "article_keys": [
+   "newsanciens dans laxe il y avait un king laurent blanc raconte comment il a convaincu cava"
+  ],
+  "title": "Laurent Blanc raconte le repositionnement de Cavani en ailier gauche",
+  "category": "Autre",
+  "summary": "Selon Les Titis du PSG (source Rumeur, reprise d'une interview de Kampo), Laurent Blanc explique comment il a convaincu Edinson Cavani de jouer ailier gauche au PSG, avec la phrase « Dans l'axe il y avait un King ». Il s'agit d'un récit d'ancien entraîneur, sans lien avec l'actualité immédiate.",
+  "reliability": 2,
+  "reliability_reason": "Une seule source Rumeur, reprise d'une interview sans lien d'actualité vérifié dans le titre.",
+  "mercato_status": "",
+  "tiktok_hook": "Laurent Blanc révèle comment il a fait de Cavani un ailier gauche ?",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-22T21:23:50.837378+00:00",
+  "last_article_at": "2026-12-22T19:55:00+00:00"
+ },
+ {
+  "id": "s20261222212350-136",
+  "created_at": "2026-12-22T21:23:50.837378+00:00",
+  "article_keys": [
+   "psg ndjantou repond aux compliments denrique"
+  ],
+  "title": "Ndjantou répond aux compliments de Luis Enrique",
+  "category": "Déclarations",
+  "summary": "Selon Maxifoot (Rumeur), le joueur Ndjantou répond aux compliments de Luis Enrique. Le titre ne donne pas le contenu précis de la réponse.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, titre sans contenu précis.",
+  "mercato_status": "",
+  "tiktok_hook": "Ndjantou répond à Luis Enrique : que dit-il exactement ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-22T21:23:50.837378+00:00",
+  "last_article_at": "2026-12-22T20:05:41+00:00"
+ },
+ {
+  "id": "s20261222212350-137",
+  "created_at": "2026-12-22T21:23:50.837378+00:00",
+  "article_keys": [
+   "mercato psg un renfort pour lattaque les mots forts denrique"
+  ],
+  "title": "Mercato PSG : Les mots forts de Luis Enrique sur un renfort en attaque",
+  "category": "Mercato",
+  "summary": "Selon Foot Sur 7 (Rumeur), Luis Enrique aurait tenu des propos forts sur un éventuel renfort offensif. Le titre n'indique ni nom de joueur ni offre.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur seule, titre interrogatif sans nom ni contenu vérifié.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Un renfort en attaque au PSG ? Luis Enrique aurait parlé ?",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-22T21:23:50.837378+00:00",
+  "last_article_at": "2026-12-22T20:13:10+00:00"
+ },
+ {
+  "id": "s20261222212350-138",
+  "created_at": "2026-12-22T21:23:50.837378+00:00",
+  "article_keys": [
+   "psg luis enrique une benediction pour les titis parisiens"
+  ],
+  "title": "Luis Enrique salue les jeunes parisiens : « une bénédiction »",
+  "category": "Déclarations",
+  "summary": "Selon RMC Sport (source Très fiable), Luis Enrique qualifie les Titis parisiens de « bénédiction ». Le propos est rapporté par un média reconnu, sans contexte détaillé dans le titre.",
+  "reliability": 3,
+  "reliability_reason": "Une source Très fiable (RMC Sport) ; pas encore de concordance indépendante dans les titres.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique : « une bénédiction » pour les jeunes du PSG ?",
+  "tiktok_format": "Réaction",
+  "priority": false,
+  "updated_at": "2026-12-22T21:23:50.837378+00:00",
+  "last_article_at": "2026-12-22T20:16:55+00:00"
+ },
+ {
+  "id": "s20261222212350-139",
+  "created_at": "2026-12-22T21:23:50.837378+00:00",
+  "article_keys": [
+   "podcasts kobel au psg infos du jour 2212"
+  ],
+  "title": "Kobel au PSG ? Infos du jour (RMC Sport)",
+  "category": "Mercato",
+  "summary": "RMC Sport (Très fiable) consacre un podcast du jour à un possible intérêt pour Gregor Kobel. Le titre ne donne pas d'élément nouveau vérifié au-delà de l'intérêt déjà rapporté.",
+  "reliability": 3,
+  "reliability_reason": "Source Très fiable, mais le titre ne contient qu'une question sur l'intérêt, sans offre ni accord.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Kobel au PSG ? RMC Sport pose la question du jour.",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-22T21:23:50.837378+00:00",
+  "last_article_at": "2026-12-22T20:19:48+00:00"
  },
  {
   "id": "s20261218173948-120",
@@ -2578,26 +2678,6 @@
   "last_article_at": "2026-12-17T15:30:00+00:00"
  },
  {
-  "id": "s20261217194025-107",
-  "created_at": "2026-12-17T19:40:25.835194+00:00",
-  "article_keys": [
-   "psg dembele se fait recadrer",
-   "psg mercato desire doue apercu en bequilles a doha lors du sacre intercontinental",
-   "psg mercato jerome rothen tire le signal dalarme apres la victoire en coupe intercontinent"
-  ],
-  "title": "Infirmerie PSG (titre vide)",
-  "category": "Infirmerie",
-  "summary": "Information d'infirmerie sans contenu exploitable dans les titres.",
-  "reliability": 1,
-  "reliability_reason": "Aucun titre exploitable.",
-  "mercato_status": "",
-  "tiktok_hook": "Point infirmerie du PSG : on attend des précisions avant de parler de blessure.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T05:02:09.410017+00:00",
-  "last_article_at": "2026-12-17T18:42:00+00:00"
- },
- {
   "id": "s20261217141348-99",
   "created_at": "2026-12-17T14:13:48.148829+00:00",
   "article_keys": [
@@ -3296,23 +3376,5 @@
   "priority": false,
   "updated_at": "2026-12-16T18:51:01.726589+00:00",
   "last_article_at": "2026-12-15T21:20:00+00:00"
- },
- {
-  "id": "s20261214221842-113",
-  "created_at": "2026-12-14T22:18:42.671989+00:00",
-  "article_keys": [
-   "psg mamelodi sundowns un arbitre qui a marque lhistoire du mondial 2026 au sifflet de la f"
-  ],
-  "title": "Arbitre de la finale PSG - Sundowns",
-  "category": "Matchs",
-  "summary": "Footeo News (rumeur) évoque un arbitre ayant marqué l'histoire du Mondial 2026 pour la finale. Nom non indiqué.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur sans nom.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-16T07:59:45.862421+00:00",
-  "last_article_at": "2026-12-14T21:51:00+00:00"
  }
 ]
