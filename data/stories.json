@@ -1,5 +1,143 @@
 [
  {
+  "id": "s20261224224445-115",
+  "created_at": "2026-12-24T22:44:45.086194+00:00",
+  "article_keys": [
+   "godts dans le top 5 les cinq joueurs les plus creatifs du psg a misaison 202627 reveles",
+   "short de bain a motifs paris saintgermain bleu marine"
+  ],
+  "title": "Short de bain PSG (boutique)",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 5,
+  "reliability_reason": "Source officielle",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T00:57:09+00:00"
+ },
+ {
+  "id": "s20261224224445-117",
+  "created_at": "2026-12-24T22:44:45.086194+00:00",
+  "article_keys": [
+   "mercato psg le club pret a une folie pour dayot upamecano",
+   "psg cette exigence forte de dayot upamecano qui risque de braquer luis enrique"
+  ],
+  "title": "Upamecano : le PSG prêt à une folie ?",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "Rumeurs",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T14:31:01+00:00"
+ },
+ {
+  "id": "s20261225173852-108",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "upamecano pourrait couter 145 millions deuros au psg",
+   "mercato upamecano seduit le psg mais un obstacle de taille",
+   "mercato psg upamecano a 65 m le salaire qui fait hesiter paris"
+  ],
+  "title": "Upamecano : montant et obstacle évoqués",
+  "category": "Mercato",
+  "summary": "Selon VIPSG.Fr et DailyMercato (Rumeurs), le PSG séduirait Dayot Upamecano, avec un salaire estimé à 65 M€ qui ferait hésiter Paris selon DailyMercato. Paris Supporters (Rumeur) évoque 145 M€ pour le transfert. Ces chiffres se contredisent et aucune offre ni accord n'est confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources Rumeur aux chiffres divergents",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Upamecano : rumeur de 145 M€ ou 65 M€ de salaire ?",
+  "tiktok_format": "comparaison",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T17:54:00+00:00"
+ },
+ {
+  "id": "s20261225173852-109",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "mercato psg 20m campos negocie pour un defenseur en turquie"
+  ],
+  "title": "Campos négocie pour un défenseur en Turquie (20 M€)",
+  "category": "Mercato",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "Rumeur",
+  "mercato_status": "Contacts",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T14:43:00+00:00"
+ },
+ {
+  "id": "s20261225025844-115",
+  "created_at": "2026-12-25T02:58:44.184898+00:00",
+  "article_keys": [
+   "les parisiens fetent noel avec le junior club"
+  ],
+  "title": "Le PSG fête Noël avec le Junior Club",
+  "category": "Institutionnel",
+  "summary": "Le club publie un message de fêtes consacré à son Junior Club. Information officielle sans enjeu sportif.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG souhaite de joyeuses fêtes à son Junior Club.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-24T14:00:00+00:00"
+ },
+ {
+  "id": "s20261218173948-140",
+  "created_at": "2026-12-18T17:39:48.345875+00:00",
+  "article_keys": [
+   "mercato psg une offre de prolongation xxl pour warren zaireemery et vitinha",
+   "le psg a trouve son nouveau gardien en allemagne",
+   "newspros benfica trouve un accord pour prolonger gianluca prestianni dans le viseur du psg",
+   "mercato psg paris insiste pour gianluca prestianni benfica ne tarde pas a reagir",
+   "mercato psg prestianni prolonge benfica reclame 110 m via une clause"
+  ],
+  "title": "Prestianni : prolongation et clause de 110 M€ évoquées",
+  "category": "Mercato",
+  "summary": "Selon VIPSG.Fr (Rumeur), Gianluca Prestianni prolongerait avec Benfica et une clause de 110 M€ serait réclamée. Ces informations ne sont pas confirmées par les clubs ; PlanetePSG (Rumeur) évoquait déjà une insistance du PSG. Un accord de prolongation avait été rapporté par A Bola.",
+  "reliability": 1,
+  "reliability_reason": "Sources Rumeur uniquement",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Rumeur : Prestianni prolonge à Benfica avec une clause à 110 M€ ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T09:25:18+00:00"
+ },
+ {
+  "id": "s20261218174000-147",
+  "created_at": "2026-12-18T17:40:00.790695+00:00",
+  "article_keys": [
+   "psg mercato voici pourquoi le club parisien ne pourra pas compter sur son jeune gardien av",
+   "le psg compte bien prolonger le contrat de plusieurs cadres",
+   "lequipe le psg fait de la prolongation dachraf hakimi sa priorite absolue",
+   "psg vers un contrat a vie pour luis enrique",
+   "contrairement aux rumeurs venues despagne ferran torres est heureux et bien en place au ps"
+  ],
+  "title": "Ferran Torres : L'Équipe dément les rumeurs",
+  "category": "Déclarations",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-25T22:44:05.311520+00:00",
+  "last_article_at": "2026-12-25T17:45:00+00:00"
+ },
+ {
   "id": "s20261217194025-106",
   "created_at": "2026-12-17T19:40:25.835194+00:00",
   "article_keys": [
@@ -65,43 +203,6 @@
   "priority": false,
   "updated_at": "2026-12-25T17:38:52.012824+00:00",
   "last_article_at": "2026-12-25T15:07:00+00:00"
- },
- {
-  "id": "s20261224224445-115",
-  "created_at": "2026-12-24T22:44:45.086194+00:00",
-  "article_keys": [
-   "godts dans le top 5 les cinq joueurs les plus creatifs du psg a misaison 202627 reveles"
-  ],
-  "title": "Le PSG fête Noël avec le Junior Club",
-  "category": "Institutionnel",
-  "summary": "Aucun nouveau titre dans cette mise à jour.",
-  "reliability": 5,
-  "reliability_reason": "Communication officielle",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-25T17:38:52.012824+00:00",
-  "last_article_at": "2026-12-24T17:23:26+00:00"
- },
- {
-  "id": "s20261224224445-117",
-  "created_at": "2026-12-24T22:44:45.086194+00:00",
-  "article_keys": [
-   "mercato psg le club pret a une folie pour dayot upamecano",
-   "psg cette exigence forte de dayot upamecano qui risque de braquer luis enrique"
-  ],
-  "title": "Upamecano : le PSG prêt à une folie ?",
-  "category": "Mercato",
-  "summary": "Selon PlanetePSG.com (Rumeur), le PSG serait prêt à une folie pour Dayot Upamecano. Un nouveau titre de PlanetePSG évoque une exigence de Upamecano qui pourrait braquer Luis Enrique. Aucun montant ni offre confirmés.",
-  "reliability": 1,
-  "reliability_reason": "Sources Rumeur uniquement",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Rumeur : Upamecano aurait une exigence qui pourrait braquer Luis Enrique ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-25T17:38:52.012824+00:00",
-  "last_article_at": "2026-12-25T14:31:01+00:00"
  },
  {
   "id": "s20261224224445-125",
@@ -422,42 +523,6 @@
   "last_article_at": "2026-12-25T16:00:46+00:00"
  },
  {
-  "id": "s20261225173852-108",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "upamecano pourrait couter 145 millions deuros au psg"
-  ],
-  "title": "Upamecano : 145 M€ évoqués par Paris Supporters",
-  "category": "Mercato",
-  "summary": "Selon Paris Supporters (Rumeur), le PSG pourrait devoir payer 145 M€ pour Dayot Upamecano. Aucune offre ni accord confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement source Rumeur, titre racoleur",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Rumeur : 145 M€ pour Upamecano ?! À prendre avec des pincettes.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-25T17:38:52.012824+00:00",
-  "last_article_at": "2026-12-25T14:15:57+00:00"
- },
- {
-  "id": "s20261225173852-109",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "mercato psg 20m campos negocie pour un defenseur en turquie"
-  ],
-  "title": "Campos négocie pour un défenseur en Turquie (20 M€)",
-  "category": "Mercato",
-  "summary": "Selon Foot Sur 7 (Rumeur), Luis Campos négocierait pour un défenseur en Turquie, avec un montant de 20 M€ évoqué. Aucune offre ni accord confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur unique",
-  "mercato_status": "Contacts",
-  "tiktok_hook": "Rumeur : Campos négocierait pour un défenseur turc à 20 M€ ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-25T17:38:52.012824+00:00",
-  "last_article_at": "2026-12-25T14:43:00+00:00"
- },
- {
   "id": "s20261225173852-110",
   "created_at": "2026-12-25T17:38:52.012824+00:00",
   "article_keys": [
@@ -759,24 +824,6 @@
   "last_article_at": "2026-12-25T02:15:00+00:00"
  },
  {
-  "id": "s20261225025844-115",
-  "created_at": "2026-12-25T02:58:44.184898+00:00",
-  "article_keys": [
-   "les parisiens fetent noel avec le junior club"
-  ],
-  "title": "Le PSG fête Noël avec le Junior Club",
-  "category": "Institutionnel",
-  "summary": "Le club publie un message de fêtes de fin d'année consacré à son Junior Club. Information officielle sans enjeu sportif ni mercato.",
-  "reliability": 5,
-  "reliability_reason": "Publication officielle du club PSG.",
-  "mercato_status": "",
-  "tiktok_hook": "Le PSG a souhaité un joyeux Noël à ses fans, et le Junior Club était à l'honneur.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-25T02:58:44.184898+00:00",
-  "last_article_at": "2026-12-24T14:00:00+00:00"
- },
- {
   "id": "s20261225025844-116",
   "created_at": "2026-12-25T02:58:44.184898+00:00",
   "article_keys": [
@@ -890,27 +937,6 @@
   "last_article_at": "2026-12-24T15:12:00+00:00"
  },
  {
-  "id": "s20261218173948-140",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "mercato psg une offre de prolongation xxl pour warren zaireemery et vitinha",
-   "le psg a trouve son nouveau gardien en allemagne",
-   "newspros benfica trouve un accord pour prolonger gianluca prestianni dans le viseur du psg",
-   "mercato psg paris insiste pour gianluca prestianni benfica ne tarde pas a reagir"
-  ],
-  "title": "Prestianni : le PSG insiste, Benfica réagit",
-  "category": "Mercato",
-  "summary": "Selon PlanetePSG.com (Rumeur), Paris insiste pour Gianluca Prestianni, et Benfica ne tarde pas à réagir. Information reprise de sources Rumeur, sans offre confirmée. Benfica aurait trouvé un accord de prolongation selon A Bola relayé plus tôt.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, aucune offre confirmée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Le PSG insiste pour Prestianni, Benfica répond : la suite en rumeurs",
-  "tiktok_format": "chrono",
-  "priority": false,
-  "updated_at": "2026-12-24T22:44:45.086194+00:00",
-  "last_article_at": "2026-12-24T17:27:53+00:00"
- },
- {
   "id": "s20261221175004-149",
   "created_at": "2026-12-21T17:50:04.391867+00:00",
   "article_keys": [
@@ -960,27 +986,6 @@
   "priority": false,
   "updated_at": "2026-12-24T22:44:45.086194+00:00",
   "last_article_at": "2026-12-23T07:48:45+00:00"
- },
- {
-  "id": "s20261218174000-147",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "psg mercato voici pourquoi le club parisien ne pourra pas compter sur son jeune gardien av",
-   "le psg compte bien prolonger le contrat de plusieurs cadres",
-   "lequipe le psg fait de la prolongation dachraf hakimi sa priorite absolue",
-   "psg vers un contrat a vie pour luis enrique"
-  ],
-  "title": "Luis Enrique : vers un contrat à vie au PSG ?",
-  "category": "Mercato",
-  "summary": "Selon VIPSG.Fr (Rumeur), le PSG pourrait offrir un contrat à vie à Luis Enrique. Aucune confirmation du club dans les titres.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée, aucune source primaire.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Un contrat à vie pour Luis Enrique ? Rumeur à prendre avec des pincettes",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-24T22:44:45.086194+00:00",
-  "last_article_at": "2026-12-24T11:30:12+00:00"
  },
  {
   "id": "s20261218173948-136",
@@ -2561,373 +2566,5 @@
   "priority": false,
   "updated_at": "2026-12-21T01:06:51.625377+00:00",
   "last_article_at": "2026-12-18T19:10:30+00:00"
- },
- {
-  "id": "s20261218174000-143",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "futur stade du psg le report de la decision estil une mauvaise nouvelle pour le parc des p",
-   "psg le futur stade un report qui veut dire beaucoup"
-  ],
-  "title": "Futur stade : les conséquences du report",
-  "category": "Institutionnel",
-  "summary": "Maxifoot (rumeur) analyse ce que signifie le report du choix du futur stade pour le PSG. Analyse, sans fait nouveau.",
-  "reliability": 2,
-  "reliability_reason": "Analyse d'une source rumeur sur un fait déjà établi.",
-  "mercato_status": "",
-  "tiktok_hook": "Ce que veut dire le report du futur stade du PSG.",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T18:30:00+00:00"
- },
- {
-  "id": "s20261218215117-150",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "survetement paris saintgermain bleu marine enfant"
-  ],
-  "title": "Survêtement PSG enfant (boutique)",
-  "category": "Autre",
-  "summary": "Publicité boutique officielle, hors sujet.",
-  "reliability": 5,
-  "reliability_reason": "Source officielle, mais contenu commercial sans intérêt éditorial.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T06:51:39+00:00"
- },
- {
-  "id": "s20261218215117-151",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "beaucoup pensaient que je lavais deja lancien maire des mureaux fait chevalier de la legio"
-  ],
-  "title": "Ancien maire des Mureaux fait chevalier de la Légion d'honneur",
-  "category": "Autre",
-  "summary": "Article sans lien avec le PSG.",
-  "reliability": 3,
-  "reliability_reason": "Très fiable mais hors sujet.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T11:19:24+00:00"
- },
- {
-  "id": "s20261218215117-152",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "luis enrique annonce le vrai poste de quentin ndjantou au psg"
-  ],
-  "title": "Quentin Ndjantou : le vrai poste selon Luis Enrique ?",
-  "category": "Déclarations",
-  "summary": "Paris Supporters (rumeur) affirme que Luis Enrique aurait annoncé le poste de Quentin Ndjantou. Le poste n'est pas précisé dans le titre ; à ce stade, non confirmé. PlanetePSG (rumeur) affirme aussi que Ndjantou serait « clairement un attaquant ».",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sites rumeur.",
-  "mercato_status": "",
-  "tiktok_hook": "Selon une rumeur, Luis Enrique aurait déjà tranché le poste de Ndjantou ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T13:13:13+00:00"
- },
- {
-  "id": "s20261218215117-154",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "nba europe la nba et qsi proprietaire du psg associes"
-  ],
-  "title": "NBA Europe : NBA et QSI associés",
-  "category": "Autre",
-  "summary": "BasketEurope.com (rumeur) annonce un partenariat entre la NBA et QSI, propriétaire du PSG, dans le cadre de NBA Europe. Hors football, sujet institutionnel QSI.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement une source rumeur.",
-  "mercato_status": "",
-  "tiktok_hook": "Selon une rumeur, QSI s'associerait à la NBA pour NBA Europe ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T13:38:34+00:00"
- },
- {
-  "id": "s20261218215117-157",
-  "created_at": "2026-12-18T21:51:17.072468+00:00",
-  "article_keys": [
-   "psg tv"
-  ],
-  "title": "PSG TV (contenu officiel)",
-  "category": "Autre",
-  "summary": "Titre de la chaîne officielle du PSG, sans information exploitable.",
-  "reliability": 5,
-  "reliability_reason": "Source officielle, mais contenu non informatif.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T21:51:17.072468+00:00",
-  "last_article_at": "2026-12-18T15:50:32+00:00"
- },
- {
-  "id": "s20261215164101-127",
-  "created_at": "2026-12-15T16:41:01.974361+00:00",
-  "article_keys": [
-   "arsenal met 80 me sur une cible du psg ce nest pas nusa",
-   "mercato le rb leipzig glace le paris sg pour antonio nusa",
-   "mercato psg 100 millions deuros exiges par leipzig paris pret a saligner pour antonio nusa",
-   "mercato psg antonio nusa arsenal prepare la contreattaque",
-   "psg antonio nusa en tete de la liste de luis campos",
-   "psg un ailier en janvier huit noms et un coach reticent",
-   "psg leipzig fait grimper le prix de nusa arsenal aussi prevenu",
-   "mercato psg 130 m et pas 100 le vrai prix de nusa pour leipzig"
-  ],
-  "title": "Antonio Nusa : le prix demandé par Leipzig",
-  "category": "Mercato",
-  "summary": "Selon Onze Mondial (rumeur), Leipzig ressortirait le même type de proposition avec Antonio Nusa après le dossier Diomandé. Aucune offre confirmée.",
-  "reliability": 2,
-  "reliability_reason": "Reprise rumeur isolée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Leipzig revient vers Nusa ? Ce qu'annonce Onze Mondial (rumeur)",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-16T16:07:00+00:00"
- },
- {
-  "id": "s20261218174000-151",
-  "created_at": "2026-12-18T17:40:00.790695+00:00",
-  "article_keys": [
-   "le psg se donne plus de temps la decision pour le projet de stade reportee"
-  ],
-  "title": "",
-  "category": "Autre",
-  "summary": "",
-  "reliability": 1,
-  "reliability_reason": "",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-18T17:40:00.790695+00:00",
-  "last_article_at": "2026-12-18T16:34:51+00:00"
- },
- {
-  "id": "s20261217194013-105",
-  "created_at": "2026-12-17T19:40:13.143874+00:00",
-  "article_keys": [
-   "le psg sest impose facilement conservant avec succes son titre en coupe intercontinentale",
-   "mamelodi sundowns fier malgre la defaite contre psg en finale",
-   "a johannesburg la fierte des supporters des sundowns malgre la defaite face au psg",
-   "newspros jerome rothen le psg a fait le job sur une finale rmc sport",
-   "podcasts archive rothen senflammait ce psg estil la plus grande equipe de lhistoire sur un",
-   "mon bilan depuis un an et demi est tres positif quel avenir pour paulo cesar lentraineur d",
-   "gagne tes places pour milizac psg en coupe de france credit agricole",
-   "coupe de france pourquoi le psg doit donner sa chance a ses jeunes face a milizac",
-   "coupe de france je nai pris quun point en 12 ans chardonnet mal place pour donner des cons",
-   "formation le psg sactive pour ses 2009",
-   "winter in paris 2026 au parc des princes luge escalade et visite du stade",
-   "ol lyonnes paris fc psg revivez la belle soiree des clubs francais dans lil de nos photogr",
-   "toda a atualidade do paris saintgermain",
-   "psg nba un accord avec qsi pour organiser des matchs au qatar",
-   "le bayern et le psg en quete de forces vives des diables a la croisee des chemins les 5 te",
-   "ferran torres lhomme providentiel des finales",
-   "lentree eclair de ndjantou offre au psg une deuxieme coupe intercontinentale consecutive",
-   "psg luis enrique prepare un enorme coup pour samedi et plusieurs parisiens vont avoir leur",
-   "luis enrique ferran le plus important cest la mentalite actualite paris psg",
-   "psg champion intercontinental achraf hakimi celebre un nouveau sacre les sundowns font hon",
-   "live psgmamelodi sundowns le debrief de la coupe intercontinentalerendezvous a 9h",
-   "mercato psg la tentation vinicius jr refait surface a paris",
-   "psg nouvelle inquietude pour ousmane dembele",
-   "psg luis enrique explique pourquoi il naccorde pas une importance particuliere aux statist",
-   "si jetais supporters du psg jaurais les boules dugarry ne comprend pas la gestion de dembe",
-   "dembele quasi fantomatique peuton lui donner le benefice du doute pour la 3e fois",
-   "podcasts dembele intermittent sur la 1ere partie de saison flo estime que trop de gestion ",
-   "podcasts le top de lafter foot la premiere partie de saison de dembele fait debat dans laf",
-   "podcasts la causerie jai une idee pour le mercato hivernal du psg recruter ousmane dembele",
-   "ousmane dembele quel role pour lattaquant du psg dans la deuxieme partie de saison"
-  ],
-  "title": "Dembélé : quel rôle en deuxième partie de saison ?",
-  "category": "Matchs",
-  "summary": "Coeur de Gone (rumeur) s'interroge sur le rôle de Dembélé dans la deuxième partie de saison. Analyse de performance, sans fait médical.",
-  "reliability": 2,
-  "reliability_reason": "Sujet d'analyse rattaché au dossier Dembélé déjà suivi.",
-  "mercato_status": "",
-  "tiktok_hook": "Dembélé, quel rôle pour la fin de saison ?",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T16:15:00+00:00"
- },
- {
-  "id": "s20261218173948-116",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg 1874 m de cout des blessures cumules sur six saisons"
-  ],
-  "title": "Coût des blessures du PSG sur six saisons",
-  "category": "Infirmerie",
-  "summary": "Sportune (à recouper) annonce un coût cumulé des blessures de 187,4 M€ sur six saisons. Le titre ne précise pas la méthode de calcul.",
-  "reliability": 2,
-  "reliability_reason": "Source à recouper, chiffre isolé sans détail de calcul.",
-  "mercato_status": "",
-  "tiktok_hook": "187 M€ perdus à cause des blessures ? Le chiffre qui fait mal.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T13:25:00+00:00"
- },
- {
-  "id": "s20261218173948-118",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "luis enrique devoile les joueurs du psg quil verrait devenir coach",
-   "les joueurs du psg en qui luis enrique voit de futurs entraineurs",
-   "psg luis enrique voit bien vitinha et achraf hakimi devenir entraineurs",
-   "hakimi futur entraineur la certitude de luis enrique",
-   "psg luis enrique voit en achraf hakimi un futur entraineur",
-   "achraf hakimi un futur entraineur luis enrique en est convaincu"
-  ],
-  "title": "Luis Enrique voit Hakimi, Vitinha et d'autres futurs entraîneurs",
-  "category": "Déclarations",
-  "summary": "Plusieurs sites rapportent que Luis Enrique verrait des joueurs du PSG devenir entraîneurs, dont Achraf Hakimi et Vitinha. MadeInParisiens et Foot Mercato (à recouper) évoquent ces propos ; Paris Supporters, Hespress et Le360 (rumeurs) reprennent Hakimi. Ce sont des propos rapportés, sans citation officielle.",
-  "reliability": 2,
-  "reliability_reason": "Sources à recouper et rumeurs reprenant les mêmes propos, pas de source très fiable.",
-  "mercato_status": "",
-  "tiktok_hook": "Hakimi entraîneur un jour ? Ce que Luis Enrique aurait confié.",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T15:52:28+00:00"
- },
- {
-  "id": "s20261218173948-129",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "luis enrique joue a ou est charlie",
-   "ou est charlie luis enrique joue les mysteres avant doffrir 9 jours de vacances a ses joue",
-   "psg ou est charlie luis enrique invite les journalistes a deviner quel joueur est deja par"
-  ],
-  "title": "« Où est Charlie ? » : Luis Enrique et le joueur parti en vacances",
-  "category": "Déclarations",
-  "summary": "SO FOOT (à recouper) et MadeInFoot (à recouper) rapportent une opération « Où est Charlie ? » de Luis Enrique. Paris Supporters (rumeur) affirme que neuf jours de vacances sont accordés aux joueurs, sans confirmation officielle.",
-  "reliability": 2,
-  "reliability_reason": "Sources à recouper, les 9 jours de vacances ne viennent que d'une rumeur.",
-  "mercato_status": "",
-  "tiktok_hook": "Où est Charlie ? Le jeu de Luis Enrique avant les vacances.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T15:25:00+00:00"
- },
- {
-  "id": "s20261218173948-131",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "matches psg les grandes echeances a ne surtout pas manquer"
-  ],
-  "title": "Grandes échéances du PSG",
-  "category": "Matchs",
-  "summary": "Foot Sur 7 (rumeur) propose un calendrier des prochains matchs du PSG. Pas de détail dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur, contenu non vérifiable.",
-  "mercato_status": "",
-  "tiktok_hook": "Les prochaines échéances du PSG à ne pas manquer.",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T14:53:34+00:00"
- },
- {
-  "id": "s20261218173948-132",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg le qatar donne 90 me a luis campos"
-  ],
-  "title": "Le Qatar donne 90 M€ à Luis Campos",
-  "category": "Institutionnel",
-  "summary": "Foot01 (rumeur) affirme que le Qatar donnerait 90 M€ à Luis Campos. Aucun détail officiel.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur isolée, montant non confirmé.",
-  "mercato_status": "",
-  "tiktok_hook": "90 M€ pour Luis Campos ? Ce qu'il faut savoir sur cette rumeur.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T15:00:00+00:00"
- },
- {
-  "id": "s20261218173948-133",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "coupe gambardella le psg affrontera le stade de reims en 32es de finale"
-  ],
-  "title": "Gambardella : PSG face à Reims en 32es",
-  "category": "Matchs",
-  "summary": "AllezParis (rumeur) annonce que le PSG affrontera le Stade de Reims en 32es de finale de la Coupe Gambardella. Le tirage n'est pas confirmé par une source officielle.",
-  "reliability": 1,
-  "reliability_reason": "Source rumeur, pas de confirmation officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Gambardella : le PSG jeune contre Reims ? Tirage à confirmer.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T15:00:00+00:00"
- },
- {
-  "id": "s20261218173948-137",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "mercato psg quatre defenseurs centraux pour preparer lere postmarquinhos"
-  ],
-  "title": "Quatre défenseurs centraux pour l'après-Marquinhos",
-  "category": "Mercato",
-  "summary": "TOP Mercato (rumeur) rapporte que le PSG envisagerait quatre défenseurs centraux pour préparer l'ère post-Marquinhos. Aucun nom ni offre confirmé dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur sans nom ni offre.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Après Marquinhos, le PSG prépare la relève ? Ce qu'on sait.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T16:03:04+00:00"
- },
- {
-  "id": "s20261218173948-138",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "psg le travail de luis enrique encense par carlos bianchi"
-  ],
-  "title": "Carlos Bianchi encense le travail de Luis Enrique",
-  "category": "Déclarations",
-  "summary": "PlanetePSG (rumeur) rapporte que Carlos Bianchi salue le travail de Luis Enrique. Cette info rejoint le dossier des éloges autour du coach.",
-  "reliability": 2,
-  "reliability_reason": "Reprise d'éloges déjà relayés par plusieurs sources ; source rumeur seule sur ce titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Carlos Bianchi encense Luis Enrique : le compliment de trop ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T16:07:02+00:00"
- },
- {
-  "id": "s20261218173948-139",
-  "created_at": "2026-12-18T17:39:48.345875+00:00",
-  "article_keys": [
-   "mercato psg une enveloppe consequente pour le marche hivernal"
-  ],
-  "title": "Une enveloppe conséquente pour le mercato hivernal ?",
-  "category": "Mercato",
-  "summary": "PlanetePSG (rumeur) s'interroge sur une enveloppe conséquente du PSG pour le marché hivernal. Aucun montant confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur sans montant.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Le PSG prépare une grosse enveloppe pour l'hiver ? Rien de confirmé.",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-18T17:39:48.345875+00:00",
-  "last_article_at": "2026-12-18T16:12:56+00:00"
  }
 ]
