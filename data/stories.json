@@ -1,5 +1,41 @@
 [
  {
+  "id": "s20261224224445-125",
+  "created_at": "2026-12-24T22:44:45.086194+00:00",
+  "article_keys": [
+   "lfp plusieurs dirigeants de ligue 1 a la lutte pour succeder a nasser alkhelaifi et waldem"
+  ],
+  "title": "",
+  "category": "Institutionnel",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-26T09:42:23.311588+00:00",
+  "last_article_at": "2026-12-24T18:40:00+00:00"
+ },
+ {
+  "id": "s20261224224445-126",
+  "created_at": "2026-12-24T22:44:45.086194+00:00",
+  "article_keys": [
+   "mercato psg la strategie de luis enrique pour les jeunes"
+  ],
+  "title": "",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 1,
+  "reliability_reason": "",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-26T09:42:23.311588+00:00",
+  "last_article_at": "2026-12-24T18:43:00+00:00"
+ },
+ {
   "id": "s20261218173948-134",
   "created_at": "2026-12-18T17:39:48.345875+00:00",
   "article_keys": [
@@ -293,24 +329,6 @@
   "priority": false,
   "updated_at": "2026-12-25T17:38:52.012824+00:00",
   "last_article_at": "2026-12-25T15:07:00+00:00"
- },
- {
-  "id": "s20261224224445-125",
-  "created_at": "2026-12-24T22:44:45.086194+00:00",
-  "article_keys": [
-   "lfp plusieurs dirigeants de ligue 1 a la lutte pour succeder a nasser alkhelaifi et waldem"
-  ],
-  "title": "LFP : succession de Al-Khelaïfi et Kita",
-  "category": "Institutionnel",
-  "summary": "Aucun nouveau titre dans cette mise à jour.",
-  "reliability": 2,
-  "reliability_reason": "Source À recouper",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-25T17:38:52.012824+00:00",
-  "last_article_at": "2026-12-24T18:40:00+00:00"
  },
  {
   "id": "s20261218174000-150",
@@ -1356,24 +1374,6 @@
   "priority": false,
   "updated_at": "2026-12-24T22:44:45.086194+00:00",
   "last_article_at": "2026-12-24T20:52:00+00:00"
- },
- {
-  "id": "s20261224224445-126",
-  "created_at": "2026-12-24T22:44:45.086194+00:00",
-  "article_keys": [
-   "mercato psg la strategie de luis enrique pour les jeunes"
-  ],
-  "title": "Stratégie de Luis Enrique pour les jeunes",
-  "category": "Déclarations",
-  "summary": "Foot Sur 7 (Rumeur) rapporte la stratégie de Luis Enrique pour les jeunes du PSG, sans détail dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, sans détail.",
-  "mercato_status": "",
-  "tiktok_hook": "La stratégie de Luis Enrique pour les jeunes : ce qu'on sait",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-24T22:44:45.086194+00:00",
-  "last_article_at": "2026-12-24T18:43:00+00:00"
  },
  {
   "id": "s20261224224445-127",
