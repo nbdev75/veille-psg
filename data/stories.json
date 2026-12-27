@@ -13,19 +13,20 @@
    "psg mercato ferran torres dit non a un depart cet hiver",
    "ferran torres pousse vers la sortie le psg repond cash",
    "ferran torres sur le depart lattaquant du psg na manque aucun match depuis ses debuts",
-   "newspros ferran torres malheureux au psg la verite tombe sur le champion du monde espagnol"
+   "newspros ferran torres malheureux au psg la verite tombe sur le champion du monde espagnol",
+   "5 joueurs mecontents au psg pourquoi et que fautil faire"
   ],
   "title": "Ferran Torres : pas de départ cet hiver ?",
   "category": "Mercato",
-  "summary": "Selon L'Equipe (Rumeur), Ferran Torres serait malheureux au PSG, sans que cela soit confirmé par le club. Les versions restent contradictoires : d'autres titres rapportent qu'il ne souhaiterait pas partir cet hiver. Aucune offre ni accord confirmé.",
+  "summary": "Selon Tribuna.com (Rumeur), cinq joueurs seraient mécontents au PSG, sans les nommer dans le titre. Cette info reste générique et ne confirme aucun départ de Ferran Torres.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des titres de sources Rumeur, versions contradictoires, aucune source primaire.",
+  "reliability_reason": "Source Rumeur, titre générique sans nom précis confirmé.",
   "mercato_status": "Rumeur",
-  "tiktok_hook": "Ferran Torres malheureux au PSG ? La rumeur divise, et personne n'a tranché.",
-  "tiktok_format": "débat",
+  "tiktok_hook": "5 joueurs mécontents au PSG ? La rumeur veut savoir qui et pourquoi.",
+  "tiktok_format": "Débat",
   "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T18:55:00+00:00"
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-26T22:51:00+00:00"
  },
  {
   "id": "s20261217194025-106",
@@ -86,19 +87,20 @@
    "chevalier recoit un nouveau conseil pour son avenir",
    "mercato psg renato marin pourrait faire son retour au psg et prendre la place de lucas che",
    "renato marin finalement de retour au psg cet hiver reponse",
-   "newspros renato marin une nouvelle menace pour lucas chevalier au psg foot mercato"
+   "newspros renato marin une nouvelle menace pour lucas chevalier au psg foot mercato",
+   "mercato stade rennais lucas chevalier pourrait signer"
   ],
-  "title": "Lucas Chevalier : Renato Marin en renfort pour le remplacer ?",
+  "title": "Lucas Chevalier : Rennes pourrait le faire signer",
   "category": "Mercato",
-  "summary": "Selon Foot Mercato et Tribuna.com (Rumeur), Renato Marin reviendrait au PSG cet hiver comme possible menace ou successeur pour Lucas Chevalier. Par ailleurs, Eurosport rapporte via Guillaume Warmuz un conseil à Chevalier de quitter le PSG (Rumeur). Rien n'est confirmé par le club.",
-  "reliability": 2,
-  "reliability_reason": "Sources Rumeur et À recouper, reprises de rumeurs, aucune source primaire.",
+  "summary": "Selon Sport.fr (Rumeur), Lucas Chevalier pourrait signer au Stade Rennais. Cette information concerne un possible départ du gardien du PSG, sans confirmation du club ni du joueur. Elle s'ajoute aux rumeurs déjà connues sur son avenir.",
+  "reliability": 1,
+  "reliability_reason": "Source unique Rumeur, aucune confirmation.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Renato Marin de retour au PSG pour remplacer Chevalier ? Rien n'est confirmé pour l'instant.",
-  "tiktok_format": "explication",
+  "tiktok_hook": "Lucas Chevalier vers Rennes ? La rumeur monte, mais rien n'est officiel.",
+  "tiktok_format": "Explication",
   "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T20:25:00+00:00"
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:50:00+00:00"
  },
  {
   "id": "s20261218173948-136",
@@ -117,19 +119,21 @@
    "mercato psg pas de vinicius cet hiver la rumeur dementie",
    "real madrid vinicius dans lattente dune offre darsenal ou du psg",
    "mercato psg grosse annonce pour vinicius au paris sg",
-   "newspros rumeur arsenal relance la piste vinicius alors que le psg apparait comme un rival"
+   "newspros rumeur arsenal relance la piste vinicius alors que le psg apparait comme un rival",
+   "mercato real madrid lavenir de vinicius junior prend une nouvelle tournure arsenal et le p",
+   "mercato psg un ancien flop pourrait rapporter le jackpot a paris"
   ],
   "title": "Vinicius Jr : piste hivernale pour le PSG ?",
   "category": "Mercato",
-  "summary": "Selon Foot Sur 7 (Rumeur), une annonce concernant Vinicius au PSG serait évoquée, et Head Topics relaie une attente d'offre d'Arsenal ou du PSG. Selon AS (Rumeur), Arsenal relancerait la piste Vinicius, le PSG apparaissant comme rival potentiel. Les sources se contredisent sur la position de Vinicius et aucune offre n'est confirmée.",
+  "summary": "Foot Sur 7 (Rumeur) évoque un ancien flop qui pourrait rapporter gros au PSG, sans nommer clairement le joueur dans le titre. Cette info reste non confirmée.",
   "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur, titres racoleurs, aucune source primaire.",
+  "reliability_reason": "Source Rumeur, titre vague sans nom précis.",
   "mercato_status": "Rumeur",
-  "tiktok_hook": "Vinicius au PSG cet hiver ? Des rumeurs, aucune offre confirmée.",
-  "tiktok_format": "explication",
+  "tiktok_hook": "Un ancien flop pourrait rapporter le jackpot au PSG ? Qui serait-ce ?",
+  "tiktok_format": "Débat",
   "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T23:28:00+00:00"
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:33:00+00:00"
  },
  {
   "id": "s20261224224445-125",
@@ -146,19 +150,177 @@
    "newspros ltdpsg vous presente son classement des recrues estivales du psg",
    "faute de main contre le psg ballon qui glisse contre arsenal gianluigi donnarumma a deja c",
    "psg luis enrique le demande un prodige de 19 ans signe cet hiver",
-   "psg cher ndour une clause qui peut rapporter gros a paris transferts paris psg"
+   "psg cher ndour une clause qui peut rapporter gros a paris transferts paris psg",
+   "psg la lourde charge de pierre menes sur ousmane dembele"
   ],
-  "title": "Autres infos PSG (Ligue 1, mercato, joueurs)",
-  "category": "Autre",
-  "summary": "Regroupement d'actualités diverses : Ligue 1 (votes L'Équipe), Olise (Real Madrid, Florentino Pérez), Dembélé, Zaïre-Emery, Donnarumma (erreurs, L'Équipe Très fiable), Ndour (clause), Oumar Camara, Luis Enrique (début 2027), Sport.fr (prodige de 19 ans).",
-  "reliability": 1,
-  "reliability_reason": "Regroupement fourre-tout, sources majoritairement Rumeur.",
+  "title": "Pierre Ménès charge Ousmane Dembélé",
+  "category": "Déclarations",
+  "summary": "Selon PlanetePSG.com (Rumeur), Pierre Ménès s'en prendrait fortement à Ousmane Dembélé. Il s'agit de propos d'un consultant, pas d'une déclaration du PSG.",
+  "reliability": 2,
+  "reliability_reason": "Propos d'un consultant rapportés par un site Rumeur.",
   "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
+  "tiktok_hook": "Pierre Ménès charge Dembélé : la critique fait réagir, à débattre.",
+  "tiktok_format": "Débat",
   "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T23:13:00+00:00"
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T06:06:01+00:00"
+ },
+ {
+  "id": "s20261224224445-117",
+  "created_at": "2026-12-24T22:44:45.086194+00:00",
+  "article_keys": [
+   "mercato psg le club pret a une folie pour dayot upamecano",
+   "psg cette exigence forte de dayot upamecano qui risque de braquer luis enrique",
+   "newsanciens laurent blanc designe thiago motta comme le leader absolu de son psg kampo",
+   "mercato psg luis campos ne lache pas ganiou rc lens"
+  ],
+  "title": "Ganiou : Campos ne lâcherait pas le joueur de Lens",
+  "category": "Mercato",
+  "summary": "Selon LiveFoot (Rumeur), Luis Campos ne lâcherait pas Ganiou (RC Lens). Aucune offre ni accord confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source unique Rumeur.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Campos accroché à Ganiou ? Une piste à surveiller, sans confirmation.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:00:59+00:00"
+ },
+ {
+  "id": "s20261225173852-114",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "mercato manchester united defie le psg pour facundo herrera la nouvelle etoile de boca jun",
+   "le psg totalement out dans le dossier nico paz"
+  ],
+  "title": "Nico Paz : le PSG serait hors du dossier",
+  "category": "Mercato",
+  "summary": "Selon Football365 (Rumeur), le PSG serait totalement hors du dossier Nico Paz. Aucune confirmation ni déclaration officielle.",
+  "reliability": 1,
+  "reliability_reason": "Source unique Rumeur.",
+  "mercato_status": "Démenti",
+  "tiktok_hook": "Nico Paz, le PSG est-il déjà hors course ? Une rumeur à prendre avec prudence.",
+  "tiktok_format": "Débat",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:32:00+00:00"
+ },
+ {
+  "id": "s20261225173852-115",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "chelsea estevao tente par le paris saintgermaine ou le barca",
+   "le psg rembourse les frais de deplacement"
+  ],
+  "title": "Le PSG rembourserait des frais de déplacement",
+  "category": "Autre",
+  "summary": "Selon Sortir à Paris (Rumeur), le PSG rembourserait des frais de déplacement. L'information n'est pas détaillée dans le titre et n'est pas confirmée par le club.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, titre sans détail ni source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Le PSG rembourse les frais de déplacement ? Info à vérifier.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:11:01+00:00"
+ },
+ {
+  "id": "s20261225173852-116",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "dayyan boulemtafes judoka du psg et son frere shain 17 ans sauvent deux randonneurs dune a",
+   "psg dayyan boulemtafes et son frere ont sauve deux vies actualite paris psg",
+   "savoie un judoka du psg et son frere sauvent deux randonneurs emportes par une avalanche",
+   "om asse psg fc nantes rc lens ol stade rennais romain molina annonce une immense tempete v"
+  ],
+  "title": "Romain Molina annonce une tempête venue de Russie au mercato",
+  "category": "Mercato",
+  "summary": "Selon But! Football Club (Rumeur), Romain Molina annoncerait une grosse tempête venue de Russie au mercato, touchant plusieurs clubs dont le PSG. Le titre ne donne aucun détail concret.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur, source Rumeur, aucun détail.",
+  "mercato_status": "",
+  "tiktok_hook": "Une tempête venue de Russie au mercato ? Le PSG serait concerné, mais sans détail.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:53:00+00:00"
+ },
+ {
+  "id": "s20261225173852-117",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "marin moscardo el hannach ayari zague quel premier bilan pour les joueurs du psg pretes ce",
+   "mercato paris bradley barcola de retour pour six mois"
+  ],
+  "title": "Bradley Barcola de retour pour six mois ?",
+  "category": "Infirmerie",
+  "summary": "Selon Sport.fr (Rumeur), Bradley Barcola serait de retour pour six mois, sans précision sur le contexte exact dans le titre. Aucune information officielle du club sur son état physique.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur, source Rumeur, aucune source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Barcola de retour pour six mois ? Le titre interroge, mais rien n'est confirmé.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T06:20:00+00:00"
+ },
+ {
+  "id": "s20261225173852-118",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "mercato le psg a un oeil sur yildiz transferts paris psg",
+   "kenan yildiz vise par le psg 80 millions sur la table",
+   "kenan yildiz figure sur la liste restreinte du psg"
+  ],
+  "title": "Kenan Yildiz : le PSG s'intéresse au jeune Turc",
+  "category": "Mercato",
+  "summary": "Selon Paristeam (Rumeur), le PSG aurait un oeil sur Kenan Yildiz. Tu Futbolero (Rumeur) évoque 80 M€ sur la table, et Paris Supporters (Rumeur) affirme que le joueur figurerait sur la liste restreinte du PSG. Ces trois titres ne reposent que sur des sources Rumeur, sans offre ni contact confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources Rumeur, montant et liste restreinte non confirmés par une source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Le PSG a Kenan Yildiz dans le viseur ? 80 M€ évoqués, mais rien n'est confirmé.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T06:51:39+00:00"
+ },
+ {
+  "id": "s20261225173852-119",
+  "created_at": "2026-12-25T17:38:52.012824+00:00",
+  "article_keys": [
+   "mercato psg un adolescent interpelle apres le cambriolage de lucas digne",
+   "infos transferts du 27 decembre manchester united reve de karl le psg sinteresse a viniciu"
+  ],
+  "title": "Manchester United rêve de Karl, le PSG s'intéresse à Vinicius",
+  "category": "Mercato",
+  "summary": "Selon Vietnam.vn (Rumeur), Manchester United rêverait d'un joueur prénommé Karl et le PSG s'intéresserait à Vinicius. Source de faible niveau, aucune confirmation.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur agrégée, sans source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Man United et le PSG sur le même coup ? Rumeur à surveiller.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T05:34:47+00:00"
+ },
+ {
+  "id": "s20261225025844-116",
+  "created_at": "2026-12-25T02:58:44.184898+00:00",
+  "article_keys": [
+   "un mouvement a 60 millions deuros du barca vers le paris saintgermain pour dynamiter le me",
+   "psg mercato coup dur pour olise paris relance une starlette de la juve"
+  ],
+  "title": "Olise : coup dur évoqué, le PSG relance une jeune pépite de la Juve",
+  "category": "Mercato",
+  "summary": "Selon But! Football Club (Rumeur), un coup dur concernerait Olise et Paris relancerait une jeune joueuse de la Juventus. Le titre ne précise ni la nature du coup dur ni le nom de la cible.",
+  "reliability": 1,
+  "reliability_reason": "Titre racoleur, source Rumeur, aucun détail.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Coup dur pour Olise ? Le PSG relancerait une starlette de la Juve, selon la rumeur.",
+  "tiktok_format": "Explication",
+  "priority": false,
+  "updated_at": "2026-12-27T07:00:45.315783+00:00",
+  "last_article_at": "2026-12-27T06:40:00+00:00"
  },
  {
   "id": "s20261218173948-134",
@@ -268,26 +430,6 @@
   "priority": false,
   "updated_at": "2026-12-27T00:33:54.097764+00:00",
   "last_article_at": "2026-12-25T00:57:09+00:00"
- },
- {
-  "id": "s20261224224445-117",
-  "created_at": "2026-12-24T22:44:45.086194+00:00",
-  "article_keys": [
-   "mercato psg le club pret a une folie pour dayot upamecano",
-   "psg cette exigence forte de dayot upamecano qui risque de braquer luis enrique",
-   "newsanciens laurent blanc designe thiago motta comme le leader absolu de son psg kampo"
-  ],
-  "title": "Upamecano : clause à 65 M€ qui fait hésiter Paris",
-  "category": "Mercato",
-  "summary": "Selon Mediasportif (Rumeur), la clause d'Upamecano à 65 M€ ferait hésiter le PSG. Les montants évoqués varient selon les médias (65 M€ de salaire selon DailyMercato, 145 M€ selon Paris Supporters). Aucune offre ni accord confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur, chiffres contradictoires, aucune source primaire.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Upamecano : une clause à 65 M€ ferait hésiter le PSG ? Rumeur à ce stade.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T15:55:00+00:00"
  },
  {
   "id": "s20261225173852-109",
@@ -606,116 +748,6 @@
   "last_article_at": "2026-12-25T15:11:00+00:00"
  },
  {
-  "id": "s20261225173852-114",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "mercato manchester united defie le psg pour facundo herrera la nouvelle etoile de boca jun"
-  ],
-  "title": "Manchester United défie le PSG pour Facundo Herrera",
-  "category": "Mercato",
-  "summary": "Selon TOP Mercato (Rumeur), Manchester United défierait le PSG pour Facundo Herrera, jeune joueur de Boca Juniors. Aucune offre confirmée.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Man United défie le PSG pour Facundo Herrera ? Pour l'instant, c'est une rumeur.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-25T15:27:05+00:00"
- },
- {
-  "id": "s20261225173852-115",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "chelsea estevao tente par le paris saintgermaine ou le barca"
-  ],
-  "title": "Estevão tenté par le PSG ou le Barça",
-  "category": "Mercato",
-  "summary": "Selon Sport.fr (Rumeur), Estevão, de Chelsea, serait tenté par le PSG ou le Barça. Aucune offre confirmée.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Estevão tenté par le PSG ou le Barça ? Rien n'est confirmé.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-25T15:45:00+00:00"
- },
- {
-  "id": "s20261225173852-116",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "dayyan boulemtafes judoka du psg et son frere shain 17 ans sauvent deux randonneurs dune a",
-   "psg dayyan boulemtafes et son frere ont sauve deux vies actualite paris psg",
-   "savoie un judoka du psg et son frere sauvent deux randonneurs emportes par une avalanche"
-  ],
-  "title": "Dayyan Boulemtafes sauve des randonneurs d'une avalanche",
-  "category": "Autre",
-  "summary": "Selon Le Parisien (Très fiable), le judoka du PSG Dayyan Boulemtafes et son frère Shain, 17 ans, ont sauvé deux randonneurs d'une avalanche en Savoie. CNews et Paristeam (Rumeur) relaient la même information.",
-  "reliability": 4,
-  "reliability_reason": "Une source Très fiable, plusieurs médias concordants.",
-  "mercato_status": "",
-  "tiktok_hook": "Un judoka du PSG sauve deux randonneurs d'une avalanche : le geste héroïque de la semaine.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-26T22:14:00+00:00"
- },
- {
-  "id": "s20261225173852-117",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "marin moscardo el hannach ayari zague quel premier bilan pour les joueurs du psg pretes ce"
-  ],
-  "title": "Bilan des joueurs du PSG prêtés cette saison",
-  "category": "Autre",
-  "summary": "Selon L'Équipe (Très fiable), un premier bilan est dressé pour les joueurs prêtés cette saison : Marin, Moscardo, El Hannach, Ayari et Zague. Les Titis du PSG proposent aussi un classement des joueurs prêtés (Rumeur).",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable, classement non vérifié relayé par un média Rumeur.",
-  "mercato_status": "",
-  "tiktok_hook": "Marin, Moscardo, El Hannach, Ayari, Zague : qui a le meilleur bilan en prêt ?",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-25T15:52:59+00:00"
- },
- {
-  "id": "s20261225173852-118",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "mercato le psg a un oeil sur yildiz transferts paris psg"
-  ],
-  "title": "PSG a un oeil sur Yildiz",
-  "category": "Mercato",
-  "summary": "Selon Paristeam (Rumeur), le PSG aurait un oeil sur Kenan Yildiz. Aucune offre confirmée.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Le PSG a un oeil sur Yildiz ? Pour l'instant, rien de concret.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-25T15:58:00+00:00"
- },
- {
-  "id": "s20261225173852-119",
-  "created_at": "2026-12-25T17:38:52.012824+00:00",
-  "article_keys": [
-   "mercato psg un adolescent interpelle apres le cambriolage de lucas digne"
-  ],
-  "title": "Un adolescent interpellé après le cambriolage de Lucas Digne",
-  "category": "Institutionnel",
-  "summary": "Selon Mediasportif (Rumeur), un adolescent aurait été interpellé après le cambriolage du domicile de Lucas Digne. Cela rejoint l'info déjà connue (suspect interpellé, 25 000 € évoqués selon MadeInParisiens, Ouest-France et MadeInFoot à recouper). Aucune déclaration officielle du club.",
-  "reliability": 3,
-  "reliability_reason": "Plusieurs sources à recouper concordantes, pas de confirmation officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Cambriolage chez Lucas Digne : un adolescent aurait été interpellé.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-25T16:00:00+00:00"
- },
- {
   "id": "s20261224171244-114",
   "created_at": "2026-12-24T17:12:44.421477+00:00",
   "article_keys": [
@@ -808,24 +840,6 @@
   "priority": false,
   "updated_at": "2026-12-27T00:33:54.097764+00:00",
   "last_article_at": "2026-12-25T02:15:00+00:00"
- },
- {
-  "id": "s20261225025844-116",
-  "created_at": "2026-12-25T02:58:44.184898+00:00",
-  "article_keys": [
-   "un mouvement a 60 millions deuros du barca vers le paris saintgermain pour dynamiter le me"
-  ],
-  "title": "Barça-PSG : 60 M€ évoqués pour dynamiter le mercato d'hiver",
-  "category": "Mercato",
-  "summary": "Selon Sport.fr (Rumeur), un mouvement à 60 M€ du Barça vers le PSG est évoqué pour le mercato d'hiver. Aucune offre ni accord confirmé.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "60 M€ du Barça vers le PSG cet hiver ? Une rumeur pour l'instant.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-27T00:33:54.097764+00:00",
-  "last_article_at": "2026-12-24T16:45:00+00:00"
  },
  {
   "id": "s20261225173852-108",
