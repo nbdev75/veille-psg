@@ -66,19 +66,20 @@
    "mercato psg la concurrence sintensifie pour amad diallo",
    "psg mercato man united fixe ses conditions pour amad diallo",
    "journal des transferts le psg sactive pour yildiz et fait craquer diallo cherki sinterroge",
-   "psg mercato amad diallo un pret avec achat obligatoire devient possible pour le club paris"
+   "psg mercato amad diallo un pret avec achat obligatoire devient possible pour le club paris",
+   "mercato psg un signal positif dans le dossier amad diallo"
   ],
   "title": "Amad Diallo : concurrence, Man United et prêt avec achat possible",
   "category": "Mercato",
-  "summary": "Sport.fr et Foot Sur 7 (Rumeur) évoquent une concurrence qui s'intensifie et des conditions de Manchester United pour Amad Diallo. Homme Du Match (Rumeur) avance qu'un prêt avec achat obligatoire deviendrait possible pour le PSG, sans confirmation officielle.",
+  "summary": "Tellement Foot (Rumeur) évoque un signal positif dans le dossier Amad Diallo, sans précision. Aucune source officielle ne confirme l'évolution du dossier.",
   "reliability": 2,
-  "reliability_reason": "Aucun nouveau titre sur ce dossier ; reprises de rumeurs uniquement.",
+  "reliability_reason": "Seule une source Rumeur sur ce titre ; pas de confirmation.",
   "mercato_status": "Intérêt",
-  "tiktok_hook": "Amad Diallo : une rumeur de prêt avec achat obligatoire ?",
+  "tiktok_hook": "Amad Diallo : un signal positif selon Tellement Foot, mais rien de confirmé pour l'instant ?",
   "tiktok_format": "explication",
   "priority": false,
-  "updated_at": "2026-12-29T22:40:37.199953+00:00",
-  "last_article_at": "2026-12-29T17:37:00+00:00"
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T20:35:00+00:00"
  },
  {
   "id": "s20261218173948-134",
@@ -276,19 +277,309 @@
    "yildiz a dit oui au psg la juventus fixe ses conditions transferts paris psg",
    "physique incertain du joueur besoin de liquidites de la juve pourquoi la piste yildiz para",
    "mercato kenan yildiz ne dirait pas non a un transfert vers le psg mais",
-   "newspros rumeur fabrizio romano confirme pour kenan yildiz au psg"
+   "newspros rumeur fabrizio romano confirme pour kenan yildiz au psg",
+   "le psg veut aller vite pour yildiz et pourrait proposer 100 millions deuros",
+   "kenan yildiz au psg la juventus reclame 120 m paris pret a offrir 80 m",
+   "le psg vise kenan yildiz la juventus reclame 120 millions deuros paris plafonne a 100",
+   "mercato psg le psg va passer a lattaque des louverture du mercato pour kenan yildiz",
+   "juventus yildiz ne demande pas a partir mais le fax du psg arrive",
+   "mercato qui est kenan yildiz le prodige turc de la juventus dont le profil plait au psg"
   ],
   "title": "Kenan Yildiz : le PSG avance, la Juve fixe ses conditions",
   "category": "Mercato",
-  "summary": "L'Équipe (Très fiable) explique que la piste Yildiz paraît plus simple à conclure que celle de Nusa, notamment en raison du physique incertain du joueur et du besoin de liquidités de la Juventus. Plusieurs médias (Foot Mercato, Homme Du Match, Paristeam, MadeInParisiens) affirment que le joueur serait d'accord pour rejoindre Paris ; Homme Du Match évoque une réponse attendue sous 48 heures, et But! Football Club et DailyMercato indiquent que Yildiz ne forcerait pas son départ. Ces informations restent des rumeurs ou du 'à recouper' : aucune offre officielle ni accord confirmé à ce stade.",
+  "summary": "Eurosport (À recouper) affirme que le PSG veut aller vite et pourrait proposer 100 M€. Deux sources chinoises (懂球帝, Rumeur) divergent sur les montants : la Juventus réclamerait 120 M€, Paris offrirait 80 M€ dans un titre et plafonnerait à 100 M€ dans l'autre. Goal.com (À recouper) indique que Yildiz ne demande pas à partir, tandis que MadeInFoot (À recouper) annonce une offensive dès l'ouverture du mercato. RMC Sport (Très fiable) présente le profil du joueur ciblé par le PSG, sans offre officielle ni accord confirmé.",
   "reliability": 4,
-  "reliability_reason": "L'Équipe (Très fiable) + plusieurs sources concordantes, mais sources d'accord du joueur pour la plupart Rumeur ou à recouper ; pas de confirmation officielle.",
+  "reliability_reason": "RMC Sport (Très fiable) plus plusieurs sources indépendantes concordantes sur l'intérêt ; montants contradictoires et aucune offre officielle.",
   "mercato_status": "Offre",
-  "tiktok_hook": "Yildiz a-t-il vraiment dit oui au PSG ? Ce qu'on sait (et ce qui reste flou)",
-  "tiktok_format": "explication",
+  "tiktok_hook": "Yildiz au PSG : 100, 80 ou 120 millions ? Les chiffres ne sont pas d'accord entre les médias !",
+  "tiktok_format": "comparaison",
   "priority": true,
-  "updated_at": "2026-12-29T22:40:37.199953+00:00",
-  "last_article_at": "2026-12-29T22:25:00+00:00"
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T23:02:16+00:00"
+ },
+ {
+  "id": "s20261229224031-132",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "lenspsg larbitre du match designe les joueurs devront bien se tenir",
+   "ligue 1 apres la polemique le lyonnais clement turpin ne sera finalement pas arbitre de le",
+   "lens psg une preparation express avant le choc de ligue 1",
+   "rc lens psg un arbitre de 33 ans a ete choisi pour ce choc et il a deja distribue 65 carto",
+   "match un arbitre portebonheur pour lenspsg",
+   "un arbitre portebonheur pour lenspsg",
+   "lens vs paris saint germain analyse des confrontations et statistiques"
+  ],
+  "title": "Lens-PSG : arbitrage, préparation et polémique sur l'arbitre",
+  "category": "Matchs",
+  "summary": "rdcsport.cd (Rumeur) publie une analyse des confrontations Lens-PSG et statistiques, sans information arbitrale confirmée dans le titre.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur, analyse statistique sans fait nouveau confirmé.",
+  "mercato_status": "",
+  "tiktok_hook": "Lens-PSG : que disent les statistiques des confrontations passées ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T20:45:31+00:00"
+ },
+ {
+  "id": "s20261227193722-96",
+  "created_at": "2026-12-27T19:37:22.762422+00:00",
+  "article_keys": [
+   "losc luis campos craque pour un coup xxl lille reclame 40 millions",
+   "revue de presse globe soccer awards et la rumeur yildiz au psg",
+   "le psg fait une razzia aux globe soccer awards 2026",
+   "le paris saintgermain de nouveau recompense aux globe soccer awards",
+   "le paris saintgermain a nouveau recompense aux globe soccer awards",
+   "globe soccer awards le psg rafle tout a dubai",
+   "globe soccer awards nasser alkhelaifi de nouveau sacre meilleur president",
+   "le psg conserve le titre de meilleur club masculin aux globe soccer awards 2026",
+   "le psg recompense mbappe honore le palmares des globe soccer awards",
+   "psg le psg remporte cinq trophees aux globe soccer awards",
+   "psg le psg fait le plein de trophees aux globe soccer awards",
+   "psg une nouvelle distinction individuelle pour luis enrique",
+   "5 trophees sur 5 le paris saintgermain rafle a nouveau la mise aux globe soccer awards 202",
+   "le psg fortement recompense lors des globe soccer awards",
+   "globe soccer awards 2026 meilleur defenseur meilleur milieu tous les trophees remportes pa",
+   "mbappe vitinha enrique raya les laureats des globe soccer awards 2026",
+   "globe soccer awards le psg rafle 5 titres kylian mbappe elu meilleur joueur",
+   "foot le psg fait une razzia mbappe elu meilleur joueur de la saison les resultats des glob",
+   "ligue 1 le psg rafle cinq grands trophees aux globe soccer awards 2026",
+   "globe soccer awards luis enrique elu meilleur entraineur de lannee 2026",
+   "luis enrique conserve le titre de meilleur entraineur aux globe soccer awards 2026",
+   "nasser alkhelaifi elu meilleur president de lannee 2026 aux globe soccer awards",
+   "hakimi adresse un message emouvant a ses coequipiers apres son sacre aux globe soccer awar",
+   "paris saintgermain cinq trophees globe soccer a dubai une reconnaissance mondiale renouvel",
+   "globe soccer awards mbappe meilleur joueur backtoback pour le psg decouvrez les laureats 2",
+   "achraf hakimi meilleur defenseur aux globe soccer awards",
+   "le paris saintgermain confirme son rayonnement mondial avec plus de 250 millions dabonnes ",
+   "portecles etoile ucl psg",
+   "globe soccer awards 2026 cinq trophees pour le psg mbappe fait le double"
+  ],
+  "title": "Globe Soccer Awards 2026 : cinq trophées pour le PSG, Mbappé fait le doublé",
+  "category": "Autre",
+  "summary": "Kick Football (Rumeur) annonce cinq trophées pour le PSG aux Globe Soccer Awards 2026, avec un doublé de Mbappé. Source non confirmée par la cérémonie ou le club dans les titres.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur isolée ; aucune confirmation officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "Cinq trophées pour le PSG aux Globe Soccer Awards ? Kick Football l'annonce, à confirmer.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T10:22:37+00:00"
+ },
+ {
+  "id": "s20261229224031-133",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "newspros ce serait vraiment une top recrue kevin diaz favorable a une arrivee de kenan yil",
+   "linterview daymeric michel denisot raconte tous ses secrets le psg la tele le cinema resum"
+  ],
+  "title": "Denisot : interview sur le PSG",
+  "category": "Déclarations",
+  "summary": "Programme TV Ouest-France (À recouper) annonce une interview de Michel Denisot évoquant le PSG, la télé et le cinéma, sans contenu précis dans le titre.",
+  "reliability": 2,
+  "reliability_reason": "Source À recouper, titre de programme TV sans détail.",
+  "mercato_status": "",
+  "tiktok_hook": "Michel Denisot se confie sur le PSG : que retenir de son interview ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T19:30:07+00:00"
+ },
+ {
+  "id": "s20261229224031-134",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "psg bayern le match de lannee 2026",
+   "parisarsenal le rendezvous des grands soir au parc des princes",
+   "paris saintgermain"
+  ],
+  "title": "Paris Saint-Germain - publication officielle",
+  "category": "Institutionnel",
+  "summary": "Publication officielle du PSG sans contenu exploitable dans le titre.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T20:37:51+00:00"
+ },
+ {
+  "id": "s20261229224031-135",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "stats facts retour sur une annee 2026 historique pour le paris saintgermain",
+   "sac a dos paris saintgermain 3 compartiments 45 x 32 x 16 cm bleu marine"
+  ],
+  "title": "Boutique PSG",
+  "category": "Autre",
+  "summary": "Titre de boutique officielle, hors sujet.",
+  "reliability": 5,
+  "reliability_reason": "Source officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T15:03:55+00:00"
+ },
+ {
+  "id": "s20261229224031-136",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "l1 luis enrique je pense que tous les joueurs ont bien performe aujourdhui",
+   "le coach du psg tous les joueurs ont bien joue aujourdhui"
+  ],
+  "title": "Luis Enrique : tous les joueurs ont bien performé",
+  "category": "Déclarations",
+  "summary": "Flashscore.fr (Rumeur) rapporte une déclaration de Luis Enrique après une rencontre de L1 : il estime que tous les joueurs ont bien joué.",
+  "reliability": 2,
+  "reliability_reason": "Une seule source Rumeur ; citation non vérifiée par une source primaire.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Enrique : « Tous les joueurs ont bien joué » ? À vérifier avant de juger.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T16:18:14+00:00"
+ },
+ {
+  "id": "s20261229224031-138",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "psg comment jorge mendes manuvre en coulisses pour offrir kenan yildiz a luis enrique",
+   "joao felix et le psg une piste estimee a 30 millions deuros avant le mercato"
+  ],
+  "title": "João Félix et le PSG : une piste estimée à 30 M€",
+  "category": "Mercato",
+  "summary": "懂球帝 (Rumeur) rapporte une piste João Félix au PSG estimée à 30 M€ avant le mercato. Information non confirmée par une source officielle ou fiable.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, aucune source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "João Félix au PSG pour 30 M€ ? Rumeur venue de Chine, à prendre avec précaution.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T16:39:37+00:00"
+ },
+ {
+  "id": "s20261229224031-139",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "mercato qui est kenan yildiz lattaquant turc de la juventus turin cible par le psg pour pa",
+   "psg et si le plus grand exploit restait encore a accomplir"
+  ],
+  "title": "PSG : et si le plus grand exploit restait à accomplir ?",
+  "category": "Autre",
+  "summary": "Football Addict (Rumeur) publie un titre d'analyse sur un possible grand exploit du PSG, sans fait précis.",
+  "reliability": 1,
+  "reliability_reason": "Titre d'analyse sans fait vérifiable.",
+  "mercato_status": "",
+  "tiktok_hook": "Le plus grand exploit du PSG reste à accomplir ? Simple analyse, sans fait nouveau.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T18:00:00+00:00"
+ },
+ {
+  "id": "s20261229224031-140",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "le psg veut proteger son jeune talent face a linteret darsenal",
+   "mercato arsenal et le barca convoitent une pepite du psg",
+   "luis campos un changement de mentalite au psg revele par jose boto"
+  ],
+  "title": "Luis Campos : changement de mentalité au PSG",
+  "category": "Autre",
+  "summary": "OnzedAfrik (Rumeur) rapporte un changement de mentalité au PSG révélé par José Boto, selon le titre. Information non confirmée.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "",
+  "tiktok_hook": "Luis Campos parle d'un changement de mentalité au PSG ? Selon OnzedAfrik, à vérifier.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T23:12:48+00:00"
+ },
+ {
+  "id": "s20261229224031-144",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "match delocalise et billets trop chers a concarneau des supporters preferent regarder laff",
+   "us concarneau paris saintgermain des deplacements en bus organises pour les supporters",
+   "coupe de france psg le president de concarneau repond a la polemique",
+   "si cetait une question dargent jaurais demande a aller jouer a paris jacques piriou expliq"
+  ],
+  "title": "Concarneau-PSG : match délocalisé, polémique et billets",
+  "category": "Matchs",
+  "summary": "Foot Mercato (À recouper) relate une réponse du président de Concarneau à une polémique autour du match de Coupe de France contre le PSG. Le Télégramme (Rumeur) rapporte les propos de Jacques Piriou sur le choix de rejoindre Paris et un match à Guingamp. Le Parisien (Très fiable) évoque des supporters regardant la rencontre à la télé en raison d'un match délocalisé et de billets jugés chers.",
+  "reliability": 3,
+  "reliability_reason": "Le Parisien (Très fiable) sur le contexte, mais détails de polémique repris par des sources À recouper ou Rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Concarneau-PSG : match délocalisé, billets trop chers et polémique, que s'est-il passé ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T23:06:29+00:00"
+ },
+ {
+  "id": "s20261229224031-145",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "psg marquinhos encore victime dune tentative de cambriolage",
+   "psg mercato alkhelaifi pret a une folie pour michael olise"
+  ],
+  "title": "Al-Khelaïfi prêt à une folie pour Michael Olise",
+  "category": "Mercato",
+  "summary": "Foot Sur 7 (Rumeur) affirme que Nasser Al-Khelaïfi serait prêt à une folie pour Michael Olise. Aucune source fiable ne confirme cette information.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, titre racoleur.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Al-Khelaïfi prêt à une folie pour Olise ? Selon Foot Sur 7, à prendre avec prudence.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T23:08:00+00:00"
+ },
+ {
+  "id": "s20261229224031-149",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "mercato psg courtise par la premier league warren zaireemery ne fait pas trembler paris",
+   "mercato psg zaireemery suivi par trois clubs anglais paris accelere",
+   "psg zaireemery affole langleterre"
+  ],
+  "title": "Warren Zaïre-Emery courtisé par la Premier League",
+  "category": "Mercato",
+  "summary": "Sports - Orange (Rumeur) affirme que Warren Zaïre-Emery affole l'Angleterre. Un autre titre (PlanetePSG.com, Rumeur) évoque une course de la Premier League sans que Paris ne tremble, et DailyMercato (Rumeur) parle de trois clubs anglais suivant le joueur. Aucune source officielle.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources Rumeur, sans source primaire.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Zaïre-Emery affolerait l'Angleterre ? Selon des rumeurs, trois clubs anglais le suivent.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T22:00:40+00:00"
+ },
+ {
+  "id": "s20261229224031-150",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "insultes soupcons sur leur age des jeunes du psg vises par une vague de commentaires racis",
+   "u13 psg barca elimination et chambrage remarque"
+  ],
+  "title": "U13 PSG-Barça : élimination et chambrage",
+  "category": "Matchs",
+  "summary": "VoxStadium (Rumeur) rapporte une élimination des U13 du PSG face au Barça avec un chambrage remarqué.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée, peu de détails.",
+  "mercato_status": "",
+  "tiktok_hook": "Les U13 du PSG éliminés par le Barça : le chambrage qui fait parler ?",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-30T03:26:45.387237+00:00",
+  "last_article_at": "2026-12-29T22:29:14+00:00"
  },
  {
   "id": "s20261227193722-86",
@@ -377,147 +668,6 @@
   "last_article_at": "2026-12-28T12:00:06+00:00"
  },
  {
-  "id": "s20261229224031-132",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "lenspsg larbitre du match designe les joueurs devront bien se tenir",
-   "ligue 1 apres la polemique le lyonnais clement turpin ne sera finalement pas arbitre de le",
-   "lens psg une preparation express avant le choc de ligue 1",
-   "rc lens psg un arbitre de 33 ans a ete choisi pour ce choc et il a deja distribue 65 carto",
-   "match un arbitre portebonheur pour lenspsg",
-   "un arbitre portebonheur pour lenspsg"
-  ],
-  "title": "Lens-PSG : arbitrage, préparation et polémique sur l'arbitre",
-  "category": "Matchs",
-  "summary": "CulturePSG (À recouper) et Football Addict (Rumeur) évoquent un arbitre porte-bonheur pour Lens-PSG. Lyon Foot (Rumeur) rapporte que Clément Turpin ne serait finalement pas arbitre après une polémique, sans confirmation de la LFP dans les titres. Désignation arbitrale non confirmée officiellement.",
-  "reliability": 2,
-  "reliability_reason": "Sources à recouper ou rumeurs, aucune désignation officielle.",
-  "mercato_status": "",
-  "tiktok_hook": "Arbitre de Lens-PSG : une désignation encore non confirmée ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:37.199953+00:00",
-  "last_article_at": "2026-12-29T20:32:54+00:00"
- },
- {
-  "id": "s20261227193722-96",
-  "created_at": "2026-12-27T19:37:22.762422+00:00",
-  "article_keys": [
-   "losc luis campos craque pour un coup xxl lille reclame 40 millions",
-   "revue de presse globe soccer awards et la rumeur yildiz au psg",
-   "le psg fait une razzia aux globe soccer awards 2026",
-   "le paris saintgermain de nouveau recompense aux globe soccer awards",
-   "le paris saintgermain a nouveau recompense aux globe soccer awards",
-   "globe soccer awards le psg rafle tout a dubai",
-   "globe soccer awards nasser alkhelaifi de nouveau sacre meilleur president",
-   "le psg conserve le titre de meilleur club masculin aux globe soccer awards 2026",
-   "le psg recompense mbappe honore le palmares des globe soccer awards",
-   "psg le psg remporte cinq trophees aux globe soccer awards",
-   "psg le psg fait le plein de trophees aux globe soccer awards",
-   "psg une nouvelle distinction individuelle pour luis enrique",
-   "5 trophees sur 5 le paris saintgermain rafle a nouveau la mise aux globe soccer awards 202",
-   "le psg fortement recompense lors des globe soccer awards",
-   "globe soccer awards 2026 meilleur defenseur meilleur milieu tous les trophees remportes pa",
-   "mbappe vitinha enrique raya les laureats des globe soccer awards 2026",
-   "globe soccer awards le psg rafle 5 titres kylian mbappe elu meilleur joueur",
-   "foot le psg fait une razzia mbappe elu meilleur joueur de la saison les resultats des glob",
-   "ligue 1 le psg rafle cinq grands trophees aux globe soccer awards 2026",
-   "globe soccer awards luis enrique elu meilleur entraineur de lannee 2026",
-   "luis enrique conserve le titre de meilleur entraineur aux globe soccer awards 2026",
-   "nasser alkhelaifi elu meilleur president de lannee 2026 aux globe soccer awards",
-   "hakimi adresse un message emouvant a ses coequipiers apres son sacre aux globe soccer awar",
-   "paris saintgermain cinq trophees globe soccer a dubai une reconnaissance mondiale renouvel",
-   "globe soccer awards mbappe meilleur joueur backtoback pour le psg decouvrez les laureats 2",
-   "achraf hakimi meilleur defenseur aux globe soccer awards",
-   "le paris saintgermain confirme son rayonnement mondial avec plus de 250 millions dabonnes ",
-   "portecles etoile ucl psg"
-  ],
-  "title": "Porte-clés étoile UCL PSG",
-  "category": "Autre",
-  "summary": "Le club publie un porte-clés étoile Ligue des champions, annonce de boutique officielle.",
-  "reliability": 5,
-  "reliability_reason": "Source officielle du PSG.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T10:22:37+00:00"
- },
- {
-  "id": "s20261229224031-133",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "newspros ce serait vraiment une top recrue kevin diaz favorable a une arrivee de kenan yil"
-  ],
-  "title": "Kévin Diaz favorable à Kenan Yildiz au PSG",
-  "category": "Déclarations",
-  "summary": "Selon RMC Sport relayé par Les Titis du PSG, Kévin Diaz juge qu'arriver Kenan Yildiz au PSG serait une top recrue.",
-  "reliability": 2,
-  "reliability_reason": "Reprise d'un propos rapporté par un site Rumeur, source primaire RMC non vérifiée dans les titres.",
-  "mercato_status": "",
-  "tiktok_hook": "Kévin Diaz rêve de Yildiz au PSG ? Un avis qui fait réagir.",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T14:55:00+00:00"
- },
- {
-  "id": "s20261229224031-134",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "psg bayern le match de lannee 2026",
-   "parisarsenal le rendezvous des grands soir au parc des princes"
-  ],
-  "title": "PSG - Bayern et Paris-Arsenal : affiches à venir",
-  "category": "Matchs",
-  "summary": "Le PSG (officiel) annonce le rendez-vous Paris-Arsenal au Parc des Princes. Sports - Orange (Rumeur) évoque un PSG-Bayern présenté comme match de l'année 2026, sans précision de date ni de contexte dans le titre.",
-  "reliability": 3,
-  "reliability_reason": "Annonce officielle du club pour Paris-Arsenal ; le titre PSG-Bayern n'est pas confirmé par une source primaire.",
-  "mercato_status": "",
-  "tiktok_hook": "Paris-Arsenal au Parc : le gros rendez-vous arrive.",
-  "tiktok_format": "Avant/après",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T16:03:13+00:00"
- },
- {
-  "id": "s20261229224031-135",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "stats facts retour sur une annee 2026 historique pour le paris saintgermain"
-  ],
-  "title": "Bilan 2026 historique pour le PSG",
-  "category": "Institutionnel",
-  "summary": "Le PSG publie ses stats et faits marquants de l'année 2026, présentés comme historiques par le club.",
-  "reliability": 5,
-  "reliability_reason": "Publication officielle du club.",
-  "mercato_status": "",
-  "tiktok_hook": "Le PSG a-t-il vraiment vécu une année 2026 historique ? Les chiffres du club.",
-  "tiktok_format": "Top 3",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T15:03:55+00:00"
- },
- {
-  "id": "s20261229224031-136",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "l1 luis enrique je pense que tous les joueurs ont bien performe aujourdhui"
-  ],
-  "title": "Luis Enrique : tous les joueurs ont bien performé",
-  "category": "Déclarations",
-  "summary": "Flashscore.fr (Rumeur) rapporte une déclaration de Luis Enrique après une rencontre de L1 : il estime que tous les joueurs ont bien performé.",
-  "reliability": 2,
-  "reliability_reason": "Citation relayée par un site Rumeur, sans source primaire dans le titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Luis Enrique satisfait de tout son groupe ? Sa déclaration après le match.",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T16:18:14+00:00"
- },
- {
   "id": "s20261229224031-137",
   "created_at": "2026-12-29T22:40:31.181927+00:00",
   "article_keys": [
@@ -539,61 +689,6 @@
   "priority": false,
   "updated_at": "2026-12-29T22:40:31.181927+00:00",
   "last_article_at": "2026-12-29T18:38:00+00:00"
- },
- {
-  "id": "s20261229224031-138",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "psg comment jorge mendes manuvre en coulisses pour offrir kenan yildiz a luis enrique"
-  ],
-  "title": "Jorge Mendes et Yildiz pour Luis Enrique",
-  "category": "Mercato",
-  "summary": "Football365 (Rumeur) affirme que Jorge Mendes manœuvrerait en coulisses pour offrir Kenan Yildiz à Luis Enrique.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur unique, sans confirmation.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Jorge Mendes en coulisses pour Yildiz ? Une rumeur à prendre avec des pincettes.",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T16:39:37+00:00"
- },
- {
-  "id": "s20261229224031-139",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "mercato qui est kenan yildiz lattaquant turc de la juventus turin cible par le psg pour pa"
-  ],
-  "title": "Qui est Kenan Yildiz",
-  "category": "Mercato",
-  "summary": "Ouest-France (À recouper) présente Kenan Yildiz, ailier turc de la Juventus, présenté comme ciblé par le PSG pour pallier les blessures de Kvaratskhelia et Doué.",
-  "reliability": 2,
-  "reliability_reason": "Source À recouper isolée ; les blessures citées ne sont pas détaillées dans le titre.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Qui est Kenan Yildiz, la cible du PSG ? Le profil du joueur en quelques lignes.",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T16:43:23+00:00"
- },
- {
-  "id": "s20261229224031-140",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "le psg veut proteger son jeune talent face a linteret darsenal",
-   "mercato arsenal et le barca convoitent une pepite du psg"
-  ],
-  "title": "Arsenal et Barça intéressés par des jeunes du PSG",
-  "category": "Mercato",
-  "summary": "Foot-Africa.com (Rumeur) affirme que le PSG veut protéger son jeune talent face à l'intérêt d'Arsenal ; Sport.fr (Rumeur) indique qu'Arsenal et le Barça convoitent une pépite du PSG. Joueur non nommé dans les titres.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur, joueur non identifié.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Arsenal et le Barça veulent une pépite du PSG ? Une info rumeur sans nom.",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T18:30:00+00:00"
  },
  {
   "id": "s20261229224031-141",
@@ -652,43 +747,6 @@
   "last_article_at": "2026-12-29T18:00:00+00:00"
  },
  {
-  "id": "s20261229224031-144",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "match delocalise et billets trop chers a concarneau des supporters preferent regarder laff",
-   "us concarneau paris saintgermain des deplacements en bus organises pour les supporters"
-  ],
-  "title": "Concarneau-PSG : match délocalisé, billets et bus",
-  "category": "Matchs",
-  "summary": "Le Parisien (Très fiable) rapporte que des supporters de Concarneau regardent la rencontre contre le PSG à la télé à cause d'un match délocalisé et de billets jugés trop chers. US Concarneau (Rumeur) annonce des bus organisés pour les supporters du PSG.",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable (Le Parisien) sur le contexte, complétée par une info du club adverse non vérifiée.",
-  "mercato_status": "",
-  "tiktok_hook": "Concarneau-PSG délocalisé, billets trop chers : les supporters boudent le match.",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T19:25:30+00:00"
- },
- {
-  "id": "s20261229224031-145",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "psg marquinhos encore victime dune tentative de cambriolage"
-  ],
-  "title": "Marquinhos cambriolage",
-  "category": "Autre",
-  "summary": "Sports - Orange (Rumeur) rapporte une nouvelle tentative de cambriolage visant Marquinhos.",
-  "reliability": 2,
-  "reliability_reason": "Source Rumeur, fait divers non confirmé par une source primaire dans le titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Marquinhos encore victime d'un cambriolage ? Une info à confirmer.",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T18:36:09+00:00"
- },
- {
   "id": "s20261229224031-146",
   "created_at": "2026-12-29T22:40:31.181927+00:00",
   "article_keys": [
@@ -741,43 +799,6 @@
   "priority": false,
   "updated_at": "2026-12-29T22:40:31.181927+00:00",
   "last_article_at": "2026-12-29T19:00:00+00:00"
- },
- {
-  "id": "s20261229224031-149",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "mercato psg courtise par la premier league warren zaireemery ne fait pas trembler paris",
-   "mercato psg zaireemery suivi par trois clubs anglais paris accelere"
-  ],
-  "title": "Warren Zaïre-Emery courtisé par la Premier League",
-  "category": "Mercato",
-  "summary": "PlanetePSG.com (Rumeur) indique que Warren Zaïre-Emery est courtisé par la Premier League sans que Paris ne tremble. DailyMercato (Rumeur) affirme qu'il est suivi par trois clubs anglais et que Paris accélère.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Zaïre-Emery suivi par trois clubs anglais ? Le PSG accélère, selon des rumeurs.",
-  "tiktok_format": "Explication",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T19:21:00+00:00"
- },
- {
-  "id": "s20261229224031-150",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "insultes soupcons sur leur age des jeunes du psg vises par une vague de commentaires racis"
-  ],
-  "title": "Jeunes du PSG visés par des commentaires racistes",
-  "category": "Autre",
-  "summary": "Le Parisien (Très fiable) rapporte que des jeunes joueurs du PSG ont été visés par des commentaires racistes en ligne lors d'un tournoi en Espagne.",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable, sans confirmation officielle du club dans le titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Des jeunes du PSG victimes de commentaires racistes en Espagne : un sujet sensible.",
-  "tiktok_format": "Réaction",
-  "priority": false,
-  "updated_at": "2026-12-29T22:40:31.181927+00:00",
-  "last_article_at": "2026-12-29T19:06:48+00:00"
  },
  {
   "id": "s20261229224031-151",
