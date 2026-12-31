@@ -1,5 +1,518 @@
 [
  {
+  "id": "s20261230192446-163",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "quand le psg sinteresse a mohamed sylla defenseur rapide longiligne et plus grand espoir d",
+   "quand le psg sinteresse a mohamed sylla parmi les jeunes les plus prometteurs du paris fc"
+  ],
+  "title": "Mohamed Sylla (Paris FC) : le PSG s'intéresse au jeune défenseur",
+  "category": "Mercato",
+  "summary": "L'Équipe (Très fiable) rapporte deux fois que le PSG s'intéresse à Mohamed Sylla, défenseur du Paris FC. Sport.fr (Rumeur) et Foot Mercato (À recouper) évoquent la même volonté, Foot Mercato précisant qu'il est international U17 français. Aucune offre ni accord confirmé.",
+  "reliability": 3,
+  "reliability_reason": "Source Très fiable (L'Équipe) et Foot Mercato (À recouper) concordantes.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Le PSG s'intéresse à Mohamed Sylla, pépite du Paris FC selon L'Équipe.",
+  "tiktok_format": "explication",
+  "priority": true,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:42:40+00:00"
+ },
+ {
+  "id": "s20261230192446-164",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "stade rennais mercato apres le rc lens cest valide pour ce talent du psg"
+  ],
+  "title": "Stade Rennais : pépite du PSG validée ?",
+  "category": "Mercato",
+  "summary": "But! Football Club (Rumeur) affirme qu'après le RC Lens, c'est « validé » pour un talent du PSG au Stade Rennais. Le titre ne précise ni le joueur ni les modalités.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, aucun détail.",
+  "mercato_status": "Rumeur",
+  "tiktok_hook": "Rumeur : un talent du PSG validé à Rennes ? Aucun nom, rien de confirmé.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:40:00+00:00"
+ },
+ {
+  "id": "s20261230192446-165",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "fc barcelone mercato les blaugrana veulent chiper tornike kvaratskhelia au psg et au bayer"
+  ],
+  "title": "Kvaratskhelia : le Barça le veut aussi",
+  "category": "Mercato",
+  "summary": "Homme Du Match (Rumeur) affirme que le FC Barcelone veut recruter Tornike Kvaratskhelia, cité comme cible concurrente du PSG et du Bayern. Non confirmé.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Rumeur : le Barça voudrait Kvaratskhelia, déjà convoité par le PSG et le Bayern ?",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:42:00+00:00"
+ },
+ {
+  "id": "s20261230192446-166",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "nouveau stade du psg le club fait durer le suspense et repousse le choix du futur terrain"
+  ],
+  "title": "Nouveau stade du PSG : choix du terrain repoussé",
+  "category": "Institutionnel",
+  "summary": "Batirama (Rumeur) rapporte que le PSG repousse le choix du futur terrain de son nouveau stade. Aucune décision officielle mentionnée.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "",
+  "tiktok_hook": "Nouveau stade du PSG : le choix du terrain repoussé ? Rien d'officiel pour l'instant.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:15:46+00:00"
+ },
+ {
+  "id": "s20261230192446-167",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "coupe de france en seulement trois jours lus concarneau a vendu 7 000 billets pour le 16es"
+  ],
+  "title": "Coupe de France : 7 000 billets pour PSG à Concarneau",
+  "category": "Matchs",
+  "summary": "Ouest-France (À recouper) rapporte que l'US Concarneau a vendu 7 000 billets en trois jours pour le 16e de finale contre le PSG. Information de billetterie côté adversaire.",
+  "reliability": 3,
+  "reliability_reason": "Source À recouper, fait de billetterie.",
+  "mercato_status": "",
+  "tiktok_hook": "7 000 billets vendus en trois jours pour Concarneau-PSG : l'engouement est réel.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:58:09+00:00"
+ },
+ {
+  "id": "s20261230192446-168",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "psg la belle annonce de kvaratskhelia pour son retour sur les pelouses",
+   "kvaratskhelia sur sa blessure au genou revenir plus fort"
+  ],
+  "title": "Kvaratskhelia : retour annoncé, sans détail",
+  "category": "Déclarations",
+  "summary": "Onze Mondial (Rumeur) rapporte une annonce de Tornike Kvaratskhelia pour son retour sur les pelouses, sans précision. Tu Futbolero (Rumeur) évoque sa blessure au genou et un retour « plus fort ». Aucun calendrier confirmé dans les titres.",
+  "reliability": 1,
+  "reliability_reason": "Sources Rumeur, contenu du retour non précisé ; ne pas confondre avec les propos du Parisien.",
+  "mercato_status": "",
+  "tiktok_hook": "Kvaratskhelia annonce son retour ? Rumeur pour l'instant, la date reste inconnue.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T22:42:48+00:00"
+ },
+ {
+  "id": "s20261230192446-169",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "fini les vacances les joueurs du psg ont retrouve le chemin de lentrainement au campus de "
+  ],
+  "title": "Reprise de l'entraînement au Campus de Poissy",
+  "category": "Autre",
+  "summary": "L'Équipe (Très fiable) rapporte que les joueurs du PSG ont repris l'entraînement au Campus de Poissy après les vacances.",
+  "reliability": 4,
+  "reliability_reason": "Source Très fiable unique.",
+  "mercato_status": "",
+  "tiktok_hook": "Retour au travail au Campus : le PSG a repris l'entraînement après les vacances.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T19:03:58+00:00"
+ },
+ {
+  "id": "s20261230192446-170",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "psg enrique dresse le profil du successeur de chevalier"
+  ],
+  "title": "Successeur de Chevalier : le profil selon Enrique ?",
+  "category": "Autre",
+  "summary": "Foot Sur 7 (Rumeur) rapporte que Luis Enrique aurait dressé le profil du successeur de Chevalier, sans précision de poste ni de nom.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur isolée.",
+  "mercato_status": "",
+  "tiktok_hook": "Enrique aurait dressé le profil du successeur de Chevalier : une rumeur à prendre avec des pincettes.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T19:13:00+00:00"
+ },
+ {
+  "id": "s20261230192446-171",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "que devient les herbiers le finaliste de la coupe de france 2018 face au psg"
+  ],
+  "title": "Les Herbiers : devenir du finaliste de 2018",
+  "category": "Autre",
+  "summary": "jadwallive.com (Rumeur) publie un article sur le devenir des Herbiers, finaliste de la Coupe de France 2018 face au PSG. Sans lien d'actualité PSG.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, hors actualité.",
+  "mercato_status": "",
+  "tiktok_hook": "Que sont devenus les Herbiers, finalistes face au PSG en 2018 ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T19:13:13+00:00"
+ },
+ {
+  "id": "s20261230192446-172",
+  "created_at": "2026-12-30T19:24:46.447548+00:00",
+  "article_keys": [
+   "absent a hull samedi bradley barcola retrouve une place de titulaire avec liverpool a asto",
+   "podcasts barcola a liverpool quel bilan a la misaison 3012"
+  ],
+  "title": "Barcola : Liverpool, bilan à mi-saison",
+  "category": "Autre",
+  "summary": "RMC Sport (Très fiable, podcast) propose un bilan de Bradley Barcola à Liverpool à la mi-saison. L'Équipe (Très fiable) rapporte qu'il retrouve une place de titulaire pour Aston Villa. Information hors PSG.",
+  "reliability": 4,
+  "reliability_reason": "Deux sources Très fiable, mais sujet hors PSG (Barcola joue à Liverpool).",
+  "mercato_status": "",
+  "tiktok_hook": "Barcola a changé de maillot, et il est déjà de retour titulaire : bilan à mi-saison.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T23:26:17+00:00"
+ },
+ {
+  "id": "s20261230114519-152",
+  "created_at": "2026-12-30T11:45:19.350259+00:00",
+  "article_keys": [
+   "jai encore plus de motivation kvaratskhelia se montre optimiste concernant son retour",
+   "newspros jai encore plus de motivation kvaratskhelia se montre optimiste concernant son re",
+   "newspros rumeur le fc barcelone sinteresserait a khvicha kvaratskhelia football reporting",
+   "psg kvaratskhelia donne des nouvelles sur sa reeducation",
+   "psg kvaratskhelia donne de ses nouvelles",
+   "psg kvaratskhelia sort du silence apres sa blessure",
+   "psg khvicha kvaratskhelia donne des nouvelles rassurantes sur sa blessure et affiche une g",
+   "psg khvicha kvaratskhelia rassure sur levolution de sa blessure et affiche une grande moti",
+   "psg kvaratskhelia donne des nouvelles de sa blessure",
+   "lavion qui devait venir nous chercher venait de secraser ancien joueur du psg jayjay okoch",
+   "legende du psg okocha echappe de justesse a un drame",
+   "football une legende du psg devait monter dans un avion qui sest crashe",
+   "lavion qui devait le ramener sest crashe dans un accident mortel ancienne gloire du psg ja"
+  ],
+  "title": "Okocha : crash d'avion évité, selon ses propos",
+  "category": "Autre",
+  "summary": "Le Figaro (Très fiable) rapporte que l'ancien joueur du PSG Jay-Jay Okocha a échappé à un accident : l'avion censé venir le chercher se serait écrasé, selon ses propos rapportés. Ouest-France (À recouper) évoque le même récit. Aucun nouvel élément dans les titres de cette veille.",
+  "reliability": 4,
+  "reliability_reason": "Source Très fiable (Le Figaro) et reprise par Ouest-France, mais récit issu des propos de l'intéressé.",
+  "mercato_status": "",
+  "tiktok_hook": "Il a failli ne jamais arriver : l'avion qui devait venir chercher Okocha s'est écrasé, selon ses propos.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T17:15:24+00:00"
+ },
+ {
+  "id": "s20261230114519-153",
+  "created_at": "2026-12-30T11:45:19.350259+00:00",
+  "article_keys": [
+   "coupe de france lus concarneau propose un deplacement en cars a ses supporters souhaitant ",
+   "coupe de france us concarneau psg le president concarnois repond a la polemique sur la del",
+   "cetait la meilleure solution le president de concarneau repond a la colere des supporters ",
+   "concarneaupsg le president jacques piriou repond a la polemique sur la delocalisation du m",
+   "aller a guingamp ca me permet davoir un peu plus de sous le president de concarneau brise ",
+   "lus concarneau organise un deplacement en car jusqua guingamp pour le match de coupe de fr",
+   "concarneaupsg a guingamp le president piriou repond",
+   "ligue des champions feminine psgarsenal au parc des princes billets des 5"
+  ],
+  "title": "Ligue des champions féminine : PSG-Arsenal, billets dès 5 €",
+  "category": "Matchs",
+  "summary": "Sortir à Paris (Rumeur) annonce un PSG-Arsenal en Ligue des champions féminine au Parc des Princes avec des billets dès 5 €. Information issue d'un titre billetterie, à vérifier auprès du club.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur, information de billetterie non confirmée par le club.",
+  "mercato_status": "",
+  "tiktok_hook": "PSG-Arsenal au Parc dès 5 € ? Information billetterie à vérifier.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T17:08:08+00:00"
+ },
+ {
+  "id": "s20261229224031-132",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "lenspsg larbitre du match designe les joueurs devront bien se tenir",
+   "ligue 1 apres la polemique le lyonnais clement turpin ne sera finalement pas arbitre de le",
+   "lens psg une preparation express avant le choc de ligue 1",
+   "rc lens psg un arbitre de 33 ans a ete choisi pour ce choc et il a deja distribue 65 carto",
+   "match un arbitre portebonheur pour lenspsg",
+   "un arbitre portebonheur pour lenspsg",
+   "lens vs paris saint germain analyse des confrontations et statistiques",
+   "lenspsg heure chaine et une reprise qui a deja piege paris",
+   "rc lens deja une bonne nouvelle pour les sang et or avant le psg",
+   "rc lensparis sg publication dun arrete prefectoral"
+  ],
+  "title": "RC Lens : bonne nouvelle avant le PSG",
+  "category": "Matchs",
+  "summary": "But! Football Club (Rumeur) annonce une bonne nouvelle pour Lens avant le choc contre le PSG, sans précision.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, contenu vague.",
+  "mercato_status": "",
+  "tiktok_hook": "Une bonne nouvelle pour Lens avant le PSG ? Le titre ne dit rien de précis.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T16:22:00+00:00"
+ },
+ {
+  "id": "s20261229224031-149",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "mercato psg courtise par la premier league warren zaireemery ne fait pas trembler paris",
+   "mercato psg zaireemery suivi par trois clubs anglais paris accelere",
+   "psg zaireemery affole langleterre",
+   "psg zaireemery une prolongation en preparation",
+   "psg ca sent tres bon pour la prolongation de warren zaireemery en 2027",
+   "malgre linteret des clubs de premier league le psg confiant sur lavenir de zaireemery",
+   "yildiz maza nusa qui sont ces joueurs cibles par le psg pour le mercato dhiver",
+   "mercato arsenal fonce sur une cible du psg",
+   "mercato psg 30 m campos sur un nouveau buteur en serie a"
+  ],
+  "title": "Mercato PSG : cibles d'hiver et Campos sur un buteur de Serie A",
+  "category": "Mercato",
+  "summary": "CNews (Rumeur) présente les cibles d'hiver du PSG dont Yildiz, Maza et Nusa. Football.fr (Rumeur) indique qu'Arsenal fonce sur une cible du PSG. Foot Sur 7 (Rumeur) évoque 30 M€ et Luis Campos sur un nouveau buteur en Serie A, sans nom précisé. Aucune source fiable ne confirme ces pistes.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources Rumeur, pas de nom ni d'offre confirmés.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Rumeur : Campos sur un buteur de Serie A, pour 30 M€ selon Foot Sur 7 ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T23:44:35+00:00"
+ },
+ {
+  "id": "s20261229224031-150",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "insultes soupcons sur leur age des jeunes du psg vises par une vague de commentaires racis",
+   "u13 psg barca elimination et chambrage remarque",
+   "les jeunes du psg terminent troisiemes du tournoi laliga fc futures"
+  ],
+  "title": "Jeunes du PSG 3es du tournoi LaLiga FC Futures",
+  "category": "Matchs",
+  "summary": "AllezParis (Rumeur) rapporte que les jeunes du PSG terminent troisièmes du tournoi LaLiga FC Futures.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur isolée, pas de confirmation.",
+  "mercato_status": "",
+  "tiktok_hook": "Les jeunes du PSG sur le podium d'un tournoi ? Information à confirmer.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:00:00+00:00"
+ },
+ {
+  "id": "s20261229224031-151",
+  "created_at": "2026-12-29T22:40:31.181927+00:00",
+  "article_keys": [
+   "quand benfica est passe a cote deden hazard et dousmane dembele au tout debut de leur carr",
+   "pourquoi le mans fc ne connaitra la date de sa reception du paris saintgermain que deux se"
+  ],
+  "title": "Le Mans FC-PSG : date de réception tardive",
+  "category": "Matchs",
+  "summary": "Ouest-France (À recouper) explique pourquoi la date de réception du PSG par Le Mans FC ne sera connue que deux semaines avant la rencontre de Ligue 1.",
+  "reliability": 3,
+  "reliability_reason": "Source À recouper, explication sans fait sportif nouveau.",
+  "mercato_status": "",
+  "tiktok_hook": "Pourquoi la date de Le Mans-PSG ne sera connue que deux semaines avant ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T16:58:29+00:00"
+ },
+ {
+  "id": "s20261230192434-152",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "concarneau psg pourquoi le match estil delocalise a guingamp la reponse du president adver",
+   "7 000 places ont deja ete vendues avant le match concarneaupsg limpatience de retrouver le",
+   "psg si tu veux vraiment largent le president adverse revient sur loption de jouer la renco",
+   "securite budget lus concarneau explique son choix de delocaliser le 16e de finale de coupe"
+  ],
+  "title": "Concarneau-PSG délocalisé à Guingamp : polémique",
+  "category": "Matchs",
+  "summary": "Ouest-France (À recouper) rapporte que l'US Concarneau a choisi de délocaliser le 16e de finale de Coupe de France contre le PSG à Guingamp, invoquant sécurité et budget. Le Télégramme (Rumeur) indique que 7 000 places ont déjà été vendues. Une option de match au Parc des Princes est évoquée selon PlanetePSG.com (Rumeur).",
+  "reliability": 3,
+  "reliability_reason": "Une source À recouper (Ouest-France), le reste en Rumeur.",
+  "mercato_status": "",
+  "tiktok_hook": "Concarneau délocalise le match contre le PSG à Guingamp : pourquoi la polémique ?",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T18:03:16+00:00"
+ },
+ {
+  "id": "s20261230192434-153",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "billets chers ou prix populaires le dilemme des petits clubs face au psg a lom et aux cado"
+  ],
+  "title": "Coupe de France : billets chers ou populaires pour les petits clubs",
+  "category": "Matchs",
+  "summary": "L'Équipe (Très fiable) analyse le dilemme des petits clubs de Coupe de France face au PSG, à l'OM et aux cadors de Ligue 1, entre billets chers et prix populaires.",
+  "reliability": 4,
+  "reliability_reason": "Source Très fiable, analyse sans fait isolé contestable.",
+  "mercato_status": "",
+  "tiktok_hook": "Billets chers ou prix populaires ? Le dilemme des petits clubs face au PSG.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T17:55:00+00:00"
+ },
+ {
+  "id": "s20261230192434-154",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "larbitre de lenspsg devoile",
+   "rc lens psg mathieu vernice au sifflet un bilan tres favorable aux sang et or",
+   "apres la polemique premiere surprise pour lenspsg",
+   "en ligue 1 le deplacement des supporters du psg a lens autorise sous conditions strictes",
+   "arbitre de lenspsg paris a gagne ses 7 matchs avec vernice"
+  ],
+  "title": "RC Lens-PSG : arbitre Vernice, supporters et surprise",
+  "category": "Matchs",
+  "summary": "Mediasportif et Tribuna.com (Rumeur) désignent Mathieu Vernice comme arbitre de Lens-PSG. Foot Sur 7 (Rumeur) affirme que Paris a gagné ses 7 matchs avec lui. Franceinfo (Rumeur) indique que le déplacement des supporters parisiens à Lens est autorisé sous conditions strictes, selon un arrêté préfectoral publié par le RC Lens (Rumeur). Onze Mondial (Rumeur) évoque une première surprise pour le match.",
+  "reliability": 2,
+  "reliability_reason": "Plusieurs sources Rumeur concordantes sur l'arbitre, pas de source officielle (LFP) dans les titres.",
+  "mercato_status": "",
+  "tiktok_hook": "Qui sifflera Lens-PSG ? Paris aurait gagné ses 7 matchs avec cet arbitre, selon Foot Sur 7.",
+  "tiktok_format": "chrono",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T23:38:16+00:00"
+ },
+ {
+  "id": "s20261230192434-155",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "ex psg la reponse cash de goncalo ramos sur le montant fou lache par lac milan pour le fai"
+  ],
+  "title": "Gonçalo Ramos : réponse au montant de Milan",
+  "category": "Déclarations",
+  "summary": "Onze Mondial (Rumeur) rapporte une réponse de Gonçalo Ramos, ex-PSG, sur le montant évoqué par l'AC Milan pour le faire venir. Le contenu exact de la réponse et le montant ne sont pas précisés.",
+  "reliability": 1,
+  "reliability_reason": "Source Rumeur, aucun contenu précis.",
+  "mercato_status": "",
+  "tiktok_hook": "Gonçalo Ramos aurait répondu à Milan : quel montant, et quelle réponse ? Rien de confirmé.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T15:35:00+00:00"
+ },
+ {
+  "id": "s20261230192434-157",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "le psg franchit les 250 millions dabonnements sur les reseaux sociaux"
+  ],
+  "title": "PSG : 250 millions d'abonnés sur les réseaux",
+  "category": "Institutionnel",
+  "summary": "AllezParis (Rumeur) annonce que le PSG franchit les 250 millions d'abonnements sur les réseaux sociaux. Aucune source officielle dans les titres.",
+  "reliability": 2,
+  "reliability_reason": "Source Rumeur, pas de communication officielle.",
+  "mercato_status": "",
+  "tiktok_hook": "250 millions d'abonnés pour le PSG ? Chiffre à vérifier auprès du club.",
+  "tiktok_format": "réaction",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T15:00:00+00:00"
+ },
+ {
+  "id": "s20261230192434-158",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "mercato psg une contrainte de taille pour les recrues hivernales",
+   "mercato psg 334 m de ventes lete dernier trois fois le prix de yildiz",
+   "psg quand les dirigeants avaient depense 65 millions deuros pour un joueur deja present au",
+   "mercato les plus grosses depenses du psg lors dun mois de janvier"
+  ],
+  "title": "Mercato PSG : ventes et dépenses évoquées par la presse",
+  "category": "Mercato",
+  "summary": "DailyMercato (Rumeur) évoque 334 M€ de ventes l'été dernier, Football365 (Rumeur) cite 65 M€ dépensés pour un joueur déjà au club, et Mercato365 (Rumeur) liste les plus grosses dépenses d'un mois de janvier. Ces chiffres sont issus de rumeurs ou d'analyses non vérifiées.",
+  "reliability": 1,
+  "reliability_reason": "Chiffres issus uniquement de sites Rumeur, non vérifiés.",
+  "mercato_status": "",
+  "tiktok_hook": "Selon des sites de rumeurs, 334 M€ de ventes l'été dernier : à prendre avec prudence.",
+  "tiktok_format": "explication",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T16:45:19+00:00"
+ },
+ {
+  "id": "s20261230192434-159",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "une opportunite comme kvaratskhelia cela arrive tous les 30 ans le psg en quete de loiseau",
+   "mon genou va bien deux mois apres sa blessure khvicha kvaratskhelia donne des nouvelles ra",
+   "psg khvicha kvaratskhelia fait une annonce pour son retour",
+   "psg kvaratskhelia lache une annonce qui va redonner espoir aux supporters",
+   "kvaratskhelia donne se ses nouvelles",
+   "lailier du psg khvitcha kvaratskhelia sacre joueur georgien de lannee pour la sixieme fois",
+   "psg khvicha kvaratskhelia donne des nouvelles de son genou sans filtre",
+   "mercato psg 30 m campos sur un nouveau buteur en serie a"
+  ],
+  "title": "Kvaratskhelia : genou rassurant, retour et mercato",
+  "category": "Déclarations",
+  "summary": "Le Parisien (Très fiable) rapporte que Kvaratskhelia, deux mois après sa blessure, donne des nouvelles rassurantes sur son genou (« Mon genou va bien ») et que le PSG cherche un oiseau rare en mercato d'hiver. SO FOOT (À recouper) et PlanetePSG.com (Rumeur) relaient ses nouvelles. L'Équipe (Très fiable) annonce qu'il a été sacré joueur géorgien de l'année pour la sixième fois. Tu Futbolero (Rumeur) évoque sa blessure au genou et un retour « plus fort » ; ParisFans (Rumeur) évoque une récompense pour son année 2026. Foot Sur 7 et Football365 (Rumeur) évoquent une annonce pour son retour sans précision.",
+  "reliability": 4,
+  "reliability_reason": "Le Parisien et L'Équipe (Très fiable) concordent ; propos du joueur rapportés, pas de communiqué officiel.",
+  "mercato_status": "",
+  "tiktok_hook": "« Mon genou va bien » : Kvaratskhelia rassure, six fois joueur géorgien de l'année.",
+  "tiktok_format": "réaction",
+  "priority": true,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T23:44:35+00:00"
+ },
+ {
+  "id": "s20261230192434-160",
+  "created_at": "2026-12-30T19:24:34.124242+00:00",
+  "article_keys": [
+   "psg mercato bonne nouvelle pour le remplacant dhakimi",
+   "psg mercato paris pret a sortir le grand jeu pour arracher une star a liverpool",
+   "luis enrique a tranche pour le remplacant de lucas chevalier"
+  ],
+  "title": "Mercato PSG : pistes hiver (Hakimi, gardien, Liverpool)",
+  "category": "Mercato",
+  "summary": "But! Football Club (Rumeur) évoque une bonne nouvelle pour le remplaçant d'Hakimi et une piste à Liverpool. Tribuna.com (Rumeur) affirme que Luis Enrique a tranché pour le remplaçant de Lucas Chevalier. Aucun nom ni information confirmée.",
+  "reliability": 1,
+  "reliability_reason": "Uniquement des sources Rumeur, sans nom.",
+  "mercato_status": "Intérêt",
+  "tiktok_hook": "Rumeur : Luis Enrique aurait tranché pour le remplaçant de Chevalier. Qui ? Personne ne le sait encore.",
+  "tiktok_format": "débat",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-30T17:43:00+00:00"
+ },
+ {
+  "id": "s20261229005747-128",
+  "created_at": "2026-12-29T00:57:47.690282+00:00",
+  "article_keys": [
+   "bonnet a pompon paris saintgermain new era core a revers bleu",
+   "affiche et cadre psg back2back champions deurope a3",
+   "livre dautographes paris saintgermain 118 x 157 cm"
+  ],
+  "title": "",
+  "category": "Autre",
+  "summary": "",
+  "reliability": 5,
+  "reliability_reason": "Mise à jour sans nouveau titre.",
+  "mercato_status": "",
+  "tiktok_hook": "",
+  "tiktok_format": "",
+  "priority": false,
+  "updated_at": "2026-12-31T01:00:01.964161+00:00",
+  "last_article_at": "2026-12-28T11:49:35+00:00"
+ },
+ {
   "id": "s20261229224031-144",
   "created_at": "2026-12-29T22:40:31.181927+00:00",
   "article_keys": [
@@ -34,187 +547,6 @@
   "priority": true,
   "updated_at": "2026-12-30T19:24:46.447548+00:00",
   "last_article_at": "2026-12-30T19:00:26+00:00"
- },
- {
-  "id": "s20261230192446-163",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "quand le psg sinteresse a mohamed sylla defenseur rapide longiligne et plus grand espoir d",
-   "quand le psg sinteresse a mohamed sylla parmi les jeunes les plus prometteurs du paris fc"
-  ],
-  "title": "Mohamed Sylla (Paris FC) : le PSG s'intéresse au jeune défenseur",
-  "category": "Mercato",
-  "summary": "L'Équipe (Très fiable) rapporte deux fois que le PSG s'intéresse à Mohamed Sylla, défenseur rapide et longiligne, présenté comme l'un des plus grands espoirs du Paris FC. Sport.fr (Rumeur) et Foot Mercato (À recouper) évoquent la même volonté de « chiper » le joueur, qui est international U17 français selon Foot Mercato. Aucune offre ni accord n'est confirmé.",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable (L'Équipe) avec un intérêt rapporté ; Foot Mercato et Sport.fr concordent mais sans confirmation officielle.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Le PSG veut un défenseur du Paris FC ? L'Équipe confirme l'intérêt, et il n'a que quelques années de carrière.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T18:42:40+00:00"
- },
- {
-  "id": "s20261230192446-164",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "stade rennais mercato apres le rc lens cest valide pour ce talent du psg"
-  ],
-  "title": "Stade Rennais : pépite du PSG validée ?",
-  "category": "Mercato",
-  "summary": "But! Football Club (Rumeur) affirme qu'après le RC Lens, c'est « validé » pour un talent du PSG au Stade Rennais. Le titre ne précise ni le joueur ni les modalités, et aucune source fiable ne confirme.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée, titre sans précision sur le joueur ni sur un accord.",
-  "mercato_status": "Rumeur",
-  "tiktok_hook": "Rumeur : le Stade Rennais aurait déjà validé un talent du PSG ? Pas de confirmation pour l'instant.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T18:40:00+00:00"
- },
- {
-  "id": "s20261230192446-165",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "fc barcelone mercato les blaugrana veulent chiper tornike kvaratskhelia au psg et au bayer"
-  ],
-  "title": "Kvaratskhelia : le Barça veut le chiper au PSG et au Bayern",
-  "category": "Mercato",
-  "summary": "Homme Du Match (Rumeur) affirme que le FC Barcelone veut recruter Tornike Kvaratskhelia, cité comme cible concurrente du PSG et du Bayern. Information non confirmée par une source fiable.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur isolée sans confirmation.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Le Barça voudrait Kvaratskhelia face au PSG et au Bayern ? Pour l'instant, c'est seulement une rumeur.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T18:42:00+00:00"
- },
- {
-  "id": "s20261230192446-166",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "nouveau stade du psg le club fait durer le suspense et repousse le choix du futur terrain"
-  ],
-  "title": "Nouveau stade du PSG : choix du terrain repoussé",
-  "category": "Institutionnel",
-  "summary": "Batirama (Rumeur) rapporte que le PSG fait durer le suspense et repousse le choix du futur terrain de son nouveau stade. Aucune décision officielle n'est mentionnée dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, aucune déclaration officielle citée.",
-  "mercato_status": "",
-  "tiktok_hook": "Nouveau stade du PSG : le choix du terrain serait repoussé, selon Batirama. Explications.",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T18:15:46+00:00"
- },
- {
-  "id": "s20261230192446-167",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "coupe de france en seulement trois jours lus concarneau a vendu 7 000 billets pour le 16es"
-  ],
-  "title": "Coupe de France : 7 000 billets vendus par Concarneau pour PSG",
-  "category": "Matchs",
-  "summary": "Ouest-France (À recouper) rapporte que l'US Concarneau a vendu 7 000 billets en trois jours pour le 16es de finale de Coupe de France contre le PSG. Il s'agit d'une information de billetterie côté adversaire, sans impact sportif direct.",
-  "reliability": 3,
-  "reliability_reason": "Une source Très fiable... non : Ouest-France est À recouper, info unique sur les ventes de billets.",
-  "mercato_status": "",
-  "tiktok_hook": "7 000 billets vendus en trois jours pour Concarneau-PSG : l'ambiance promet d'être folle.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T18:58:09+00:00"
- },
- {
-  "id": "s20261230192446-168",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "psg la belle annonce de kvaratskhelia pour son retour sur les pelouses"
-  ],
-  "title": "Kvaratskhelia annonce son retour sur les pelouses",
-  "category": "Déclarations",
-  "summary": "Onze Mondial (Rumeur) rapporte une annonce de Tornike Kvaratskhelia pour son retour sur les pelouses, sans précision dans le titre. Information non confirmée.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, contenu de l'annonce non précisé.",
-  "mercato_status": "",
-  "tiktok_hook": "Kvaratskhelia aurait fait une annonce pour son retour ? Le contenu reste flou, à suivre.",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T19:02:00+00:00"
- },
- {
-  "id": "s20261230192446-169",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "fini les vacances les joueurs du psg ont retrouve le chemin de lentrainement au campus de "
-  ],
-  "title": "Reprise de l'entraînement du PSG au Campus de Poissy",
-  "category": "Autre",
-  "summary": "L'Équipe (Très fiable) rapporte que les joueurs du PSG ont repris l'entraînement au Campus de Poissy après les vacances.",
-  "reliability": 4,
-  "reliability_reason": "Une source Très fiable (L'Équipe) sur un fait de routine ; pas de source officielle citée dans le titre.",
-  "mercato_status": "",
-  "tiktok_hook": "Fini les vacances : les joueurs du PSG sont de retour au travail à Poissy.",
-  "tiktok_format": "chrono",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T19:03:58+00:00"
- },
- {
-  "id": "s20261230192446-170",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "psg enrique dresse le profil du successeur de chevalier"
-  ],
-  "title": "Successeur de Chevalier : Enrique dresse un profil",
-  "category": "Autre",
-  "summary": "Foot Sur 7 (Rumeur) rapporte que Luis Enrique aurait dressé le profil du successeur de Chevalier. Le titre ne précise ni le poste exact ni le nom d'un candidat.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, titre sans détail vérifiable.",
-  "mercato_status": "",
-  "tiktok_hook": "Enrique aurait dressé le profil du successeur de Chevalier : on en sait quoi exactement ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T19:13:00+00:00"
- },
- {
-  "id": "s20261230192446-171",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "que devient les herbiers le finaliste de la coupe de france 2018 face au psg"
-  ],
-  "title": "Les Herbiers : que devient le finaliste de 2018 face au PSG ?",
-  "category": "Autre",
-  "summary": "jadwallive.com (Rumeur) publie un article sur le devenir des Herbiers, finaliste de la Coupe de France 2018 face au PSG. Contenu sans lien d'actualité PSG.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, article rétrospectif sans fait d'actualité.",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T19:13:13+00:00"
- },
- {
-  "id": "s20261230192446-172",
-  "created_at": "2026-12-30T19:24:46.447548+00:00",
-  "article_keys": [
-   "absent a hull samedi bradley barcola retrouve une place de titulaire avec liverpool a asto"
-  ],
-  "title": "Barcola titulaire avec Liverpool à Aston Villa",
-  "category": "Matchs",
-  "summary": "L'Équipe (Très fiable) rapporte que Bradley Barcola, absent à Hull samedi, retrouve une place de titulaire avec Liverpool pour le déplacement à Aston Villa. Information liée à un prochain match de Barcola, hors PSG.",
-  "reliability": 4,
-  "reliability_reason": "Source Très fiable (L'Équipe) sur une composition annoncée ; une seule source citée.",
-  "mercato_status": "",
-  "tiktok_hook": "Barcola de retour titulaire... mais avec Liverpool, pas le PSG. Ça change quoi pour son avenir ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:46.447548+00:00",
-  "last_article_at": "2026-12-30T19:14:38+00:00"
  },
  {
   "id": "s20261218173948-124",
@@ -601,133 +933,6 @@
   "last_article_at": "2026-12-30T16:55:00+00:00"
  },
  {
-  "id": "s20261230114519-152",
-  "created_at": "2026-12-30T11:45:19.350259+00:00",
-  "article_keys": [
-   "jai encore plus de motivation kvaratskhelia se montre optimiste concernant son retour",
-   "newspros jai encore plus de motivation kvaratskhelia se montre optimiste concernant son re",
-   "newspros rumeur le fc barcelone sinteresserait a khvicha kvaratskhelia football reporting",
-   "psg kvaratskhelia donne des nouvelles sur sa reeducation",
-   "psg kvaratskhelia donne de ses nouvelles",
-   "psg kvaratskhelia sort du silence apres sa blessure",
-   "psg khvicha kvaratskhelia donne des nouvelles rassurantes sur sa blessure et affiche une g",
-   "psg khvicha kvaratskhelia rassure sur levolution de sa blessure et affiche une grande moti",
-   "psg kvaratskhelia donne des nouvelles de sa blessure",
-   "lavion qui devait venir nous chercher venait de secraser ancien joueur du psg jayjay okoch",
-   "legende du psg okocha echappe de justesse a un drame",
-   "football une legende du psg devait monter dans un avion qui sest crashe",
-   "lavion qui devait le ramener sest crashe dans un accident mortel ancienne gloire du psg ja"
-  ],
-  "title": "Jay-Jay Okocha échappe à un crash d'avion",
-  "category": "Autre",
-  "summary": "Le Figaro (Très fiable) rapporte que l'ancien joueur du PSG Jay-Jay Okocha a échappé à un accident : l'avion qui devait venir le chercher s'est écrasé selon ses propos rapportés. Ouest-France (À recouper) confirme le récit d'un avion ayant dû le ramener qui s'est crashé. Sport.fr et CNews (Rumeur) relaient l'information.",
-  "reliability": 4,
-  "reliability_reason": "Très fiable (Le Figaro) + Ouest-France concordant",
-  "mercato_status": "",
-  "tiktok_hook": "Un ancien du PSG a échappé de peu à un crash d'avion : le récit qui fait froid dans le dos",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:15:24+00:00"
- },
- {
-  "id": "s20261230114519-153",
-  "created_at": "2026-12-30T11:45:19.350259+00:00",
-  "article_keys": [
-   "coupe de france lus concarneau propose un deplacement en cars a ses supporters souhaitant ",
-   "coupe de france us concarneau psg le president concarnois repond a la polemique sur la del",
-   "cetait la meilleure solution le president de concarneau repond a la colere des supporters ",
-   "concarneaupsg le president jacques piriou repond a la polemique sur la delocalisation du m",
-   "aller a guingamp ca me permet davoir un peu plus de sous le president de concarneau brise ",
-   "lus concarneau organise un deplacement en car jusqua guingamp pour le match de coupe de fr",
-   "concarneaupsg a guingamp le president piriou repond",
-   "ligue des champions feminine psgarsenal au parc des princes billets des 5"
-  ],
-  "title": "Ligue des champions féminine : PSG-Arsenal au Parc des Princes, billets dès 5 €",
-  "category": "Matchs",
-  "summary": "Sortir à Paris (Rumeur) annonce un PSG-Arsenal en Ligue des champions féminine au Parc des Princes avec des billets dès 5 €. Information issue d'un titre billetterie, à vérifier auprès du club.",
-  "reliability": 2,
-  "reliability_reason": "Source Rumeur isolée, information billetterie",
-  "mercato_status": "",
-  "tiktok_hook": "PSG-Arsenal au Parc des Princes en Ligue des champions féminine : le match à 5 € ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:08:08+00:00"
- },
- {
-  "id": "s20261229224031-132",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "lenspsg larbitre du match designe les joueurs devront bien se tenir",
-   "ligue 1 apres la polemique le lyonnais clement turpin ne sera finalement pas arbitre de le",
-   "lens psg une preparation express avant le choc de ligue 1",
-   "rc lens psg un arbitre de 33 ans a ete choisi pour ce choc et il a deja distribue 65 carto",
-   "match un arbitre portebonheur pour lenspsg",
-   "un arbitre portebonheur pour lenspsg",
-   "lens vs paris saint germain analyse des confrontations et statistiques",
-   "lenspsg heure chaine et une reprise qui a deja piege paris",
-   "rc lens deja une bonne nouvelle pour les sang et or avant le psg",
-   "rc lensparis sg publication dun arrete prefectoral"
-  ],
-  "title": "RC Lens : une bonne nouvelle avant le PSG",
-  "category": "Matchs",
-  "summary": "But! Football Club (Rumeur) annonce une bonne nouvelle pour Lens avant le choc contre le PSG, sans précision dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Titre vague, source Rumeur",
-  "mercato_status": "",
-  "tiktok_hook": "Rumeur : une bonne nouvelle pour Lens avant le PSG ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T16:22:00+00:00"
- },
- {
-  "id": "s20261229224031-149",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "mercato psg courtise par la premier league warren zaireemery ne fait pas trembler paris",
-   "mercato psg zaireemery suivi par trois clubs anglais paris accelere",
-   "psg zaireemery affole langleterre",
-   "psg zaireemery une prolongation en preparation",
-   "psg ca sent tres bon pour la prolongation de warren zaireemery en 2027",
-   "malgre linteret des clubs de premier league le psg confiant sur lavenir de zaireemery",
-   "yildiz maza nusa qui sont ces joueurs cibles par le psg pour le mercato dhiver",
-   "mercato arsenal fonce sur une cible du psg"
-  ],
-  "title": "Mercato PSG : cibles d'hiver (Yildiz, Maza, Nusa) et Arsenal",
-  "category": "Mercato",
-  "summary": "CNews (Rumeur) présente les joueurs ciblés par le PSG pour le mercato d'hiver, dont Yildiz, Maza et Nusa. Football.fr (Rumeur) indique qu'Arsenal fonce sur une cible du PSG. Aucune source fiable ne confirme ces pistes.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Yildiz, Maza, Nusa : qui sont les cibles du PSG pour janvier ?",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T16:58:08+00:00"
- },
- {
-  "id": "s20261229224031-150",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "insultes soupcons sur leur age des jeunes du psg vises par une vague de commentaires racis",
-   "u13 psg barca elimination et chambrage remarque",
-   "les jeunes du psg terminent troisiemes du tournoi laliga fc futures"
-  ],
-  "title": "Les jeunes du PSG 3es du tournoi LaLiga FC Futures",
-  "category": "Matchs",
-  "summary": "AllezParis (Rumeur) rapporte que les jeunes du PSG terminent troisièmes du tournoi LaLiga FC Futures.",
-  "reliability": 2,
-  "reliability_reason": "Source Rumeur isolée, pas de source officielle",
-  "mercato_status": "",
-  "tiktok_hook": "Les jeunes du PSG troisièmes d'un tournoi : bonne nouvelle pour l'avenir ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T18:00:00+00:00"
- },
- {
   "id": "s20261229224031-137",
   "created_at": "2026-12-29T22:40:31.181927+00:00",
   "article_keys": [
@@ -793,103 +998,6 @@
   "last_article_at": "2026-12-30T16:16:04+00:00"
  },
  {
-  "id": "s20261229224031-151",
-  "created_at": "2026-12-29T22:40:31.181927+00:00",
-  "article_keys": [
-   "quand benfica est passe a cote deden hazard et dousmane dembele au tout debut de leur carr",
-   "pourquoi le mans fc ne connaitra la date de sa reception du paris saintgermain que deux se"
-  ],
-  "title": "Le Mans FC-PSG : date de réception tardive",
-  "category": "Matchs",
-  "summary": "Ouest-France (À recouper) explique pourquoi la date de réception du PSG par Le Mans FC ne sera connue que deux semaines avant la rencontre de Ligue 1.",
-  "reliability": 3,
-  "reliability_reason": "Une source À recouper sérieuse, information de calendrier",
-  "mercato_status": "",
-  "tiktok_hook": "Pourquoi la date de Le Mans-PSG ne sera connue que deux semaines avant ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T16:58:29+00:00"
- },
- {
-  "id": "s20261230192434-152",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "concarneau psg pourquoi le match estil delocalise a guingamp la reponse du president adver",
-   "7 000 places ont deja ete vendues avant le match concarneaupsg limpatience de retrouver le",
-   "psg si tu veux vraiment largent le president adverse revient sur loption de jouer la renco",
-   "securite budget lus concarneau explique son choix de delocaliser le 16e de finale de coupe"
-  ],
-  "title": "Concarneau-PSG : le match délocalisé à Guingamp fait polémique",
-  "category": "Matchs",
-  "summary": "Ouest-France (À recouper) rapporte que l'US Concarneau a choisi de délocaliser le 16e de finale de Coupe de France contre le PSG à Guingamp, invoquant la sécurité et le budget. Le président adverse s'explique sur ce choix et sur l'option d'un match au Parc des Princes, selon PlanetePSG.com (Rumeur). Le Télégramme (Rumeur) indique que 7 000 places ont déjà été vendues.",
-  "reliability": 3,
-  "reliability_reason": "Plusieurs sources À recouper concordantes, reprises de déclarations du président adverse",
-  "mercato_status": "",
-  "tiktok_hook": "Le PSG va jouer en Coupe de France à Guingamp et pas à Concarneau : pourquoi ce choix fait polémique ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T18:03:16+00:00"
- },
- {
-  "id": "s20261230192434-153",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "billets chers ou prix populaires le dilemme des petits clubs face au psg a lom et aux cado"
-  ],
-  "title": "Billets chers ou prix populaires : le dilemme des petits clubs face au PSG en Coupe de France",
-  "category": "Matchs",
-  "summary": "L'Équipe (Très fiable) analyse le dilemme des petits clubs de Coupe de France face au PSG, à l'OM et aux cadors de Ligue 1, entre billets chers et prix populaires.",
-  "reliability": 4,
-  "reliability_reason": "Source Très fiable, article d'analyse",
-  "mercato_status": "",
-  "tiktok_hook": "Billets chers ou prix populaires : jusqu'où les petits clubs peuvent-ils aller face au PSG ?",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:55:00+00:00"
- },
- {
-  "id": "s20261230192434-154",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "larbitre de lenspsg devoile",
-   "rc lens psg mathieu vernice au sifflet un bilan tres favorable aux sang et or",
-   "apres la polemique premiere surprise pour lenspsg",
-   "en ligue 1 le deplacement des supporters du psg a lens autorise sous conditions strictes"
-  ],
-  "title": "RC Lens-PSG : arbitre, supporters et première surprise",
-  "category": "Matchs",
-  "summary": "Tribuna.com (Rumeur) dévoile l'arbitre de Lens-PSG, Mathieu Vernice selon Mediasportif (Rumeur), qui évoque un bilan favorable aux Sang et Or. Franceinfo (Rumeur) indique que le déplacement des supporters parisiens à Lens est autorisé sous conditions strictes, et un arrêté préfectoral est publié selon le RC Lens (Rumeur). Onze Mondial (Rumeur) évoque une première surprise pour le match.",
-  "reliability": 2,
-  "reliability_reason": "Sources Rumeur, mais concordance sur l'arbitre et le déplacement des supporters",
-  "mercato_status": "",
-  "tiktok_hook": "Lens-PSG : l'arbitre est (peut-être) connu, et les supporters parisiens auront des conditions strictes",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:58:00+00:00"
- },
- {
-  "id": "s20261230192434-155",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "ex psg la reponse cash de goncalo ramos sur le montant fou lache par lac milan pour le fai"
-  ],
-  "title": "Gonçalo Ramos répond au montant lâché par l'AC Milan",
-  "category": "Déclarations",
-  "summary": "Onze Mondial (Rumeur) rapporte une réponse de Gonçalo Ramos, ex-PSG, sur le montant évoqué par l'AC Milan pour le faire venir. Le contenu exact de la réponse et le montant ne sont pas précisés dans le titre.",
-  "reliability": 1,
-  "reliability_reason": "Source Rumeur, contenu non précisé",
-  "mercato_status": "",
-  "tiktok_hook": "Gonçalo Ramos répond cash au montant de Milan : et si on vous disait qu'il ne l'a pas démenti ?",
-  "tiktok_format": "réaction",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T15:35:00+00:00"
- },
- {
   "id": "s20261230192434-156",
   "created_at": "2026-12-30T19:24:34.124242+00:00",
   "article_keys": [
@@ -906,89 +1014,6 @@
   "priority": false,
   "updated_at": "2026-12-30T19:24:34.124242+00:00",
   "last_article_at": "2026-12-30T16:13:20+00:00"
- },
- {
-  "id": "s20261230192434-157",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "le psg franchit les 250 millions dabonnements sur les reseaux sociaux"
-  ],
-  "title": "PSG : 250 millions d'abonnés sur les réseaux sociaux",
-  "category": "Institutionnel",
-  "summary": "AllezParis (Rumeur) annonce que le PSG franchit les 250 millions d'abonnements sur les réseaux sociaux. Aucune source officielle dans les titres fournis.",
-  "reliability": 2,
-  "reliability_reason": "Source Rumeur isolée, chiffre non vérifié par le club",
-  "mercato_status": "",
-  "tiktok_hook": "250 millions d'abonnés pour le PSG sur les réseaux : le chiffre est-il confirmé ?",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T15:00:00+00:00"
- },
- {
-  "id": "s20261230192434-158",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "mercato psg une contrainte de taille pour les recrues hivernales",
-   "mercato psg 334 m de ventes lete dernier trois fois le prix de yildiz",
-   "psg quand les dirigeants avaient depense 65 millions deuros pour un joueur deja present au",
-   "mercato les plus grosses depenses du psg lors dun mois de janvier"
-  ],
-  "title": "Mercato PSG : contraintes, ventes et grosses dépenses passées",
-  "category": "Mercato",
-  "summary": "VIPSG.Fr (Rumeur) évoque une contrainte pour les recrues hivernales. DailyMercato (Rumeur) rapporte 334 M€ de ventes l'été dernier, Football365 (Rumeur) cite 65 M€ dépensés pour un joueur déjà au club, et Mercato365 (Rumeur) liste les plus grosses dépenses d'un mois de janvier. Ce sont des chiffres issus de rumeurs ou d'analyses, non vérifiés.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur, chiffres non sourcés",
-  "mercato_status": "",
-  "tiktok_hook": "334 M€ de ventes l'été dernier : le PSG a-t-il vraiment dépensé autant en janvier ?",
-  "tiktok_format": "top 3",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T16:45:19+00:00"
- },
- {
-  "id": "s20261230192434-159",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "une opportunite comme kvaratskhelia cela arrive tous les 30 ans le psg en quete de loiseau",
-   "mon genou va bien deux mois apres sa blessure khvicha kvaratskhelia donne des nouvelles ra",
-   "psg khvicha kvaratskhelia fait une annonce pour son retour",
-   "psg kvaratskhelia lache une annonce qui va redonner espoir aux supporters",
-   "kvaratskhelia donne se ses nouvelles",
-   "lailier du psg khvitcha kvaratskhelia sacre joueur georgien de lannee pour la sixieme fois",
-   "psg khvicha kvaratskhelia donne des nouvelles de son genou sans filtre"
-  ],
-  "title": "Khvicha Kvaratskhelia : genou, retour et mercato",
-  "category": "Déclarations",
-  "summary": "Le Parisien (Très fiable) rapporte que Kvaratskhelia, deux mois après sa blessure, donne des nouvelles rassurantes sur son genou (« Mon genou va bien ») et que le PSG cherche un oiseau rare en mercato d'hiver. SO FOOT (À recouper) et PlanetePSG.com (Rumeur) relaient ses nouvelles. L'Équipe (Très fiable) annonce qu'il a été sacré joueur géorgien de l'année pour la sixième fois. Foot Sur 7 et Football365 (Rumeur) évoquent une annonce pour son retour sans précision.",
-  "reliability": 4,
-  "reliability_reason": "Déclarations du joueur rapportées par Le Parisien et L'Équipe (Très fiable), reprises concordantes",
-  "mercato_status": "",
-  "tiktok_hook": "« Mon genou va bien » : Kvaratskhelia donne enfin des nouvelles deux mois après sa blessure",
-  "tiktok_format": "réaction",
-  "priority": true,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:58:04+00:00"
- },
- {
-  "id": "s20261230192434-160",
-  "created_at": "2026-12-30T19:24:34.124242+00:00",
-  "article_keys": [
-   "psg mercato bonne nouvelle pour le remplacant dhakimi",
-   "psg mercato paris pret a sortir le grand jeu pour arracher une star a liverpool",
-   "luis enrique a tranche pour le remplacant de lucas chevalier"
-  ],
-  "title": "Mercato PSG : pistes pour l'hiver (Hakimi, gardien, Liverpool)",
-  "category": "Mercato",
-  "summary": "But! Football Club (Rumeur) évoque une bonne nouvelle pour le remplaçant d'Hakimi et une piste à Liverpool (Paris prêt à sortir le grand jeu). Tribuna.com (Rumeur) affirme que Luis Enrique a tranché pour le remplaçant de Lucas Chevalier. Aucun nom ni information confirmée.",
-  "reliability": 1,
-  "reliability_reason": "Uniquement des sources Rumeur sans précision",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Rumeur : Luis Enrique aurait tranché pour le gardien remplaçant ?",
-  "tiktok_format": "explication",
-  "priority": false,
-  "updated_at": "2026-12-30T19:24:34.124242+00:00",
-  "last_article_at": "2026-12-30T17:43:00+00:00"
  },
  {
   "id": "s20261230192434-161",
@@ -1372,26 +1397,6 @@
   "priority": false,
   "updated_at": "2026-12-29T22:40:31.181927+00:00",
   "last_article_at": "2026-12-29T19:00:00+00:00"
- },
- {
-  "id": "s20261229005747-128",
-  "created_at": "2026-12-29T00:57:47.690282+00:00",
-  "article_keys": [
-   "bonnet a pompon paris saintgermain new era core a revers bleu",
-   "affiche et cadre psg back2back champions deurope a3",
-   "livre dautographes paris saintgermain 118 x 157 cm"
-  ],
-  "title": "",
-  "category": "Autre",
-  "summary": "",
-  "reliability": 5,
-  "reliability_reason": "",
-  "mercato_status": "",
-  "tiktok_hook": "",
-  "tiktok_format": "",
-  "priority": false,
-  "updated_at": "2026-12-29T16:29:06.243700+00:00",
-  "last_article_at": "2026-12-28T11:49:35+00:00"
  },
  {
   "id": "s20261229005747-129",
@@ -4580,25 +4585,5 @@
   "priority": false,
   "updated_at": "2026-12-24T02:24:27.731961+00:00",
   "last_article_at": "2026-12-18T15:38:28+00:00"
- },
- {
-  "id": "s20261222002324-150",
-  "created_at": "2026-12-22T00:23:24.166279+00:00",
-  "article_keys": [
-   "video michael olise de nouvelles infos sur linteret du psg",
-   "mercato psg la confirmation tombe pour michael olise",
-   "mercato psg une confirmation tombe pour michael olise"
-  ],
-  "title": "Olise : une confirmation évoquée (rumeur)",
-  "category": "Mercato",
-  "summary": "Dossier Olise, voir l'info principale.",
-  "reliability": 1,
-  "reliability_reason": "Rumeur, même dossier Olise.",
-  "mercato_status": "Intérêt",
-  "tiktok_hook": "Olise : une confirmation évoquée, mais rien d'officiel",
-  "tiktok_format": "débat",
-  "priority": false,
-  "updated_at": "2026-12-23T21:54:09.830364+00:00",
-  "last_article_at": "2026-12-22T05:03:00+00:00"
  }
 ]
